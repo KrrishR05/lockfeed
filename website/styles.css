@@ -218,3 +218,8 @@ footer a { color: var(--muted); }
   }
   body { padding-bottom: 136px; }
 }
+
+/* Open source + sponsor section */
+.oss { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+.oss .sponsor { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+@media (max-width: 860px) { .oss { grid-template-columns: 1fr; } }
