@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Get LockFeed on Google Play</title>
+  <meta name="theme-color" content="#f6f0e1" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <style>
+    body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 24px; box-sizing: border-box; background: #f6f0e1; color: #1d1b17; font-family: system-ui, sans-serif; text-align: center; }
+    img { border-radius: 18px; }
+    h1 { margin: 0; font-size: 22px; }
+    p { margin: 0; color: #6b6457; font-size: 15px; }
+    a { display: block; width: 100%; max-width: 340px; box-sizing: border-box; padding: 16px; border: 2px solid #1d1b17; border-radius: 14px; background: #f6c834; color: #1d1b17; font-size: 19px; font-weight: 700; text-decoration: none; }
+  </style>
+  <script data-goatcounter="https://nihal.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <img src="/assets/logo.png" alt="" width="84" height="84" />
+  <h1>Opening Google Play…</h1>
+  <p>LockFeed is free on Android.</p>
+  <a id="go" href="https://play.google.com/store/apps/details?id=com.lockfeed.myapp&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dpaid%26utm_campaign%3Dlaunch" data-goatcounter-click="play-button" data-goatcounter-title="Google Play button">Install LockFeed</a>
+  <p id="hint" hidden>Not opening? Tap ⋮ at the top and choose Open in Chrome.</p>
+  <script>
+    // Vercel Web Analytics only exists on the Vercel copy of this site.
+    if (location.hostname.endsWith(".vercel.app")) {
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      const tag = document.createElement("script");
+      tag.defer = true;
+      tag.src = "/_vercel/insights/script.js";
+      document.head.append(tag);
+    }
+  </script>
+  <script>
+    // Ad landing page: go straight to the Play Store app, keeping the button as a fallback.
+    (() => {
+      const ua = navigator.userAgent;
+      if (!/Android/i.test(ua)) return;
+      const tag = "&referrer=utm_source%3Dinstagram%26utm_medium%3Dpaid%26utm_campaign%3Dlaunch";
+      const web = "https://play.google.com/store/apps/details?id=com.lockfeed.myapp" + tag;
+      const intent = "intent://details?id=com.lockfeed.myapp" + tag + "#Intent;scheme=market;package=com.android.vending;" +
+        "S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+      document.getElementById("go").href = intent;
+      if (/Instagram|FBAN|FBAV/i.test(ua)) document.getElementById("hint").hidden = false;
+      // Give the visit counter a moment to send before leaving the page.
+      setTimeout(() => { location.href = intent; }, 700);
+    })();
+  </script>
+</body>
+</html>

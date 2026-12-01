@@ -1,0 +1,36 @@
+name: Bug report
+description: Something doesn't work as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Lock YouTube
+        2. Open YouTube
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: Phone and Android version
+      placeholder: e.g. Redmi Note 13, Android 14 (HyperOS)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: LockFeed version
+      description: Settings, then About, or the Play Store page.
+  - type: markdown
+    attributes:
+      value: "Security or privacy problem? Please report it privately instead, see SECURITY.md."

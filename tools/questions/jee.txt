@@ -1,0 +1,361 @@
+# Physics
+1|The SI unit of force is|*Newton|Joule|Watt|Pascal
+1|The SI unit of power is|*Watt|Joule|Newton|Volt
+2|The dimensional formula of work is|*[M L² T⁻²]|[M L T⁻²]|[M L² T⁻³]|[M L⁻¹ T⁻²]
+2|The dimensional formula of Planck's constant is the same as that of|*Angular momentum|Energy|Power|Linear momentum
+2|A body is thrown vertically up with speed u. The maximum height reached is|*u²/2g|u²/g|2u²/g|u/2g
+2|For a projectile, the horizontal range is maximum at an angle of|*45°|30°|60°|90°|R = u² sin2θ / g, maximised when 2θ = 90°.
+2|Two projectiles thrown at 30° and 60° with the same speed have|*Equal ranges|Equal maximum heights|Equal times of flight|Ranges in ratio 1:2|sin 60° = sin 120°, so R is the same.
+2|A car accelerates uniformly from rest to 20 m/s in 5 s. Its acceleration is|*4 m/s²|5 m/s²|2 m/s²|100 m/s²
+2|The area under a velocity–time graph gives|*Displacement|Acceleration|Speed|Force
+2|Newton's first law is also called the law of|*Inertia|Momentum|Action–reaction|Gravitation
+2|The impulse on a body equals the change in its|*Momentum|Kinetic energy|Velocity only|Acceleration
+2|If the speed of a body doubles, its kinetic energy becomes|*4 times|2 times|8 times|Half
+2|Work done by a centripetal force on a body in uniform circular motion is|*Zero|Maximum|Negative|mv²
+2|The escape velocity from Earth's surface is about|*11.2 km/s|7.9 km/s|3 km/s|42 km/s|vₑ = √(2gR).
+3|If Earth's radius shrank to half with mass unchanged, g at the surface would become|*4g|2g|g/2|g/4|g = GM/R².
+2|Orbital velocity near Earth's surface is about|*7.9 km/s|11.2 km/s|3.2 km/s|1 km/s
+2|The time period of a simple pendulum depends on|*Its length and g|Its mass|Its amplitude (for small swings)|The material of the bob|T = 2π√(L/g).
+3|A pendulum clock taken to the Moon will|*Run slow|Run fast|Keep correct time|Stop completely|Lower g gives a longer period.
+2|Young's modulus is the ratio of|*Longitudinal stress to longitudinal strain|Shear stress to shear strain|Volume stress to volume strain|Strain to stress
+2|Bernoulli's principle is based on the conservation of|*Energy|Mass|Momentum|Angular momentum
+2|The SI unit of viscosity (coefficient) is|*Pa·s|N/m|N·s|J/s
+2|At what temperature are the Celsius and Fahrenheit readings equal?|*−40°|0°|−32°|100°
+2|In an isothermal process for an ideal gas, which stays constant?|*Temperature|Pressure|Volume|Heat
+2|In an adiabatic process|*No heat is exchanged|Temperature is constant|Pressure is constant|Volume is constant
+3|Efficiency of a Carnot engine working between 500 K and 300 K is|*40%|60%|25%|50%|η = 1 − T₂/T₁ = 1 − 300/500.
+2|The first law of thermodynamics is a statement of conservation of|*Energy|Momentum|Charge|Mass
+2|Sound cannot travel through|*Vacuum|Water|Steel|Air
+2|The speed of sound is greatest in|*Solids|Liquids|Gases|Vacuum
+2|The SI unit of electric charge is|*Coulomb|Ampere|Volt|Farad
+2|Ohm's law states that (at constant temperature)|*V = IR|P = VI|Q = It|F = qE
+2|Three 6 Ω resistors in parallel have an equivalent resistance of|*2 Ω|18 Ω|6 Ω|3 Ω
+2|Two 4 Ω resistors in series are connected to 8 V. The current is|*1 A|2 A|4 A|0.5 A
+2|The electric field inside a charged hollow conducting sphere is|*Zero|Maximum at the centre|Uniform and non-zero|Infinite
+2|The capacitance of a parallel plate capacitor increases when|*A dielectric is inserted|Plate separation increases|Plate area decreases|Charge decreases
+3|Energy stored in a capacitor of capacitance C at voltage V is|*½CV²|CV²|½CV|CV
+2|Kirchhoff's junction rule is based on conservation of|*Charge|Energy|Momentum|Mass
+2|The magnetic field at the centre of a circular loop of radius R carrying current I is|*μ₀I/2R|μ₀I/2πR|μ₀I/R|μ₀IR/2
+2|Lenz's law is a consequence of the conservation of|*Energy|Charge|Momentum|Flux
+2|A transformer works on the principle of|*Mutual induction|Self induction|Electrostatic induction|Joule heating
+2|A transformer cannot operate on|*DC|AC|Both AC and DC|High voltage AC
+2|The power factor of a purely resistive AC circuit is|*1|0|0.5|Infinite
+3|At resonance in a series LCR circuit, the impedance is|*Equal to R|Zero|Maximum|Equal to XL + XC
+2|Which electromagnetic wave has the shortest wavelength?|*Gamma rays|X-rays|Ultraviolet|Radio waves
+2|The refractive index of a medium is c divided by|*Speed of light in the medium|Frequency|Wavelength in vacuum|Critical angle
+2|Total internal reflection requires light to travel from|*Denser to rarer medium|Rarer to denser medium|Vacuum to glass|Air to water
+2|The power of a convex lens of focal length 50 cm is|*+2 D|−2 D|+0.5 D|+50 D|P = 1/f(in m).
+2|In Young's double slit experiment, fringe width is|*λD/d|λd/D|D/λd|λ/dD
+2|The photoelectric effect demonstrates the|*Particle nature of light|Wave nature of light|Polarisation of light|Interference of light
+2|The de Broglie wavelength of a particle is|*h/p|p/h|hp|h/m
+3|The stopping potential in the photoelectric effect depends on|*Frequency of the incident light|Intensity of the light|Area of the metal|Time of exposure
+2|The binding energy per nucleon is maximum for nuclei near|*Iron (A ≈ 56)|Uranium|Hydrogen|Helium
+2|In β⁻ decay, the atomic number|*Increases by 1|Decreases by 1|Stays same|Decreases by 2
+2|After 3 half-lives, the fraction of a radioactive sample remaining is|*1/8|1/3|1/6|1/9
+2|A p-n junction diode in forward bias has|*Low resistance|High resistance|Infinite resistance|Zero current
+2|In an n-type semiconductor, the majority carriers are|*Electrons|Holes|Protons|Ions
+2|The logic gate that outputs 1 only when all inputs are 1 is|*AND|OR|NAND|XOR
+3|Which gate is called a universal gate?|*NAND|AND|OR|XOR
+# Chemistry
+1|The atomic number of carbon is|*6|12|8|14
+2|Avogadro's number is approximately|*6.022 × 10²³|6.022 × 10²²|3 × 10⁸|1.6 × 10⁻¹⁹
+2|Which quantum number determines the shape of an orbital?|*Azimuthal (l)|Principal (n)|Magnetic (m)|Spin (s)
+2|The maximum number of electrons in a d-subshell is|*10|6|14|2
+2|The electronic configuration of chromium (Z = 24) is|*[Ar] 3d⁵ 4s¹|[Ar] 3d⁴ 4s²|[Ar] 3d⁶|[Ar] 4s² 3d⁴|A half-filled d subshell is extra stable.
+2|Which element has the highest electronegativity?|*Fluorine|Oxygen|Chlorine|Nitrogen
+2|Which noble gas has the highest first ionisation energy?|*Helium|Neon|Argon|Xenon
+2|The hybridisation of carbon in methane is|*sp³|sp²|sp|dsp²
+2|The shape of the water molecule is|*Bent|Linear|Tetrahedral|Trigonal planar|Two lone pairs give a bond angle of about 104.5°.
+2|The shape of SF₆ is|*Octahedral|Tetrahedral|Square planar|Trigonal bipyramidal
+2|Which molecule has a linear shape?|*CO₂|H₂O|NH₃|SO₂
+2|The bond order of O₂ is|*2|1|2.5|3
+3|Which of these is paramagnetic?|*O₂|N₂|F₂|H₂|O₂ has two unpaired electrons in π* orbitals.
+2|pH of a neutral solution at 25 °C is|*7|0|14|1
+2|The pH of 0.01 M HCl is|*2|1|0.01|12
+2|A buffer solution resists changes in|*pH|Temperature|Volume|Colour
+2|Which is a Lewis acid?|*BF₃|NH₃|H₂O|OH⁻|It accepts an electron pair.
+2|The oxidation state of Mn in KMnO₄ is|*+7|+6|+5|+4
+2|For an exothermic reaction, ΔH is|*Negative|Positive|Zero|Infinite
+2|A reaction is spontaneous when ΔG is|*Negative|Positive|Zero|Equal to ΔH
+2|A catalyst increases reaction rate by|*Lowering the activation energy|Raising the temperature|Increasing ΔH|Shifting equilibrium
+2|The unit of the rate constant for a first-order reaction is|*s⁻¹|mol L⁻¹ s⁻¹|L mol⁻¹ s⁻¹|mol L⁻¹
+3|The half-life of a first-order reaction is|*Independent of initial concentration|Directly proportional to initial concentration|Inversely proportional to initial concentration|Proportional to the square of concentration|t½ = 0.693/k.
+2|Le Chatelier: increasing pressure in N₂ + 3H₂ ⇌ 2NH₃ shifts equilibrium|*Forward|Backward|Not at all|First forward then back
+2|Which colligative property is used to find molar masses of polymers?|*Osmotic pressure|Boiling point elevation|Freezing point depression|Vapour pressure lowering
+2|Which is the most reactive alkali metal among these?|*Caesium|Lithium|Sodium|Potassium
+2|Plaster of Paris is|*CaSO₄·½H₂O|CaSO₄·2H₂O|CaCO₃|Ca(OH)₂
+2|The IUPAC name of CH₃–CH₂–OH is|*Ethanol|Methanol|Ethanal|Ethanoic acid
+2|The functional group –CHO represents an|*Aldehyde|Ketone|Carboxylic acid|Alcohol
+2|Benzene has how many π electrons?|*6|3|12|8
+2|Markovnikov's rule applies to the addition of HBr to|*Unsymmetrical alkenes|Alkanes|Benzene|Symmetrical alkynes only
+2|Tollens' reagent gives a silver mirror with|*Aldehydes|Ketones|Alcohols|Ethers
+2|SN1 reactions proceed through a|*Carbocation intermediate|Single concerted step|Free radical|Carbanion
+3|SN2 reactions occur with|*Inversion of configuration|Retention of configuration|Racemisation|No stereochemical change|Walden inversion.
+2|Which compound is an aromatic amine?|*Aniline|Ethylamine|Methylamine|Acetamide
+2|Nylon-6,6 is a|*Polyamide|Polyester|Polyolefin|Natural rubber
+2|The monomer of natural rubber is|*Isoprene|Ethene|Styrene|Chloroprene
+2|Glucose is a|*Aldohexose|Ketohexose|Aldopentose|Disaccharide
+2|Which metal is extracted by electrolysis of its fused ore?|*Sodium|Iron|Copper|Zinc
+2|The Haber process produces|*Ammonia|Sulphuric acid|Nitric acid|Methanol
+2|The Contact process manufactures|*Sulphuric acid|Ammonia|Nitric acid|Chlorine
+2|The coordination number of Fe in [Fe(CN)₆]⁴⁻ is|*6|4|2|3
+3|Which lanthanoid property causes lanthanoid contraction?|*Poor shielding by 4f electrons|Strong shielding by 5d electrons|Increasing atomic mass|Variable oxidation states
+# Mathematics
+1|The value of sin 30° is|*1/2|√3/2|1|1/√2
+2|sin²θ + cos²θ equals|*1|0|2|tan θ
+2|The derivative of sin x is|*cos x|−cos x|−sin x|sec² x
+2|The derivative of eˣ is|*eˣ|x eˣ⁻¹|ln x|1/x
+2|The derivative of ln x is|*1/x|x|eˣ|1/ln x
+2|∫ 1/x dx equals|*ln∣x∣ + C|x⁻² + C|1/x² + C|eˣ + C
+2|∫₀¹ x dx equals|*1/2|1|0|2
+2|lim(x→0) (sin x)/x equals|*1|0|∞|Does not exist
+2|The number of ways to arrange the letters of 'CAT' is|*6|3|9|27
+2|ⁿC₀ + ⁿC₁ + … + ⁿCₙ equals|*2ⁿ|n²|n!|2n
+2|⁵C₂ equals|*10|20|5|25
+2|The sum of the first n natural numbers is|*n(n+1)/2|n²|n(n−1)/2|(n+1)²/2
+2|The sum of an infinite GP with first term a and ratio r (∣r∣ < 1) is|*a/(1 − r)|a/(r − 1)|a(1 − r)|ar/(1 − r)
+2|If the roots of ax² + bx + c = 0 are equal, then|*b² = 4ac|b² > 4ac|b² < 4ac|b = 0
+2|The sum of roots of 2x² − 6x + 3 = 0 is|*3|−3|3/2|6
+2|i² (where i = √−1) equals|*−1|1|i|0
+2|The modulus of 3 + 4i is|*5|7|1|25
+2|The slope of the line 2x + 3y = 6 is|*−2/3|2/3|3/2|−3/2
+2|The distance between (0, 0) and (3, 4) is|*5|7|1|25
+2|The centre of the circle x² + y² − 4x + 6y = 0 is|*(2, −3)|(−2, 3)|(4, −6)|(−4, 6)
+2|The eccentricity of a circle is|*0|1|Between 0 and 1|Greater than 1
+2|The eccentricity of a parabola is|*1|0|Less than 1|Greater than 1
+2|If A is a 3×3 matrix with det A = 2, then det(2A) equals|*16|4|8|6|det(kA) = kⁿ det A for an n×n matrix, so 2³ × 2.
+2|A matrix equal to its own transpose is called|*Symmetric|Skew-symmetric|Orthogonal|Singular
+2|A square matrix with determinant zero is called|*Singular|Identity|Invertible|Orthogonal
+2|The probability of getting a sum of 7 with two dice is|*1/6|1/12|1/36|7/36
+2|Two coins are tossed. The probability of at least one head is|*3/4|1/2|1/4|1
+2|The dot product of perpendicular vectors is|*0|1|Their magnitudes multiplied|Undefined
+2|The magnitude of a × b equals|*∣a∣∣b∣ sin θ|∣a∣∣b∣ cos θ|∣a∣ + ∣b∣|a · b
+2|The order of the differential equation d²y/dx² + (dy/dx)³ = 0 is|*2|3|1|6
+3|The degree of the differential equation d²y/dx² + (dy/dx)³ = 0 is|*1|2|3|6|Degree is the power of the highest-order derivative.
+2|log₁₀ 1000 equals|*3|2|10|100
+2|The value of tan 45° is|*1|0|√3|1/√3
+3|The period of sin 2x is|*π|2π|π/2|4π
+2|The function f(x) = ∣x∣ is not differentiable at|*x = 0|x = 1|x = −1|Any real x
+3|∫₀^π sin x dx equals|*2|0|1|π
+2|The number of subsets of a set with 4 elements is|*16|8|4|24
+
+# Physics
+3|A ball is projected at 45° with speed 20 m/s (g = 10 m/s²). Its horizontal range is|*40 m|20 m|80 m|10 m|R = u² sin 2θ / g = 400 × 1 / 10 = 40 m.
+3|A block slides down a smooth incline of angle 30° (g = 10 m/s²). Its acceleration is|*5 m/s²|10 m/s²|8.66 m/s²|2.5 m/s²|a = g sin θ = 10 × ½ = 5 m/s².
+3|A 2 kg body moving at 3 m/s collides and sticks to a 1 kg body at rest. Their common speed is|*2 m/s|3 m/s|1 m/s|1.5 m/s|Momentum: 2 × 3 = 3 × v, so v = 2 m/s.
+3|The moment of inertia of a solid sphere about its diameter is|*(2/5)MR²|(2/3)MR²|MR²|(1/2)MR²
+3|A disc rolls without slipping. The fraction of its total kinetic energy that is rotational is|*1/3|1/2|2/3|1/4|For a disc, KE_rot = ¼mv² and KE_total = ¾mv², so the fraction is 1/3.
+3|If the Earth's radius shrank to half with the same mass, g at the surface would become|*4 times|2 times|Half|Unchanged|g = GM/R², so halving R multiplies g by 4.
+3|A spring of constant k is cut into two equal halves. The spring constant of each half is|*2k|k/2|k|4k
+3|The fundamental frequency of a pipe open at both ends of length L (speed of sound v) is|*v/2L|v/4L|v/L|2v/L
+3|An ideal gas at 27 °C is heated at constant pressure until its volume doubles. The new temperature is|*327 °C|54 °C|600 °C|300 °C|V ∝ T in kelvin: 300 K becomes 600 K, which is 327 °C.
+3|The rms speed of gas molecules is proportional to|*√T|T|T²|1/√T
+3|Three capacitors of 3 μF each are connected in series. The equivalent capacitance is|*1 μF|9 μF|3 μF|1/3 μF
+3|The electric field inside a charged conducting sphere is|*Zero|Maximum at the centre|Constant and non-zero|Infinite
+3|A wire of resistance R is stretched to twice its length (volume constant). Its new resistance is|*4R|2R|R/2|R/4|Length doubles and area halves, so R = ρL/A becomes 4 times.
+3|In a series LCR circuit at resonance, the impedance equals|*R|Zero|X_L + X_C|Infinite
+3|The self-inductance of a solenoid is proportional to the square of|*Its number of turns|The current|Its length|Its resistance
+3|For a convex mirror, the image of a real object is always|*Virtual, erect and diminished|Real and inverted|Virtual and magnified|Real and magnified
+3|In Young's double-slit experiment, the setup is dipped in water (μ = 4/3). The fringe width becomes|*3/4 of the original|4/3 of the original|Unchanged|Zero
+3|The energy of the electron in the ground state of hydrogen is|*−13.6 eV|+13.6 eV|−3.4 eV|−1.51 eV
+3|The stopping potential in the photoelectric effect depends on the|*Frequency of the incident light|Intensity of the incident light|Area of the metal plate|Distance of the light source
+
+# Chemistry
+3|The number of unpaired electrons in Fe³⁺ (Z = 26) is|*5|4|3|6|Fe³⁺ is 3d⁵, with five unpaired electrons.
+3|Which molecule has a zero dipole moment?|*CO₂|H₂O|NH₃|SO₂
+3|The hybridisation of the central atom in SF₆ is|*sp³d²|sp³d|sp³|dsp²
+3|According to molecular orbital theory, the bond order of O₂ is|*2|1|2.5|3
+3|Which species is paramagnetic?|*O₂|N₂|F₂|C₂H₄
+3|For the reaction N₂ + 3H₂ ⇌ 2NH₃, raising the pressure shifts the equilibrium|*Forward|Backward|Not at all|First forward, then backward
+3|The pH of a 0.001 M HCl solution is|*3|1|11|2
+3|The conjugate base of H₂SO₄ is|*HSO₄⁻|SO₄²⁻|H₃SO₄⁺|H₂SO₃
+3|The rate of a reaction doubles for every 10 °C rise. Going from 20 °C to 50 °C, the rate increases by|*8 times|6 times|3 times|16 times|Three 10° steps: 2³ = 8.
+3|The half-life of a first-order reaction|*Does not depend on the initial concentration|Is proportional to the initial concentration|Is inversely proportional to the initial concentration|Depends on the square of the concentration
+3|The standard electrode potential of the standard hydrogen electrode is taken as|*0 V|1 V|−0.76 V|+0.34 V
+3|Which shows the inert pair effect most strongly?|*Lead|Carbon|Silicon|Germanium
+3|The lanthanide contraction is due to the poor shielding by|*4f electrons|5d electrons|6s electrons|4d electrons
+3|The geometry of [Ni(CN)₄]²⁻ is|*Square planar|Tetrahedral|Octahedral|Trigonal bipyramidal
+3|Which carbocation is the most stable?|*Tertiary butyl|Methyl|Ethyl|Isopropyl
+3|Which compound is aromatic?|*Pyridine|Cyclohexene|Cyclooctatetraene|Cyclobutadiene
+3|The Cannizzaro reaction is given by aldehydes that|*Have no α-hydrogen|Have an α-hydrogen|Are aliphatic only|Contain a ketone group
+3|The reagent used in the Hell–Volhard–Zelinsky reaction is|*Br₂ with red phosphorus|NaOH with I₂|LiAlH₄|Zn–Hg with HCl
+3|The Hofmann bromamide reaction converts an amide into an amine with|*One carbon less|One carbon more|The same number of carbons|Two carbons less
+3|Which is the strongest acid?|*Trichloroacetic acid|Acetic acid|Chloroacetic acid|Dichloroacetic acid
+
+# Mathematics
+3|The number of ways to arrange the letters of the word LEVEL is|*30|120|60|20|5!/(2!·2!) = 30.
+3|The sum of the infinite geometric series 1 + 1/2 + 1/4 + … is|*2|1|3|Infinite
+3|If the roots of x² − 5x + 6 = 0 are α and β, then α² + β² equals|*13|25|11|36|(α+β)² − 2αβ = 25 − 12 = 13.
+3|The value of i⁴⁵ (where i = √−1) is|*i|−i|1|−1|45 = 44 + 1, and i⁴⁴ = 1.
+3|The coefficient of x² in the expansion of (1 + x)⁵ is|*10|5|20|15
+3|The distance of the point (3, 4) from the line 3x + 4y = 0 is|*5|7|25|1|Distance = (3·3 + 4·4) / √(3² + 4²) = 25/5 = 5.
+3|The eccentricity of the ellipse x²/25 + y²/16 = 1 is|*3/5|4/5|5/3|3/4
+3|lim (x→0) of (1 − cos x)/x² is|*1/2|1|0|2
+3|The derivative of xˣ is|*xˣ(1 + ln x)|x·xˣ⁻¹|xˣ ln x|xˣ
+3|The integral of 1/(1 + x²) dx is|*tan⁻¹x + C|ln(1 + x²) + C|sin⁻¹x + C|x/(1 + x²) + C
+3|The area bounded by y = x² and y = x is|*1/6|1/3|1/2|1/12|∫₀¹ (x − x²) dx = 1/2 − 1/3 = 1/6.
+3|If A is a 3×3 matrix with det A = 4, then det(2A) is|*32|8|16|64|det(kA) = kⁿ det A = 2³ × 4 = 32.
+3|The angle between the vectors i + j and j + k is|*60°|90°|45°|30°|cos θ = 1/(√2·√2) = 1/2.
+3|Two fair dice are thrown. The probability that the sum is 7 is|*1/6|1/12|7/36|5/36
+3|The general solution of dy/dx = y is|*y = Ce^x|y = Cx|y = x + C|y = Ce^(−x)
+3|The number of subsets of a set with 5 elements is|*32|25|10|31
+3|The range of sin x + cos x is|*[−√2, √2]|[−1, 1]|[−2, 2]|[0, √2]
+3|The 10th term of the AP 2, 5, 8, … is|*29|30|32|27
+3|The function f(x) = abs(x) at x = 0 is|*Continuous but not differentiable|Differentiable but not continuous|Both continuous and differentiable|Neither continuous nor differentiable
+3|The number of diagonals in a hexagon is|*9|6|12|15
+
+# Physics
+1|The SI unit of magnetic flux is|*Weber|Tesla|Henry|Gauss|Flux = B × A is measured in T·m², which is called the weber.
+1|The SI unit of inductance is|*Henry|Weber|Tesla|Farad|Inductance L = Φ/I is measured in Wb/A, called the henry.
+1|Which of these quantities is a vector?|*Momentum|Energy|Power|Temperature|Momentum p = mv carries the direction of the velocity.
+1|The SI unit of electric potential is|*Volt|Ampere|Ohm|Coulomb|Potential is work per unit charge, J/C, which is the volt.
+1|Which of these is a scalar quantity?|*Work|Force|Displacement|Torque|Work W = F·d is a dot product, so it has no direction.
+2|A stone is dropped from rest. The distance it falls in 2 s (g = 10 m/s²) is|*20 m|10 m|40 m|5 m|s = ½gt² = ½ × 10 × 4 = 20 m.
+2|A body moves in a circle of radius 2 m at 4 m/s. Its centripetal acceleration is|*8 m/s²|2 m/s²|16 m/s²|4 m/s²|a = v²/r = 16/2 = 8 m/s².
+2|A 2 kg body moves at 5 m/s. Its kinetic energy is|*25 J|10 J|50 J|5 J|KE = ½mv² = ½ × 2 × 25 = 25 J.
+2|A 1 kg mass is lifted 5 m (g = 10 m/s²). The work done against gravity is|*50 J|5 J|10 J|500 J|W = mgh = 1 × 10 × 5 = 50 J.
+2|The dimensional formula of pressure is|*[M L⁻¹ T⁻²]|[M L T⁻²]|[M L² T⁻²]|[M L⁻² T⁻²]|Pressure = force/area = [M L T⁻²]/[L²] = [M L⁻¹ T⁻²].
+2|A 10 N force acts perpendicular to a 0.5 m spanner. The torque is|*5 N·m|20 N·m|10 N·m|0.05 N·m|τ = rF sin 90° = 0.5 × 10 = 5 N·m.
+2|Angular momentum of a system is conserved when|*Net external torque is zero|Net external force is zero|Kinetic energy is constant|The body is at rest|dL/dt equals the net external torque, so L is constant when that torque is zero.
+2|A spinning ice skater pulls in her arms. Her angular speed|*Increases|Decreases|Stays the same|Becomes zero|L = Iω is conserved, so a smaller I gives a larger ω.
+2|The moment of inertia of a thin ring (mass M, radius R) about its central axis is|*MR²|½MR²|⅖MR²|2MR²|All the mass lies at distance R from the axis, so I = MR².
+2|The weight of a body at the centre of the Earth is|*Zero|Maximum|Same as at the surface|Infinite|g at depth d is g(1 − d/R), which becomes zero at d = R.
+2|The time period of a geostationary satellite is|*24 hours|12 hours|1 hour|27 days|It must match Earth's rotation period to stay above one point.
+2|By Kepler's third law, T² is proportional to|*r³|r²|r|1/r²|For a circular orbit GMm/r² = mω²r, giving T² = 4π²r³/GM.
+2|The excess pressure inside a soap bubble of radius r (surface tension T) is|*4T/r|2T/r|T/r|8T/r|A soap bubble has two surfaces, so ΔP = 2 × 2T/r = 4T/r.
+2|A spring (k = 100 N/m) is stretched by 0.2 m. The energy stored is|*2 J|4 J|20 J|1 J|U = ½kx² = ½ × 100 × 0.04 = 2 J.
+2|In SHM, the speed of the particle at the mean position is|*Maximum|Zero|Half the maximum|Minimum but non-zero|v = ω√(A² − x²) is largest, ωA, at x = 0.
+2|The ratio Cp/Cv for a monatomic ideal gas is|*5/3|7/5|4/3|3/2|Cv = 3R/2 and Cp = 5R/2, so γ = 5/3.
+2|The mode of heat transfer that needs no material medium is|*Radiation|Conduction|Convection|Diffusion|Radiation is electromagnetic and travels through vacuum.
+2|If the absolute temperature of a black body doubles, its λ_max|*Halves|Doubles|Becomes one-fourth|Remains unchanged|Wien's law: λ_max T is constant, so λ_max ∝ 1/T.
+2|If the distance between two point charges is doubled, the force between them becomes|*F/4|F/2|2F|4F|Coulomb's law gives F ∝ 1/r², so doubling r divides F by 4.
+2|The power dissipated in a 10 Ω resistor carrying 2 A is|*40 W|20 W|5 W|200 W|P = I²R = 4 × 10 = 40 W.
+2|The magnetic force on a charge moving parallel to a magnetic field is|*Zero|qvB|Maximum|qE|F = qvB sin θ and θ = 0°, so F = 0.
+2|The focal length of a concave mirror of radius of curvature 30 cm is|*15 cm|30 cm|60 cm|7.5 cm|f = R/2 = 15 cm.
+2|The energy of a photon of wavelength 620 nm is (hc = 1240 eV·nm)|*2 eV|1 eV|3 eV|0.5 eV|E = hc/λ = 1240/620 = 2 eV.
+3|A ball thrown straight up at 20 m/s returns to the thrower after (g = 10 m/s²)|*4 s|2 s|8 s|1 s|Time of flight = 2u/g = 40/10 = 4 s.
+3|A projectile is fired at 20 m/s at 30° to the horizontal (g = 10 m/s²). Its maximum height is|*5 m|10 m|20 m|15 m|H = u² sin²θ / 2g = 400 × ¼ / 20 = 5 m.
+3|A 60 kg man stands in a lift accelerating upward at 2 m/s² (g = 10 m/s²). His apparent weight is|*720 N|600 N|480 N|120 N|N = m(g + a) = 60 × 12 = 720 N.
+3|A block sliding at 10 m/s on a rough floor (μ = 0.5, g = 10 m/s²) stops after|*10 m|20 m|5 m|100 m|Deceleration μg = 5 m/s², so s = v²/2a = 100/10 = 10 m.
+3|A solid cylinder rolls without slipping down an incline of angle θ. Its acceleration is|*(2/3) g sin θ|g sin θ|(1/2) g sin θ|(5/7) g sin θ|a = g sin θ / (1 + I/MR²) = g sin θ / (1 + ½).
+3|At what height above Earth's surface does g become g/4? (R = Earth's radius)|*R|2R|R/2|4R|g ∝ 1/(R + h)², so R + h = 2R and h = R.
+3|The length of a simple pendulum is increased by 21%. Its period increases by|*10%|21%|11%|42%|T ∝ √L and √1.21 = 1.1, a 10% increase.
+3|In SHM of amplitude A, kinetic energy equals potential energy at displacement|*A/√2|A/2|A|A/4|½k(A² − x²) = ½kx² gives x² = A²/2.
+3|A particle in SHM has amplitude 0.1 m and ω = 10 rad/s. Its maximum acceleration is|*10 m/s²|1 m/s²|100 m/s²|0.1 m/s²|a_max = ω²A = 100 × 0.1 = 10 m/s².
+3|A stretched string has fundamental frequency 100 Hz. If the tension is made 4 times, it becomes|*200 Hz|400 Hz|100 Hz|50 Hz|f ∝ √T, and √4 = 2, so f doubles.
+3|A gas expands at a constant pressure of 10⁵ Pa from 1 L to 3 L. Work done by the gas is|*200 J|300 J|20 J|2 × 10⁵ J|W = PΔV = 10⁵ × 2 × 10⁻³ m³ = 200 J.
+3|The rms speed of a gas at 300 K is v. At 1200 K it becomes|*2v|4v|v/2|√2 v|v_rms ∝ √T, and √(1200/300) = 2.
+3|A charge q sits at the centre of a cube. The electric flux through one face is|*q/6ε₀|q/ε₀|q/4ε₀|6q/ε₀|Gauss's law gives total flux q/ε₀, shared equally by 6 faces.
+3|A charge q of mass m moves at speed v perpendicular to a uniform field B. Its path radius is|*mv/qB|qB/mv|mv²/qB|qvB/m|qvB = mv²/r gives r = mv/qB.
+3|The flux through a coil falls from 5 Wb to 1 Wb in 2 s. The average induced EMF is|*2 V|3 V|8 V|0.5 V|ε = ΔΦ/Δt = 4/2 = 2 V.
+3|An object is 30 cm in front of a convex lens of focal length 20 cm. The image distance is|*60 cm|12 cm|20 cm|10 cm|1/v = 1/f + 1/u = 1/20 − 1/30 = 1/60, so v = 60 cm.
+3|Thin lenses of focal lengths +10 cm and −20 cm are in contact. The combined focal length is|*+20 cm|−20 cm|+10 cm|−10 cm|1/F = 1/10 − 1/20 = 1/20, so F = +20 cm.
+3|The critical angle for glass of refractive index √2 is|*45°|30°|60°|90°|sin C = 1/μ = 1/√2, so C = 45°.
+3|Unpolarised light I₀ passes two polarisers with axes at 60°. The transmitted intensity is|*I₀/8|I₀/4|I₀/2|3I₀/8|First polariser gives I₀/2, then Malus's law multiplies by cos²60° = ¼.
+3|The ratio of nuclear radii of nuclei with mass numbers 64 and 8 is|*2|8|4|1/2|R = R₀A^(1/3), and (64/8)^(1/3) = 2.
+3|A NAND gate with both inputs joined together behaves as a|*NOT gate|AND gate|OR gate|NOR gate|Output = NOT(A·A) = NOT A.
+3|A transistor has β = 100 and base current 20 μA. The collector current is|*2 mA|20 mA|0.2 mA|5 mA|I_C = βI_B = 100 × 20 μA = 2000 μA = 2 mA.
+
+# Chemistry
+1|The chemical symbol of sodium is|*Na|So|Sd|N|Sodium's symbol comes from its Latin name, natrium.
+1|The number of moles in 36 g of water is|*2|1|36|0.5|Moles = mass/molar mass = 36/18 = 2.
+1|Which gas is known as laughing gas?|*N₂O|NO₂|NO|N₂O₅|Nitrous oxide, N₂O, causes mild euphoria when inhaled.
+1|The general formula of alkanes is|*CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂|CₙHₙ|Alkanes are saturated: n carbons in a single-bonded chain carry 2n + 2 hydrogens.
+1|Which of these is a noble gas?|*Argon|Nitrogen|Chlorine|Oxygen|Argon is in group 18 with a complete octet.
+2|4 g of NaOH is dissolved to make 500 mL of solution. Its molarity is|*0.2 M|0.1 M|0.4 M|8 M|4/40 = 0.1 mol in 0.5 L gives 0.2 M.
+2|The volume occupied by 2 g of H₂ at STP (22.4 L/mol) is|*22.4 L|44.8 L|11.2 L|2 L|2 g of H₂ is 1 mol, which occupies 22.4 L.
+2|The number of radial nodes in a 3s orbital is|*2|3|1|0|Radial nodes = n − l − 1 = 3 − 0 − 1 = 2.
+2|The maximum number of electrons in the shell n = 3 is|*18|8|9|32|Maximum electrons in a shell = 2n² = 18.
+2|The electronic configuration of copper (Z = 29) is|*[Ar] 3d¹⁰ 4s¹|[Ar] 3d⁹ 4s²|[Ar] 3d¹⁰ 4s²|[Ar] 3d⁸ 4s²|A completely filled 3d subshell is extra stable, so one 4s electron moves into 3d.
+2|The shape of the NH₃ molecule is|*Trigonal pyramidal|Trigonal planar|Tetrahedral|T-shaped|sp³ nitrogen has three bond pairs and one lone pair, giving a pyramid.
+2|The hybridisation of each carbon in ethyne (C₂H₂) is|*sp|sp²|sp³|dsp²|Each carbon forms one σ bond to H and a triple bond, using two hybrid orbitals.
+2|The shape of the BF₃ molecule is|*Trigonal planar|Trigonal pyramidal|Tetrahedral|T-shaped|Boron is sp² with three bond pairs and no lone pair.
+2|The oxidation state of Cr in K₂Cr₂O₇ is|*+6|+7|+3|+12|2(+1) + 2x + 7(−2) = 0 gives x = +6.
+2|The pH of a 0.001 M NaOH solution at 25 °C is|*11|3|10|14|pOH = 3, so pH = 14 − 3 = 11.
+2|A reaction with ΔH > 0 and ΔS > 0 is spontaneous at|*High temperatures|Low temperatures|All temperatures|No temperature|ΔG = ΔH − TΔS becomes negative only when TΔS exceeds ΔH.
+2|For H₂(g) + I₂(g) ⇌ 2HI(g), the relation between Kp and Kc is|*Kp = Kc|Kp = Kc·RT|Kp = Kc/RT|Kp = Kc(RT)²|Kp = Kc(RT)^Δn and Δn = 2 − 2 = 0.
+2|The value of one faraday is about|*96500 C/mol|9650 C/mol|6.022 × 10²³ C|1.6 × 10⁻¹⁹ C|It is the charge on one mole of electrons: N_A × e ≈ 96500 C.
+2|The van 't Hoff factor of NaCl assuming complete dissociation is|*2|1|3|0.5|NaCl → Na⁺ + Cl⁻ gives two particles per formula unit.
+2|Temporary hardness of water is caused by|*Bicarbonates of Ca and Mg|Chlorides of Ca and Mg|Sulphates of Ca and Mg|Sodium chloride|Ca(HCO₃)₂ and Mg(HCO₃)₂ decompose on boiling and precipitate.
+2|The IUPAC name of CH₃COCH₃ is|*Propanone|Propanal|Ethanone|Propan-2-ol|It is a three-carbon chain with a ketone group on C-2.
+2|The number of structural isomers of C₄H₁₀ is|*2|3|4|1|Only n-butane and 2-methylpropane are possible.
+2|Which of these shows geometrical (cis-trans) isomerism?|*But-2-ene|But-1-ene|Propene|Ethene|In but-2-ene each double-bonded carbon carries two different groups.
+2|Which alcohol gives a positive iodoform test?|*Ethanol|Methanol|Propan-1-ol|Benzyl alcohol|Ethanol is oxidised to CH₃CHO, which has the CH₃CO– group needed.
+2|Benzene mainly undergoes|*Electrophilic substitution|Nucleophilic substitution|Electrophilic addition|Free radical addition|Substitution preserves the stable aromatic π system.
+2|Amino acids in proteins are joined by|*Peptide bonds|Glycosidic bonds|Ester bonds|Hydrogen bonds|The –CO–NH– amide linkage forms between amino acids.
+2|Bakelite is a condensation polymer of phenol and|*Formaldehyde|Acetaldehyde|Ethylene|Urea|Phenol and formaldehyde condense to form the cross-linked resin.
+3|The spin-only magnetic moment of an ion with 3 unpaired electrons is|*3.87 BM|3 BM|2.83 BM|4.90 BM|μ = √(n(n + 2)) = √15 ≈ 3.87 BM.
+3|The shape of XeF₄ is|*Square planar|Tetrahedral|See-saw|Octahedral|Xe has 4 bond pairs and 2 lone pairs (sp³d²); the lone pairs sit trans.
+3|The shape of ClF₃ is|*T-shaped|Trigonal planar|Trigonal pyramidal|See-saw|Cl has 3 bond pairs and 2 lone pairs, with lone pairs in equatorial sp³d positions.
+3|The bond order of N₂⁺ is|*2.5|3|2|3.5|N₂⁺ has 9 bonding and 4 antibonding electrons: (9 − 4)/2 = 2.5.
+3|A buffer has equal concentrations of acetic acid and sodium acetate (pKa = 4.74). Its pH is|*4.74|7|9.26|2.37|Henderson equation: pH = pKa + log 1 = pKa.
+3|If the solubility of CaF₂ is s mol/L, its Ksp is|*4s³|s²|2s³|27s⁴|CaF₂ → Ca²⁺ + 2F⁻, so Ksp = s(2s)² = 4s³.
+3|A first-order reaction is 75% complete after how many half-lives?|*2|3|1.5|4|100% → 50% → 25% remaining takes two half-lives.
+3|For rate = k[A]²[B], doubling both [A] and [B] makes the rate|*8 times|4 times|6 times|2 times|2² × 2 = 8.
+3|The unit of the rate constant of a zero-order reaction is|*mol L⁻¹ s⁻¹|s⁻¹|L mol⁻¹ s⁻¹|L² mol⁻² s⁻¹|For zero order rate = k, so k has the units of rate.
+3|E°(Cu²⁺/Cu) = +0.34 V and E°(Zn²⁺/Zn) = −0.76 V. E° of the Daniell cell is|*1.10 V|0.42 V|−1.10 V|0.76 V|E°cell = E°cathode − E°anode = 0.34 − (−0.76) = 1.10 V.
+3|The charge needed to deposit 1 mol of Al from Al³⁺ is|*3 F|1 F|2 F|1/3 F|Al³⁺ + 3e⁻ → Al needs three moles of electrons.
+3|For N₂(g) + 3H₂(g) → 2NH₃(g), ΔH − ΔU equals|*−2RT|+2RT|−RT|0|Δn_g = 2 − 4 = −2 and ΔH = ΔU + Δn_g RT.
+3|Equimolal aqueous solutions: which has the largest freezing point depression?|*Al₂(SO₄)₃|NaCl|Glucose|K₂SO₄|Al₂(SO₄)₃ gives 5 ions, the largest van 't Hoff factor.
+3|The hybridisation of Co in [Co(NH₃)₆]³⁺ is|*d²sp³|sp³d²|sp³|dsp²|Strong-field NH₃ pairs Co³⁺ 3d⁶ electrons, freeing two inner 3d orbitals.
+3|The number of geometrical isomers of square planar [Pt(NH₃)₂Cl₂] is|*2|0|3|4|Square planar MA₂B₂ has a cis and a trans form.
+3|Which is the strongest base in aqueous solution?|*(CH₃)₂NH|(CH₃)₃N|CH₃NH₂|NH₃|In water, +I effect and solvation together make the secondary amine most basic.
+3|Which alkyl halide reacts fastest by the SN2 mechanism?|*CH₃Br|(CH₃)₃CBr|(CH₃)₂CHBr|CH₃CH₂Br|Methyl carbon has the least steric hindrance to backside attack.
+3|Acid chlorides are reduced to aldehydes in the Rosenmund reaction using|*H₂ with Pd–BaSO₄|LiAlH₄|Zn–Hg with HCl|NaBH₄|The poisoned Pd catalyst stops reduction at the aldehyde stage.
+3|Phenol reacts with bromine water to give|*2,4,6-Tribromophenol|2-Bromophenol|4-Bromophenol|3-Bromophenol|The –OH group strongly activates all ortho and para positions.
+3|Which of these is the strongest acid?|*p-Nitrophenol|Phenol|p-Cresol|Ethanol|The –NO₂ group stabilises the phenoxide ion by resonance and −I effect.
+3|Which of these is a non-reducing sugar?|*Sucrose|Glucose|Maltose|Lactose|In sucrose both anomeric carbons are tied up in the glycosidic link, so none is free.
+3|The number of σ bonds in CH₂=CH–C≡CH is|*7|3|5|10|4 C–H bonds plus 3 C–C σ bonds give 7; the other 3 bonds are π.
+3|Which of these ions is colourless in aqueous solution?|*Zn²⁺|Cu²⁺|Fe³⁺|Ni²⁺|Zn²⁺ is 3d¹⁰, so no d–d transition is possible.
+
+# Mathematics
+1|The value of cos 60° is|*1/2|√3/2|1|0|cos 60° = 1/2 from the 30-60-90 triangle.
+1|The value of 5! is|*120|60|24|720|5 × 4 × 3 × 2 × 1 = 120.
+1|log₂ 32 equals|*5|4|6|16|2⁵ = 32.
+1|The derivative of x³ is|*3x²|x²|3x³|x⁴/4|Power rule: d/dx xⁿ = nxⁿ⁻¹.
+1|The value of cos 0° + sin 90° is|*2|1|0|√2|cos 0° = 1 and sin 90° = 1, so the sum is 2.
+2|If A = {1, 2, 3} and B = {2, 3, 4}, the number of elements in A ∩ B is|*2|1|3|4|A ∩ B = {2, 3}.
+2|The number of relations from a 2-element set to a 3-element set is|*64|6|8|9|A × B has 6 elements, and every subset is a relation: 2⁶ = 64.
+2|The principal value of sin⁻¹(1/2) is|*π/6|π/3|5π/6|π/4|sin(π/6) = 1/2 and π/6 lies in [−π/2, π/2].
+2|The value of sin 15° cos 15° is|*1/4|1/2|√3/4|1|sin 15° cos 15° = ½ sin 30° = 1/4.
+2|The modulus of (1 + i)² is|*2|√2|4|0|(1 + i)² = 1 + 2i − 1 = 2i, whose modulus is 2.
+2|The roots of x² + x + 1 = 0 are|*Non-real complex conjugates|Real and equal|Real and distinct|Both rational|Discriminant = 1 − 4 = −3 < 0.
+2|The sum 1 + 3 + 5 + … up to 20 terms is|*400|200|441|380|The sum of the first n odd numbers is n² = 400.
+2|The 6th term of the GP 3, 6, 12, … is|*96|192|48|36|arⁿ⁻¹ = 3 × 2⁵ = 96.
+2|Two positive numbers have AM 5 and GM 4. The numbers are|*8 and 2|6 and 4|7 and 3|9 and 1|Sum = 10 and product = 16, giving 8 and 2.
+2|How many 3-digit numbers with distinct digits can be formed from 1, 2, 3, 4?|*24|64|12|4|⁴P₃ = 4 × 3 × 2 = 24.
+2|The number of terms in the expansion of (a + b)¹⁰ is|*11|10|20|12|(a + b)ⁿ has n + 1 terms.
+2|The slope of the line through (1, 2) and (3, 8) is|*3|1/3|2|6|m = (8 − 2)/(3 − 1) = 3.
+2|The radius of the circle x² + y² − 6x − 8y = 0 is|*5|10|25|7|Centre (3, 4) and r = √(9 + 16 − 0) = 5.
+2|The focus of the parabola y² = 8x is|*(2, 0)|(8, 0)|(0, 2)|(4, 0)|y² = 4ax with a = 2 has focus (a, 0).
+2|The length of the latus rectum of y² = 12x is|*12|3|6|4|Latus rectum = 4a = 12.
+2|lim (x→2) of (x² − 4)/(x − 2) is|*4|0|2|Undefined|Cancel (x − 2) to get x + 2, which tends to 4.
+2|lim (x→0) of (eˣ − 1)/x is|*1|0|e|Infinity|Standard limit: eˣ = 1 + x + …, so the ratio tends to 1.
+2|The derivative of sin²x is|*sin 2x|2 sin x|cos²x|2 cos x|Chain rule: 2 sin x cos x = sin 2x.
+2|∫₀² x² dx equals|*8/3|4|8|2/3|[x³/3] from 0 to 2 = 8/3.
+2|The value of the determinant with rows (2, 3) and (1, 4) is|*5|11|8|−5|2 × 4 − 3 × 1 = 5.
+2|If A is 2×3 and B is 3×4, the order of AB is|*2 × 4|3 × 3|4 × 2|Undefined|AB has the rows of A and the columns of B.
+2|The unit vector along 3i + 4j is|*(3i + 4j)/5|(3i + 4j)/7|3i + 4j|(4i + 3j)/5|Its magnitude is √(9 + 16) = 5, so divide by 5.
+2|A card is drawn from a pack of 52. The probability that it is a king is|*1/13|1/52|4/13|1/4|There are 4 kings, so 4/52 = 1/13.
+3|If f(x) = 2x + 3, then f⁻¹(x) is|*(x − 3)/2|(x + 3)/2|2x − 3|1/(2x + 3)|Solve y = 2x + 3 for x: x = (y − 3)/2.
+3|The domain of √(4 − x²) is|*[−2, 2]|(−2, 2)|[0, 2]|All real numbers|Need 4 − x² ≥ 0, so x² ≤ 4.
+3|The value of tan 75° is|*2 + √3|2 − √3|√3 + 1|1/√3|tan(45° + 30°) = (√3 + 1)/(√3 − 1) = 2 + √3.
+3|The maximum value of 3 sin x + 4 cos x is|*5|7|4|1|The maximum of a sin x + b cos x is √(a² + b²) = 5.
+3|The principal argument of −1 + i is|*3π/4|π/4|−π/4|5π/4|The point lies in the second quadrant, at 45° above the negative x-axis.
+3|If α, β are roots of x² − 3x + 2 = 0, the equation with roots 1/α, 1/β is|*2x² − 3x + 1 = 0|x² − 3x + 2 = 0|2x² + 3x + 1 = 0|x² − 2x + 3 = 0|Replace x by 1/x and clear denominators: 2x² − 3x + 1 = 0.
+3|The number of arrangements of the letters of BANANA is|*60|720|120|180|6!/(3! · 2!) = 720/12 = 60.
+3|The term independent of x in (x + 1/x)⁸ is|*70|56|28|8|General term ⁸Cᵣ x^(8 − 2r); r = 4 gives ⁸C₄ = 70.
+3|The sum 1/(1·2) + 1/(2·3) + … + 1/(9·10) equals|*9/10|1|10/11|1/10|Each term is 1/n − 1/(n + 1), which telescopes to 1 − 1/10.
+3|The distance between the lines 3x + 4y = 5 and 3x + 4y = 15 is|*2|10|5|1|abs(15 − 5)/√(3² + 4²) = 10/5 = 2.
+3|The eccentricity of the hyperbola x²/9 − y²/16 = 1 is|*5/3|4/3|5/4|3/5|e² = 1 + b²/a² = 1 + 16/9 = 25/9.
+3|f(x) = x³ − 3x has a local maximum at x =|*−1|1|0|3|f′(x) = 3x² − 3 = 0 at x = ±1, and f″(−1) = −6 < 0.
+3|The value of c given by the mean value theorem for f(x) = x² on [0, 2] is|*1|0|2|1/2|f′(c) = (4 − 0)/(2 − 0) = 2, and 2c = 2 gives c = 1.
+3|∫ ln x dx equals|*x ln x − x + C|1/x + C|x ln x + C|(ln x)²/2 + C|By parts with u = ln x and dv = dx.
+3|∫₀^(π/2) sin²x dx equals|*π/4|π/2|1/2|π|It equals the same integral of cos²x, and the two add to π/2.
+3|The integrating factor of dy/dx + y/x = x² is|*x|1/x|eˣ|ln x|IF = e^(∫ 1/x dx) = e^(ln x) = x.
+3|A is a 3×3 matrix with det A = 5. Then det(adj A) is|*25|5|125|1/5|det(adj A) = (det A)ⁿ⁻¹ = 5² = 25.
+3|The scalar projection of 2i + 3j on i + j is|*5/√2|5|5/2|√13|a·b / abs(b) = (2 + 3)/√2 = 5/√2.
+3|The area of the parallelogram with adjacent sides i + j and i − j is|*2|1|√2|0|(i + j) × (i − j) = −2k, whose magnitude is 2.
+3|P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2. Then P(A given B) is|*1/2|2/5|1/5|4/5|P(A ∩ B)/P(B) = 0.2/0.4 = 1/2.
+3|The variance of 1, 2, 3, 4, 5 is|*2|3|2.5|√2|Mean is 3; squared deviations 4, 1, 0, 1, 4 sum to 10, and 10/5 = 2.
+3|A fair coin is tossed 3 times. The probability of exactly 2 heads is|*3/8|1/8|1/2|2/3|³C₂ × (1/2)³ = 3/8.

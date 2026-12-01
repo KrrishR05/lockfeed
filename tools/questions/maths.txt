@@ -1,0 +1,28 @@
+# Number sense
+1|What is the smallest prime number?|*2|1|3|0
+2|How many prime numbers are there between 1 and 20?|*8|7|9|10|2, 3, 5, 7, 11, 13, 17, 19.
+2|Which number is divisible by 9?|*729|724|731|802|Digit sum 18 is divisible by 9.
+2|Which number is divisible by 11?|*121|111|131|222|121 = 11 × 11.
+2|What is 0! (zero factorial)?|*1|0|Undefined|Infinity
+2|What is the square root of 0.04?|*0.2|0.02|2|0.002
+2|What is 1/8 as a percentage?|*12.5%|8%|18%|12%
+2|What is 3/5 as a decimal?|*0.6|0.35|0.53|0.65
+2|Which fraction is the largest?|*3/4|2/3|5/8|7/12
+2|What is the value of π to two decimal places?|*3.14|3.12|3.16|3.41
+2|What is the sum of the interior angles of a triangle?|*180°|360°|90°|270°
+2|What is the sum of the interior angles of a hexagon?|*720°|540°|360°|900°
+2|The area of a circle with radius 7 cm (π ≈ 22/7) is|*154 cm²|44 cm²|49 cm²|144 cm²
+2|The perimeter of a square with side 9 cm is|*36 cm|81 cm|18 cm|27 cm
+2|A right triangle has legs 5 and 12. Its hypotenuse is|*13|17|11|15
+3|What is the sum of the first 20 odd numbers?|*400|200|420|380|The sum of the first n odd numbers is n².
+3|How many zeros are at the end of 25! ?|*6|5|4|7|⌊25/5⌋ + ⌊25/25⌋ = 6.
+3|What is the last digit of 7²⁰²⁴?|*1|7|9|3|Last digits of 7ⁿ cycle 7, 9, 3, 1; 2024 is divisible by 4.
+3|If x + 1/x = 3, what is x² + 1/x²?|*7|9|8|11|(x + 1/x)² − 2 = 9 − 2.
+2|What is 25% of 25% of 1600?|*100|400|25|200
+2|If 3x = 81, then x is|*27|24|78|3
+2|What is (−3)²?|*9|−9|6|−6
+2|What is 10⁰?|*1|0|10|Undefined
+2|Simplify: 2³ × 2⁴|*2⁷|2¹²|4⁷|2¹
+3|How many diagonals does a decagon (10 sides) have?|*35|45|20|40|n(n − 3)/2.
+2|The HCF of 12 and 18 is|*6|3|36|2
+2|The LCM of 4 and 6 is|*12|24|2|10

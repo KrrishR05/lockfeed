@@ -1,0 +1,144 @@
+# Synonyms
+1|Choose the synonym of 'Happy'.|*Joyful|Sad|Angry|Tired
+2|Choose the synonym of 'Abundant'.|*Plentiful|Scarce|Rare|Tiny
+2|Choose the synonym of 'Benevolent'.|*Kind|Cruel|Greedy|Lazy
+2|Choose the synonym of 'Candid'.|*Frank|Secretive|Shy|Angry
+2|Choose the synonym of 'Diligent'.|*Hard-working|Careless|Idle|Clever
+2|Choose the synonym of 'Eloquent'.|*Articulate|Silent|Clumsy|Rude
+2|Choose the synonym of 'Frugal'.|*Thrifty|Wasteful|Generous|Rich
+2|Choose the synonym of 'Gregarious'.|*Sociable|Lonely|Hostile|Quiet
+2|Choose the synonym of 'Hostile'.|*Unfriendly|Welcoming|Calm|Gentle
+2|Choose the synonym of 'Inevitable'.|*Unavoidable|Unlikely|Optional|Uncertain
+2|Choose the synonym of 'Lucid'.|*Clear|Confusing|Dark|Heavy
+2|Choose the synonym of 'Meticulous'.|*Careful|Sloppy|Quick|Lazy
+3|Choose the synonym of 'Obsequious'.|*Servile|Arrogant|Independent|Rebellious
+3|Choose the synonym of 'Ephemeral'.|*Short-lived|Eternal|Heavy|Ancient
+3|Choose the synonym of 'Ubiquitous'.|*Everywhere|Rare|Unique|Hidden
+3|Choose the synonym of 'Laconic'.|*Brief|Talkative|Lazy|Cheerful
+3|Choose the synonym of 'Sagacious'.|*Wise|Foolish|Angry|Timid
+2|Choose the synonym of 'Vivid'.|*Bright|Dull|Faint|Pale
+2|Choose the synonym of 'Wane'.|*Decrease|Grow|Shine|Expand
+3|Choose the synonym of 'Pragmatic'.|*Practical|Idealistic|Romantic|Careless
+# Antonyms
+1|Choose the antonym of 'Ancient'.|*Modern|Old|Historic|Aged
+2|Choose the antonym of 'Generous'.|*Stingy|Kind|Liberal|Charitable
+2|Choose the antonym of 'Expand'.|*Contract|Enlarge|Spread|Extend
+2|Choose the antonym of 'Humble'.|*Arrogant|Modest|Meek|Simple
+2|Choose the antonym of 'Optimistic'.|*Pessimistic|Hopeful|Cheerful|Positive
+2|Choose the antonym of 'Transparent'.|*Opaque|Clear|Lucid|Visible
+2|Choose the antonym of 'Victory'.|*Defeat|Triumph|Success|Win
+2|Choose the antonym of 'Scarce'.|*Abundant|Rare|Few|Limited
+3|Choose the antonym of 'Verbose'.|*Concise|Wordy|Lengthy|Talkative
+3|Choose the antonym of 'Benign'.|*Malignant|Gentle|Kind|Harmless
+3|Choose the antonym of 'Ostentatious'.|*Modest|Showy|Flashy|Grand
+2|Choose the antonym of 'Permanent'.|*Temporary|Lasting|Stable|Fixed
+2|Choose the antonym of 'Reject'.|*Accept|Refuse|Deny|Decline
+3|Choose the antonym of 'Ameliorate'.|*Worsen|Improve|Help|Ease
+# Idioms
+2|'Break the ice' means|*To start a conversation in an awkward situation|To destroy something|To feel cold|To win a game
+2|'A piece of cake' means|*Something very easy|A dessert|A small share|Something expensive
+2|'Hit the nail on the head' means|*To be exactly right|To hurt yourself|To build something|To make a mistake
+2|'Once in a blue moon' means|*Very rarely|Every month|At night|Never
+2|'Spill the beans' means|*To reveal a secret|To waste food|To cook badly|To be clumsy
+2|'Under the weather' means|*Feeling unwell|Being outdoors|Being sad about rain|Travelling
+2|'Bite the bullet' means|*To face something difficult bravely|To get hurt|To eat quickly|To attack
+2|'Cost an arm and a leg' means|*Very expensive|Very dangerous|Painful|Cheap
+2|'Let the cat out of the bag' means|*To reveal a secret by mistake|To free a pet|To start a fight|To go shopping
+2|'Burn the midnight oil' means|*To work late into the night|To waste fuel|To start a fire|To sleep early
+2|'Beat around the bush' means|*To avoid the main topic|To search carefully|To garden|To fight
+3|'A red herring' is|*Something that misleads or distracts|A rare fish|A danger sign|A secret code
+3|'To bell the cat' means|*To take on a risky task for the good of others|To tame a pet|To raise an alarm falsely|To give up
+3|'Achilles' heel' means|*A weak point|A strong defence|A fast runner|An injury
+2|'The ball is in your court' means|*It is your decision or turn now|You are winning|You lost the game|You should play sport
+# One-word substitution
+2|One who knows everything|*Omniscient|Omnipotent|Omnipresent|Optimist
+2|One who is present everywhere|*Omnipresent|Omniscient|Omnipotent|Ubiquity
+2|A person who does not believe in God|*Atheist|Theist|Agnostic|Pagan
+2|A person who is new to a field|*Novice|Veteran|Expert|Mentor
+2|A word opposite in meaning to another|*Antonym|Synonym|Homonym|Acronym
+2|Fear of heights|*Acrophobia|Claustrophobia|Hydrophobia|Agoraphobia
+2|Fear of closed spaces|*Claustrophobia|Acrophobia|Xenophobia|Nyctophobia
+2|A speech made without preparation|*Extempore|Monologue|Soliloquy|Dialogue
+2|A place where bees are kept|*Apiary|Aviary|Aquarium|Nursery
+2|A place where birds are kept|*Aviary|Apiary|Hatchery|Kennel
+3|One who walks in sleep|*Somnambulist|Insomniac|Hypnotist|Narcoleptic
+3|A government by the rich|*Plutocracy|Autocracy|Democracy|Theocracy
+2|Life history of a person written by himself or herself|*Autobiography|Biography|Memoir by others|Diary
+2|A person who loves books|*Bibliophile|Philanthropist|Linguist|Lexicographer
+3|A person who hates mankind|*Misanthrope|Philanthropist|Misogynist|Introvert
+# Grammar
+1|Choose the correct sentence.|*She goes to school every day.|She go to school every day.|She going to school every day.|She gone to school every day.
+2|Fill in the blank: He has been living here ___ 2015.|*since|for|from|by
+2|Fill in the blank: I have been waiting ___ two hours.|*for|since|from|at
+2|Fill in the blank: Neither the teacher nor the students ___ present.|*were|was|is|has been|With 'neither…nor', the verb agrees with the nearer subject.
+2|Fill in the blank: Each of the boys ___ a book.|*has|have|are having|were having
+2|Choose the correctly spelled word.|*Accommodation|Accomodation|Acommodation|Accommadation
+2|Choose the correctly spelled word.|*Necessary|Neccessary|Necessery|Nesessary
+2|Choose the correctly spelled word.|*Definitely|Definately|Defenitely|Definitly
+3|Choose the correctly spelled word.|*Conscientious|Consciencious|Conscientous|Concientious
+2|The plural of 'criterion' is|*Criteria|Criterions|Criterias|Criterion
+2|The plural of 'phenomenon' is|*Phenomena|Phenomenons|Phenomenas|Phenomenon
+2|Fill in the blank: If I ___ you, I would apologise.|*were|was|am|be|The subjunctive uses 'were'.
+2|Fill in the blank: She is good ___ mathematics.|*at|in|on|with
+2|Change to passive: 'She wrote a letter.'|*A letter was written by her.|A letter is written by her.|A letter has been written by her.|A letter was wrote by her.
+2|Choose the correct indirect speech: He said, "I am tired."|*He said that he was tired.|He said that I am tired.|He says he was tired.|He said that he is being tired.
+2|Which word is an adverb in 'She sings beautifully'?|*beautifully|sings|she|None
+2|Which is a conjunction?|*Although|Quickly|Beautiful|Under
+2|Fill in the blank: This is ___ honest man.|*an|a|the|no article|'Honest' begins with a vowel sound.
+2|Fill in the blank: ___ Ganga is a holy river.|*The|A|An|No article
+3|Identify the error: 'One of my friend is a doctor.'|*friend → friends|is → are|a → the|No error
+3|Fill in the blank: Hardly had I reached the station ___ the train left.|*when|than|then|that
+3|Fill in the blank: No sooner had he arrived ___ it started raining.|*than|when|then|as
+# Confusing words
+2|Which word means 'to have an effect on'?|*Affect|Effect|Afect|Efect
+2|'Their', 'there' or 'they're': ___ going to the market.|*They're|Their|There|Theyre
+2|Choose the right word: The weather ___ nice today.|*is|are|be|were
+2|'Principal' (as a noun) usually means|*The head of a school|A rule or belief|A small amount|A building
+2|'Stationary' means|*Not moving|Writing materials|Temporary|Moving slowly
+2|'Complement' means|*Something that completes|Praise|A free gift|A complaint
+
+# Synonyms
+2|Choose the synonym of 'Ambiguous'.|*Unclear|Definite|Obvious|Precise|Ambiguous means having more than one possible meaning.
+2|Choose the synonym of 'Brisk'.|*Quick|Slow|Lazy|Dull|Brisk means active and fast.
+2|Choose the synonym of 'Conceal'.|*Hide|Reveal|Show|Display|To conceal something is to keep it hidden.
+2|Choose the synonym of 'Feeble'.|*Weak|Strong|Brave|Loud|Feeble means lacking strength.
+3|Choose the synonym of 'Audacious'.|*Bold|Timid|Careful|Polite|Audacious means daring and willing to take risks.
+2|Choose the synonym of 'Cordial'.|*Friendly|Hostile|Formal|Cold|Cordial means warm and friendly.
+3|Choose the synonym of 'Mitigate'.|*Lessen|Worsen|Ignore|Create|To mitigate is to make something less severe.
+3|Choose the synonym of 'Zenith'.|*Peak|Bottom|Base|Edge|The zenith is the highest point.
+# Antonyms
+2|Choose the antonym of 'Arrival'.|*Departure|Entry|Coming|Approach|Arrival is coming; departure is leaving.
+2|Choose the antonym of 'Brave'.|*Cowardly|Bold|Fearless|Daring|Brave means facing danger; cowardly means avoiding it out of fear.
+2|Choose the antonym of 'Compulsory'.|*Optional|Mandatory|Required|Necessary|Compulsory means required; optional means left to choice.
+2|Choose the antonym of 'Rigid'.|*Flexible|Stiff|Firm|Hard|Rigid means unable to bend; flexible means able to bend.
+2|Choose the antonym of 'Prosperity'.|*Poverty|Wealth|Success|Growth|Prosperity is wealth and success; poverty is its opposite.
+3|Choose the antonym of 'Frivolous'.|*Serious|Silly|Playful|Trivial|Frivolous means not serious or important.
+3|Choose the antonym of 'Lethargic'.|*Energetic|Sluggish|Tired|Lazy|Lethargic means lacking energy.
+3|Choose the antonym of 'Obscure'.|*Famous|Unknown|Hidden|Vague|Obscure means little known, so famous is the opposite.
+# Idioms
+2|'Call it a day' means|*To stop working for now|To name a date|To start early|To phone someone|It means deciding to stop an activity for the time being.
+2|'Turn a deaf ear' means|*To ignore a request|To lose hearing|To listen closely|To speak loudly|It means deliberately refusing to listen.
+2|'Add fuel to the fire' means|*To make a bad situation worse|To cook food|To help someone|To calm things down|It means doing something that makes a conflict worse.
+2|'At the eleventh hour' means|*At the last moment|Late at night|Very early|On time|It means at the latest possible time.
+2|'In hot water' means|*In trouble|Taking a bath|Very angry|Feeling warm|It means being in a difficult or troublesome situation.
+3|'A white elephant' is|*A costly but useless possession|A rare animal|A symbol of peace|A big achievement|It is something that costs a lot to keep but is of little use.
+3|'To cry over spilt milk' means|*To regret what cannot be undone|To waste food|To cry loudly|To clean up a mess|It means wasting time grieving over a past loss.
+3|'To get cold feet' means|*To feel nervous before an event|To fall ill|To be unfriendly|To walk slowly|It means losing courage just before doing something.
+# Grammar
+2|Fill in the blank: The news ___ very good today.|*is|are|were|have been|'News' is uncountable and takes a singular verb.
+2|Fill in the blank: She is senior ___ me.|*to|than|from|over|Senior, junior, superior and inferior take 'to', not 'than'.
+2|Fill in the blank: He prefers tea ___ coffee.|*to|than|over|from|'Prefer' is followed by 'to' when comparing two things.
+2|Fill in the blank: The sun ___ in the east.|*rises|rose|is rising|rise|Universal truths use the simple present tense.
+3|Identify the error: 'He did not knew the answer.'|*knew should be know|did should be does|not should be no|No error|After 'did', the verb takes its base form.
+2|Change to passive: 'They are building a bridge.'|*A bridge is being built by them.|A bridge was being built by them.|A bridge is built by them.|A bridge has been built by them.|The present continuous passive uses 'is being' + past participle.
+2|Fill in the blank: I am looking forward to ___ you.|*meeting|meet|met|have met|In 'look forward to', 'to' is a preposition, so a gerund follows.
+3|Fill in the blank: The number of students ___ increasing.|*is|are|were|have|'The number of' takes a singular verb, unlike 'a number of'.
+# One-word substitution
+2|A person who speaks two languages|*Bilingual|Polyglot|Linguist|Translator|Bi means two; a polyglot speaks many languages.
+2|The killing of one's own father|*Patricide|Matricide|Fratricide|Homicide|Pater means father; matricide is killing one's mother.
+2|A remedy that counteracts a poison|*Antidote|Antiseptic|Antibiotic|Vaccine|An antidote neutralises the effect of a poison.
+2|A list of items to be discussed at a meeting|*Agenda|Minutes|Memo|Notice|The agenda is set before a meeting; minutes record it afterwards.
+2|One who eats no meat, eggs or dairy|*Vegan|Vegetarian|Herbivore|Omnivore|A vegan avoids all animal products, unlike a vegetarian.
+3|Handwriting that cannot be read|*Illegible|Ineligible|Invisible|Indelible|Illegible means not clear enough to read.
+3|A person unaffected by pleasure or pain|*Stoic|Hedonist|Cynic|Epicure|A stoic endures pain and pleasure without showing feeling.
+3|A word that reads the same backwards|*Palindrome|Anagram|Homophone|Acronym|Words like 'level' and 'madam' are palindromes.

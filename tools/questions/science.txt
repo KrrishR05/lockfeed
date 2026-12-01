@@ -1,0 +1,151 @@
+# Physics around you
+1|What is the speed of light in vacuum (approx.)?|*3 × 10⁸ m/s|3 × 10⁶ m/s|3 × 10⁵ m/s|340 m/s
+1|What is the approximate speed of sound in air at room temperature?|*343 m/s|1500 m/s|30 m/s|3000 m/s
+2|Why does the sky look blue?|*Rayleigh scattering of shorter wavelengths|Reflection from oceans|Absorption of red light by ozone|Refraction by clouds
+2|Why do stars twinkle?|*Atmospheric refraction|Their light switches on and off|Reflection by the Moon|Rotation of Earth
+2|A rainbow is formed due to|*Dispersion, refraction and internal reflection in raindrops|Only reflection|Diffraction by dust|Scattering by air molecules
+2|Why does a spoon look bent in a glass of water?|*Refraction|Reflection|Diffraction|Polarisation
+2|Which mirror is used as a rear-view mirror in vehicles?|*Convex mirror|Concave mirror|Plane mirror|Cylindrical mirror|It gives a wider field of view.
+2|Which mirror do dentists use?|*Concave mirror|Convex mirror|Plane mirror|Parabolic convex mirror
+2|Short-sightedness (myopia) is corrected using a|*Concave lens|Convex lens|Bifocal lens|Cylindrical lens
+2|Long-sightedness (hypermetropia) is corrected using a|*Convex lens|Concave lens|Plane glass|Prism
+2|What unit is used to measure electric current?|*Ampere|Volt|Ohm|Watt
+2|A household fuse works on the|*Heating effect of current|Magnetic effect of current|Chemical effect of current|Photoelectric effect
+2|1 kilowatt-hour (one 'unit' of electricity) equals|*3.6 × 10⁶ J|1000 J|3600 J|3.6 × 10³ J
+2|Why do we feel lighter in a lift accelerating downwards?|*Normal force on us decreases|Gravity switches off|Our mass decreases|Air pressure increases
+2|Pressure cookers cook food faster because|*Higher pressure raises the boiling point of water|Steam is lighter|Pressure lowers boiling point|Heat escapes slower
+2|Ice floats on water because|*Ice is less dense than water|Ice is heavier|Water pushes ice up magnetically|Air bubbles in water
+2|Which colour of light has the longest wavelength in the visible spectrum?|*Red|Violet|Green|Blue
+2|Why is it hard to cook food at high altitudes?|*Water boils below 100 °C|Water boils above 100 °C|Oxygen is too low for flames|Food freezes
+2|Sound travels faster in|*Steel|Water|Air|Vacuum
+2|Echoes are caused by|*Reflection of sound|Refraction of sound|Absorption of sound|Diffraction of sound
+2|Bats navigate using|*Ultrasound|Infrasound|Infrared|Radio waves
+2|A microwave oven heats food mainly by exciting|*Water molecules|Metal atoms|Air|Plastic
+# Chemistry around you
+1|What is the chemical formula of water?|*H₂O|CO₂|H₂O₂|O₂
+1|Which gas is much more plentiful in the air we breathe out than in the air we breathe in?|*Carbon dioxide|Oxygen|Nitrogen|Helium
+1|What is the chemical symbol for gold?|*Au|Ag|Gd|Go
+2|What is the chemical symbol for sodium?|*Na|So|Sd|Nd
+2|What is the chemical symbol for iron?|*Fe|Ir|In|I
+2|What is common salt chemically?|*Sodium chloride|Sodium carbonate|Potassium chloride|Calcium carbonate
+2|Baking soda is chemically|*Sodium bicarbonate|Sodium carbonate|Calcium carbonate|Sodium hydroxide
+2|Washing soda is|*Sodium carbonate decahydrate|Sodium bicarbonate|Calcium hydroxide|Bleaching powder
+2|Which gas is known as laughing gas?|*Nitrous oxide|Nitric oxide|Nitrogen dioxide|Carbon monoxide
+2|Which gas is used to fill balloons because it is light and non-flammable?|*Helium|Hydrogen|Neon|Oxygen
+2|Which gas makes up about 78% of Earth's atmosphere?|*Nitrogen|Oxygen|Argon|Carbon dioxide
+2|Vinegar contains which acid?|*Acetic acid|Citric acid|Hydrochloric acid|Lactic acid
+2|Lemons are sour mainly because of|*Citric acid|Acetic acid|Tartaric acid|Oxalic acid
+2|Our stomach produces which acid for digestion?|*Hydrochloric acid|Sulphuric acid|Nitric acid|Acetic acid
+2|Rusting of iron needs|*Oxygen and water|Only oxygen|Only water|Carbon dioxide
+2|Galvanisation coats iron with|*Zinc|Tin|Copper|Chromium
+2|Which metal is liquid at room temperature?|*Mercury|Gallium|Sodium|Lead
+2|Which is the most abundant metal in Earth's crust?|*Aluminium|Iron|Copper|Calcium
+2|The pH of pure water is|*7|0|14|5
+2|Dry ice is solid|*Carbon dioxide|Water|Nitrogen|Ammonia
+2|LPG mainly contains|*Butane and propane|Methane|Ethane|Hydrogen
+2|CNG mainly contains|*Methane|Butane|Propane|Ethanol
+2|Which element is essential for making strong bones and teeth?|*Calcium|Iron|Sodium|Iodine
+2|Iodine deficiency causes|*Goitre|Anaemia|Scurvy|Rickets
+# Space
+1|What is the closest star to Earth?|*The Sun|Proxima Centauri|Sirius|Alpha Centauri A
+2|Light from the Sun takes about how long to reach Earth?|*8 minutes 20 seconds|8 seconds|1 hour|1 day
+2|Which planet is closest to the Sun?|*Mercury|Venus|Earth|Mars
+2|Which planet spins on its side, tilted about 98°?|*Uranus|Neptune|Saturn|Venus
+2|Which planet has the Great Red Spot, a giant storm?|*Jupiter|Saturn|Mars|Neptune
+2|How long does the Moon take to orbit Earth (sidereal)?|*About 27.3 days|About 24 hours|About 365 days|About 7 days
+2|A solar eclipse occurs when|*The Moon comes between the Sun and Earth|Earth comes between the Sun and the Moon|The Sun comes between Earth and the Moon|Mars blocks the Sun
+2|What is a light-year?|*A distance|A unit of time|A unit of brightness|A unit of speed
+2|Which galaxy do we live in?|*The Milky Way|Andromeda|Triangulum|Sombrero
+2|Pluto is now classified as a|*Dwarf planet|Planet|Moon|Asteroid|Reclassified by the IAU in 2006.
+2|Which planet has the most known moons (as of 2025)?|*Saturn|Jupiter|Uranus|Neptune
+2|What causes seasons on Earth?|*The tilt of Earth's axis|Distance from the Sun|Speed of rotation|The Moon
+3|What is the name of the boundary around a black hole beyond which nothing escapes?|*Event horizon|Photon sphere|Singularity|Accretion disc
+# Life science
+1|Which organ pumps blood around the body?|*Heart|Lungs|Liver|Kidney
+1|How many chambers does a human heart have?|*4|2|3|5
+2|Which blood vessels carry blood away from the heart?|*Arteries|Veins|Capillaries|Lymph vessels
+2|Red blood cells get their colour from|*Haemoglobin|Melanin|Chlorophyll|Bilirubin
+2|Which part of the plant conducts water from roots to leaves?|*Xylem|Phloem|Stomata|Cambium
+2|Which part of the plant carries food?|*Phloem|Xylem|Root hair|Epidermis
+2|Which is the largest organ of the human body?|*Skin|Liver|Brain|Lungs
+2|Normal human body temperature is about|*37 °C|35 °C|40 °C|32 °C
+2|Which vitamin does our skin make in sunlight?|*Vitamin D|Vitamin C|Vitamin A|Vitamin K
+2|Animals that eat both plants and animals are called|*Omnivores|Herbivores|Carnivores|Decomposers
+2|Which animal is a mammal that can truly fly?|*Bat|Flying squirrel|Ostrich|Flying fish
+2|Which is the only mammal that lays eggs, along with echidnas?|*Platypus|Kangaroo|Koala|Armadillo
+2|Spiders have how many legs?|*8|6|10|12
+2|Insects have how many legs?|*6|8|4|10
+2|DNA stands for|*Deoxyribonucleic acid|Dinitrogen acid|Deoxyribose nitrate|Dual nucleic acid
+# Technology
+2|Who invented the telephone (first US patent, 1876)?|*Alexander Graham Bell|Thomas Edison|Nikola Tesla|Guglielmo Marconi
+2|Who is credited with inventing the World Wide Web?|*Tim Berners-Lee|Bill Gates|Vint Cerf|Steve Jobs
+2|What does 'GPS' stand for?|*Global Positioning System|General Position Signal|Global Pointing Satellite|Geo Position Service
+2|What does 'Wi-Fi' use to transmit data?|*Radio waves|Infrared light|Sound waves|Cables
+2|An LED is a|*Light-emitting diode|Low-energy display|Liquid electric device|Light energy detector
+2|Which device converts AC to DC?|*Rectifier|Transformer|Inverter|Amplifier
+2|Which device converts DC to AC?|*Inverter|Rectifier|Diode|Capacitor
+2|Solar panels convert sunlight into electricity using|*The photovoltaic effect|Nuclear fusion|Combustion|Electromagnetic induction
+
+# Physics around you
+1|What force pulls objects towards the centre of the Earth?|*Gravity|Magnetism|Friction|Inertia
+1|What is the SI unit of force?|*Newton|Joule|Watt|Pascal
+1|What is the SI unit of energy?|*Joule|Newton|Watt|Volt
+2|What is the SI unit of power?|*Watt|Joule|Ampere|Ohm|One watt is one joule per second.
+2|What does a thermometer measure?|*Temperature|Pressure|Humidity|Heat capacity
+2|At what temperature does water boil at sea level?|*100 °C|90 °C|110 °C|120 °C
+2|What is 0 °C in Fahrenheit?|*32 °F|0 °F|100 °F|212 °F
+2|Which type of energy does a stretched rubber band store?|*Elastic potential energy|Kinetic energy|Thermal energy|Chemical energy
+2|Why does a metal spoon feel colder than a wooden one at the same temperature?|*Metal conducts heat away from your hand faster|Metal is actually colder|Wood makes its own heat|Metal reflects body heat
+2|Which material is a good electrical insulator?|*Rubber|Copper|Aluminium|Silver
+3|Ohm's law relates voltage, current and|*Resistance|Power|Frequency|Capacitance|V = I × R.
+3|A ball thrown straight up has what speed at its highest point?|*Zero|Its starting speed|Half its starting speed|9.8 m/s
+2|What kind of waves does a phone use to make calls?|*Radio waves|Sound waves|X-rays|Ultraviolet waves
+3|Which colour of visible light bends the most in a prism?|*Violet|Red|Yellow|Green|Shorter wavelengths refract more.
+2|Why do we see lightning before we hear thunder?|*Light travels much faster than sound|Thunder happens later|Sound is blocked by clouds|Our eyes react faster than ears
+3|Newton's third law says every action has|*An equal and opposite reaction|A greater reaction|No reaction in space|A delayed reaction
+
+# Chemistry around you
+1|What is the chemical symbol for oxygen?|*O|Ox|Om|Og
+1|What is the chemical symbol for carbon?|*C|Ca|Co|Cr
+2|What is the chemical symbol for silver?|*Ag|Si|Sv|Sl|From the Latin word argentum.
+2|What is the chemical symbol for potassium?|*K|P|Po|Pt|From the Latin word kalium.
+2|Which gas do plants absorb from the air for photosynthesis?|*Carbon dioxide|Oxygen|Nitrogen|Hydrogen
+2|What is the hardest natural substance?|*Diamond|Quartz|Iron|Granite
+2|Diamond and graphite are both made of|*Carbon|Silicon|Calcium|Sulfur
+2|Which gas gives fizzy drinks their bubbles?|*Carbon dioxide|Oxygen|Nitrogen|Helium
+2|A substance with a pH below 7 is|*Acidic|Basic|Neutral|Salty
+3|Which element has the atomic number 1?|*Hydrogen|Helium|Lithium|Oxygen
+3|What is the most abundant element in the universe?|*Hydrogen|Helium|Oxygen|Carbon
+2|Which noble gas is used in bright advertising signs that glow red-orange?|*Neon|Argon|Xenon|Krypton
+3|What do we call a substance that speeds up a reaction without being used up?|*A catalyst|An inhibitor|A solvent|A reactant
+
+# Space
+1|Which planet is known as the Red Planet?|*Mars|Venus|Jupiter|Mercury
+1|What is the largest planet in our solar system?|*Jupiter|Saturn|Neptune|Earth
+2|Which planet is famous for its bright rings?|*Saturn|Mars|Mercury|Venus
+2|Which is the hottest planet in our solar system?|*Venus|Mercury|Mars|Jupiter|Its thick carbon dioxide atmosphere traps heat.
+2|Who was the first person to walk on the Moon?|*Neil Armstrong|Buzz Aldrin|Yuri Gagarin|Michael Collins|Apollo 11, July 1969.
+2|Who was the first human in space?|*Yuri Gagarin|Neil Armstrong|Alan Shepard|John Glenn|Vostok 1, April 1961.
+2|How long does Earth take to orbit the Sun?|*About 365 days|About 30 days|About 24 hours|About 100 days
+2|What is the Sun mainly made of?|*Hydrogen and helium|Oxygen and carbon|Iron and nickel|Nitrogen and neon
+3|Which planet has the shortest day, about 10 hours?|*Jupiter|Earth|Mars|Mercury
+2|A shooting star is actually|*A meteor burning up in the atmosphere|A falling star|A comet hitting Earth|A satellite
+3|The Hubble Space Telescope orbits|*Earth|The Moon|The Sun at a distant point|Mars
+
+# Life science
+1|Which gas do humans need to breathe in to live?|*Oxygen|Carbon dioxide|Nitrogen|Hydrogen
+1|How many bones are in the adult human body?|*206|186|226|306
+2|Which part of the cell holds most of its DNA?|*Nucleus|Cell membrane|Ribosome|Cytoplasm
+2|Which organ filters blood to make urine?|*Kidneys|Liver|Lungs|Stomach
+2|What is the green pigment in plant leaves called?|*Chlorophyll|Carotene|Melanin|Haemoglobin
+2|Which blood cells help fight infection?|*White blood cells|Red blood cells|Platelets|Plasma cells
+2|Which blood cells help blood to clot?|*Platelets|Red blood cells|White blood cells|Stem cells
+2|What is the largest animal that has ever lived?|*Blue whale|African elephant|Megalodon|Brachiosaurus
+2|Which vitamin is mainly found in citrus fruits?|*Vitamin C|Vitamin A|Vitamin D|Vitamin K
+3|Which part of the brain mainly controls balance?|*Cerebellum|Cerebrum|Medulla|Hypothalamus
+2|Frogs belong to which group of animals?|*Amphibians|Reptiles|Mammals|Fish
+2|Which is the smallest bone in the human body?|*Stapes, in the ear|Femur|Phalanx|Patella
+3|Antibiotics work against|*Bacteria|Viruses|All germs equally|Allergies|They don't treat viral infections like colds.
+2|Where in the body does most digestion and absorption of food happen?|*Small intestine|Stomach|Large intestine|Mouth
+2|What do bees collect from flowers to make honey?|*Nectar|Pollen only|Sap|Dew
+3|How many pairs of chromosomes do humans usually have?|*23|46|21|24

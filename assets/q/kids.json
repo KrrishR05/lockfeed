@@ -1,0 +1,1682 @@
+[
+ {
+  "id": "kids:0",
+  "q": "How many legs does a spider have?",
+  "o": [
+   "8",
+   "6",
+   "4",
+   "10"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "Spiders have 8 legs. Insects have 6."
+ },
+ {
+  "id": "kids:1",
+  "q": "How many legs does an insect have?",
+  "o": [
+   "6",
+   "8",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "All insects have 6 legs."
+ },
+ {
+  "id": "kids:2",
+  "q": "Which animal is called the king of the jungle?",
+  "o": [
+   "Lion",
+   "Elephant",
+   "Tiger",
+   "Bear"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "The lion is often called the king of the jungle."
+ },
+ {
+  "id": "kids:3",
+  "q": "Which is the largest animal in the world?",
+  "o": [
+   "Blue whale",
+   "Elephant",
+   "Giraffe",
+   "Shark"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "The blue whale is the biggest animal ever known."
+ },
+ {
+  "id": "kids:4",
+  "q": "Which is the tallest animal?",
+  "o": [
+   "Giraffe",
+   "Elephant",
+   "Camel",
+   "Horse"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "A giraffe can be over 5 metres tall."
+ },
+ {
+  "id": "kids:5",
+  "q": "Which animal is known as the ship of the desert?",
+  "o": [
+   "Camel",
+   "Horse",
+   "Elephant",
+   "Donkey"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "Camels can walk a long way in the desert without water."
+ },
+ {
+  "id": "kids:6",
+  "q": "A baby cat is called a?",
+  "o": [
+   "Kitten",
+   "Puppy",
+   "Calf",
+   "Cub"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "A baby cat is a kitten."
+ },
+ {
+  "id": "kids:7",
+  "q": "A baby dog is called a?",
+  "o": [
+   "Puppy",
+   "Kitten",
+   "Lamb",
+   "Foal"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "A baby dog is a puppy."
+ },
+ {
+  "id": "kids:8",
+  "q": "A baby cow is called a?",
+  "o": [
+   "Calf",
+   "Kid",
+   "Cub",
+   "Chick"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "A baby cow is a calf."
+ },
+ {
+  "id": "kids:9",
+  "q": "Which animal gives us wool?",
+  "o": [
+   "Sheep",
+   "Cow",
+   "Hen",
+   "Goat"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "Sheep give us wool for warm clothes."
+ },
+ {
+  "id": "kids:10",
+  "q": "Which bird cannot fly?",
+  "o": [
+   "Penguin",
+   "Parrot",
+   "Crow",
+   "Sparrow"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "Penguins swim instead of flying."
+ },
+ {
+  "id": "kids:11",
+  "q": "Where does a bee live?",
+  "o": [
+   "Hive",
+   "Nest",
+   "Den",
+   "Burrow"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "Bees live in a hive."
+ },
+ {
+  "id": "kids:12",
+  "q": "Where does a lion live?",
+  "o": [
+   "Den",
+   "Hive",
+   "Nest",
+   "Stable"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Animals",
+  "e": "A lion's home is called a den."
+ },
+ {
+  "id": "kids:13",
+  "q": "Which animal has a trunk?",
+  "o": [
+   "Elephant",
+   "Rhino",
+   "Hippo",
+   "Horse"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "An elephant uses its trunk to drink and pick things up."
+ },
+ {
+  "id": "kids:14",
+  "q": "Frogs can live on land and in?",
+  "o": [
+   "Water",
+   "Trees only",
+   "Sand only",
+   "Snow only"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Animals",
+  "e": "Frogs are amphibians: they live on land and in water."
+ },
+ {
+  "id": "kids:15",
+  "q": "What is the national animal of India?",
+  "o": [
+   "Tiger",
+   "Lion",
+   "Elephant",
+   "Peacock"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "The Bengal tiger is India's national animal."
+ },
+ {
+  "id": "kids:16",
+  "q": "What is the national bird of India?",
+  "o": [
+   "Peacock",
+   "Parrot",
+   "Sparrow",
+   "Pigeon"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "The peacock is India's national bird."
+ },
+ {
+  "id": "kids:17",
+  "q": "What is the national flower of India?",
+  "o": [
+   "Lotus",
+   "Rose",
+   "Sunflower",
+   "Jasmine"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "The lotus is India's national flower."
+ },
+ {
+  "id": "kids:18",
+  "q": "What is the national fruit of India?",
+  "o": [
+   "Mango",
+   "Apple",
+   "Banana",
+   "Grapes"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "The mango is India's national fruit."
+ },
+ {
+  "id": "kids:19",
+  "q": "What is the capital of India?",
+  "o": [
+   "New Delhi",
+   "Mumbai",
+   "Kolkata",
+   "Chennai"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "New Delhi is the capital of India."
+ },
+ {
+  "id": "kids:20",
+  "q": "How many colours are in India's national flag?",
+  "o": [
+   "3",
+   "2",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "Saffron, white and green, with a blue wheel in the middle."
+ },
+ {
+  "id": "kids:21",
+  "q": "What is in the middle of India's flag?",
+  "o": [
+   "Ashoka Chakra",
+   "A star",
+   "A lion",
+   "A lotus"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "The Ashoka Chakra is a blue wheel with 24 spokes."
+ },
+ {
+  "id": "kids:22",
+  "q": "Who is called the Father of the Nation in India?",
+  "o": [
+   "Mahatma Gandhi",
+   "Jawaharlal Nehru",
+   "Bhagat Singh",
+   "B. R. Ambedkar"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "Mahatma Gandhi led India's freedom struggle with non-violence."
+ },
+ {
+  "id": "kids:23",
+  "q": "When is India's Independence Day?",
+  "o": [
+   "15 August",
+   "26 January",
+   "2 October",
+   "14 November"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "India became independent on 15 August 1947."
+ },
+ {
+  "id": "kids:24",
+  "q": "When is Children's Day celebrated in India?",
+  "o": [
+   "14 November",
+   "15 August",
+   "5 September",
+   "2 October"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "It is the birthday of Jawaharlal Nehru, who loved children."
+ },
+ {
+  "id": "kids:25",
+  "q": "When is Republic Day in India?",
+  "o": [
+   "26 January",
+   "15 August",
+   "2 October",
+   "1 May"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "India",
+  "e": "India's Constitution came into force on 26 January 1950."
+ },
+ {
+  "id": "kids:26",
+  "q": "Which is the longest river in India?",
+  "o": [
+   "Ganga",
+   "Yamuna",
+   "Godavari",
+   "Narmada"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "India",
+  "e": "The Ganga is India's longest river."
+ },
+ {
+  "id": "kids:27",
+  "q": "The Taj Mahal is in which city?",
+  "o": [
+   "Agra",
+   "Delhi",
+   "Jaipur",
+   "Mumbai"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "India",
+  "e": "The Taj Mahal stands in Agra on the Yamuna river."
+ },
+ {
+  "id": "kids:28",
+  "q": "Which is the closest star to Earth?",
+  "o": [
+   "The Sun",
+   "The Moon",
+   "Mars",
+   "The Pole Star"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Space",
+  "e": "The Sun is a star, and it is the closest one to us."
+ },
+ {
+  "id": "kids:29",
+  "q": "Which planet do we live on?",
+  "o": [
+   "Earth",
+   "Mars",
+   "Jupiter",
+   "Venus"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Space",
+  "e": "We live on planet Earth."
+ },
+ {
+  "id": "kids:30",
+  "q": "Which is the biggest planet?",
+  "o": [
+   "Jupiter",
+   "Earth",
+   "Mars",
+   "Saturn"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Space",
+  "e": "Jupiter is the largest planet in our solar system."
+ },
+ {
+  "id": "kids:31",
+  "q": "Which planet is called the red planet?",
+  "o": [
+   "Mars",
+   "Venus",
+   "Jupiter",
+   "Mercury"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Space",
+  "e": "Mars looks red because of rusty dust."
+ },
+ {
+  "id": "kids:32",
+  "q": "Which planet has big rings?",
+  "o": [
+   "Saturn",
+   "Earth",
+   "Mars",
+   "Mercury"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Space",
+  "e": "Saturn's rings are made of ice and rock."
+ },
+ {
+  "id": "kids:33",
+  "q": "How many planets are in our solar system?",
+  "o": [
+   "8",
+   "9",
+   "7",
+   "10"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Space",
+  "e": "Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."
+ },
+ {
+  "id": "kids:34",
+  "q": "Which planet is closest to the Sun?",
+  "o": [
+   "Mercury",
+   "Venus",
+   "Earth",
+   "Mars"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Space",
+  "e": "Mercury is the closest planet to the Sun."
+ },
+ {
+  "id": "kids:35",
+  "q": "What does the Moon go around?",
+  "o": [
+   "Earth",
+   "Sun",
+   "Mars",
+   "Jupiter"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Space",
+  "e": "The Moon orbits the Earth about once a month."
+ },
+ {
+  "id": "kids:36",
+  "q": "Who was the first Indian to go to space?",
+  "o": [
+   "Rakesh Sharma",
+   "Kalpana Chawla",
+   "A. P. J. Abdul Kalam",
+   "Sunita Williams"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Space",
+  "e": "Rakesh Sharma flew to space in 1984."
+ },
+ {
+  "id": "kids:37",
+  "q": "How many days are there in a week?",
+  "o": [
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Time",
+  "e": "Monday to Sunday makes 7 days."
+ },
+ {
+  "id": "kids:38",
+  "q": "How many months are there in a year?",
+  "o": [
+   "12",
+   "10",
+   "11",
+   "13"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Time",
+  "e": "January to December makes 12 months."
+ },
+ {
+  "id": "kids:39",
+  "q": "How many hours are there in a day?",
+  "o": [
+   "24",
+   "12",
+   "20",
+   "30"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Time",
+  "e": "A full day has 24 hours."
+ },
+ {
+  "id": "kids:40",
+  "q": "How many minutes are there in an hour?",
+  "o": [
+   "60",
+   "100",
+   "30",
+   "24"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Time",
+  "e": "One hour has 60 minutes."
+ },
+ {
+  "id": "kids:41",
+  "q": "Which month comes after March?",
+  "o": [
+   "April",
+   "May",
+   "February",
+   "June"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Time",
+  "e": "January, February, March, April."
+ },
+ {
+  "id": "kids:42",
+  "q": "Which day comes after Friday?",
+  "o": [
+   "Saturday",
+   "Thursday",
+   "Sunday",
+   "Monday"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Time",
+  "e": "Friday is followed by Saturday."
+ },
+ {
+  "id": "kids:43",
+  "q": "How many days are there in a leap year?",
+  "o": [
+   "366",
+   "365",
+   "364",
+   "360"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Time",
+  "e": "A leap year has an extra day, 29 February."
+ },
+ {
+  "id": "kids:44",
+  "q": "Which month has the fewest days?",
+  "o": [
+   "February",
+   "April",
+   "June",
+   "November"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Time",
+  "e": "February has 28 days, or 29 in a leap year."
+ },
+ {
+  "id": "kids:45",
+  "q": "What colour do you get by mixing blue and yellow?",
+  "o": [
+   "Green",
+   "Purple",
+   "Orange",
+   "Brown"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Colours",
+  "e": "Blue and yellow make green."
+ },
+ {
+  "id": "kids:46",
+  "q": "What colour do you get by mixing red and yellow?",
+  "o": [
+   "Orange",
+   "Green",
+   "Purple",
+   "Pink"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Colours",
+  "e": "Red and yellow make orange."
+ },
+ {
+  "id": "kids:47",
+  "q": "What colour do you get by mixing red and blue?",
+  "o": [
+   "Purple",
+   "Green",
+   "Orange",
+   "Yellow"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Colours",
+  "e": "Red and blue make purple."
+ },
+ {
+  "id": "kids:48",
+  "q": "How many colours are in a rainbow?",
+  "o": [
+   "7",
+   "5",
+   "6",
+   "9"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Colours",
+  "e": "Violet, indigo, blue, green, yellow, orange and red."
+ },
+ {
+  "id": "kids:49",
+  "q": "What colour is a ripe banana?",
+  "o": [
+   "Yellow",
+   "Blue",
+   "Red",
+   "Purple"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Colours",
+  "e": "Ripe bananas are yellow."
+ },
+ {
+  "id": "kids:50",
+  "q": "How many sides does a triangle have?",
+  "o": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Shapes",
+  "e": "Tri means three: a triangle has 3 sides."
+ },
+ {
+  "id": "kids:51",
+  "q": "How many sides does a square have?",
+  "o": [
+   "4",
+   "3",
+   "5",
+   "6"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Shapes",
+  "e": "A square has 4 equal sides."
+ },
+ {
+  "id": "kids:52",
+  "q": "Which shape has no corners?",
+  "o": [
+   "Circle",
+   "Square",
+   "Triangle",
+   "Rectangle"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Shapes",
+  "e": "A circle is round and has no corners."
+ },
+ {
+  "id": "kids:53",
+  "q": "How many sides does a hexagon have?",
+  "o": [
+   "6",
+   "5",
+   "8",
+   "7"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Shapes",
+  "e": "Hex means six."
+ },
+ {
+  "id": "kids:54",
+  "q": "How many sides does a pentagon have?",
+  "o": [
+   "5",
+   "6",
+   "4",
+   "8"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Shapes",
+  "e": "Penta means five."
+ },
+ {
+  "id": "kids:55",
+  "q": "What is the opposite of 'hot'?",
+  "o": [
+   "Cold",
+   "Warm",
+   "Big",
+   "Fast"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "Hot and cold are opposites."
+ },
+ {
+  "id": "kids:56",
+  "q": "What is the opposite of 'big'?",
+  "o": [
+   "Small",
+   "Tall",
+   "Long",
+   "Wide"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "Big and small are opposites."
+ },
+ {
+  "id": "kids:57",
+  "q": "What is the opposite of 'happy'?",
+  "o": [
+   "Sad",
+   "Glad",
+   "Kind",
+   "Funny"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "Happy and sad are opposites."
+ },
+ {
+  "id": "kids:58",
+  "q": "What is the opposite of 'day'?",
+  "o": [
+   "Night",
+   "Morning",
+   "Noon",
+   "Sun"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "Day and night are opposites."
+ },
+ {
+  "id": "kids:59",
+  "q": "Which word rhymes with 'cat'?",
+  "o": [
+   "Hat",
+   "Dog",
+   "Cup",
+   "Sun"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "Cat and hat end with the same sound."
+ },
+ {
+  "id": "kids:60",
+  "q": "Which word rhymes with 'ball'?",
+  "o": [
+   "Tall",
+   "Bat",
+   "Bell",
+   "Bowl"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "Ball and tall end with the same sound."
+ },
+ {
+  "id": "kids:61",
+  "q": "Which of these is a vowel?",
+  "o": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "The vowels are A, E, I, O and U."
+ },
+ {
+  "id": "kids:62",
+  "q": "How many letters are in the English alphabet?",
+  "o": [
+   "26",
+   "24",
+   "25",
+   "28"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "English",
+  "e": "A to Z makes 26 letters."
+ },
+ {
+  "id": "kids:63",
+  "q": "Which is the correct spelling?",
+  "o": [
+   "Elephant",
+   "Elefant",
+   "Elephent",
+   "Eliphant"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "E-L-E-P-H-A-N-T."
+ },
+ {
+  "id": "kids:64",
+  "q": "Which is the correct spelling?",
+  "o": [
+   "Beautiful",
+   "Beautyful",
+   "Beutiful",
+   "Beautifull"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "B-E-A-U-T-I-F-U-L."
+ },
+ {
+  "id": "kids:65",
+  "q": "Which is the correct spelling?",
+  "o": [
+   "Friend",
+   "Freind",
+   "Frend",
+   "Friand"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "Remember: 'i before e' in friend."
+ },
+ {
+  "id": "kids:66",
+  "q": "What is the plural of 'child'?",
+  "o": [
+   "Children",
+   "Childs",
+   "Childes",
+   "Childrens"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "One child, many children."
+ },
+ {
+  "id": "kids:67",
+  "q": "What is the plural of 'mouse'?",
+  "o": [
+   "Mice",
+   "Mouses",
+   "Meese",
+   "Mices"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "One mouse, many mice."
+ },
+ {
+  "id": "kids:68",
+  "q": "Which word is a naming word (noun)?",
+  "o": [
+   "Table",
+   "Run",
+   "Quickly",
+   "Blue"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "A noun names a person, place or thing."
+ },
+ {
+  "id": "kids:69",
+  "q": "Which word is an action word (verb)?",
+  "o": [
+   "Jump",
+   "Chair",
+   "Happy",
+   "Green"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "A verb tells us what someone does."
+ },
+ {
+  "id": "kids:70",
+  "q": "Which word describes something (adjective)?",
+  "o": [
+   "Tall",
+   "Sing",
+   "Book",
+   "Slowly"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "An adjective describes a noun, like a tall tree."
+ },
+ {
+  "id": "kids:71",
+  "q": "Choose the right word: 'She ___ to school every day.'",
+  "o": [
+   "goes",
+   "go",
+   "going",
+   "gone"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "With she, he or it we say 'goes'."
+ },
+ {
+  "id": "kids:72",
+  "q": "Choose the right word: 'I have ___ apple.'",
+  "o": [
+   "an",
+   "a",
+   "two",
+   "many"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "English",
+  "e": "We use 'an' before a vowel sound."
+ },
+ {
+  "id": "kids:73",
+  "q": "What do plants need to make food?",
+  "o": [
+   "Sunlight",
+   "Darkness",
+   "Milk",
+   "Sand only"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "Plants use sunlight, water and air to make food."
+ },
+ {
+  "id": "kids:74",
+  "q": "Which part of the plant is under the soil?",
+  "o": [
+   "Root",
+   "Leaf",
+   "Flower",
+   "Fruit"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "Roots hold the plant and drink water."
+ },
+ {
+  "id": "kids:75",
+  "q": "What do we breathe in to stay alive?",
+  "o": [
+   "Oxygen",
+   "Smoke",
+   "Water",
+   "Sand"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Science",
+  "e": "Our body needs oxygen from the air."
+ },
+ {
+  "id": "kids:76",
+  "q": "Water turns into ice when it is very?",
+  "o": [
+   "Cold",
+   "Hot",
+   "Windy",
+   "Dark"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "Water freezes into ice at 0 degrees Celsius."
+ },
+ {
+  "id": "kids:77",
+  "q": "Which body part do we use to see?",
+  "o": [
+   "Eyes",
+   "Ears",
+   "Nose",
+   "Hands"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "We see with our eyes."
+ },
+ {
+  "id": "kids:78",
+  "q": "Which body part do we use to hear?",
+  "o": [
+   "Ears",
+   "Eyes",
+   "Tongue",
+   "Feet"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "We hear with our ears."
+ },
+ {
+  "id": "kids:79",
+  "q": "How many bones does an adult human have?",
+  "o": [
+   "206",
+   "106",
+   "306",
+   "26"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Science",
+  "e": "An adult skeleton has 206 bones."
+ },
+ {
+  "id": "kids:80",
+  "q": "Which organ pumps blood around the body?",
+  "o": [
+   "Heart",
+   "Brain",
+   "Lungs",
+   "Stomach"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Science",
+  "e": "The heart pumps blood all day and night."
+ },
+ {
+  "id": "kids:81",
+  "q": "Which organ helps us breathe?",
+  "o": [
+   "Lungs",
+   "Heart",
+   "Liver",
+   "Kidneys"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Science",
+  "e": "Our lungs take in air."
+ },
+ {
+  "id": "kids:82",
+  "q": "What gives us light during the day?",
+  "o": [
+   "The Sun",
+   "The Moon",
+   "Stars",
+   "Clouds"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "Daylight comes from the Sun."
+ },
+ {
+  "id": "kids:83",
+  "q": "Rain falls from?",
+  "o": [
+   "Clouds",
+   "Trees",
+   "Mountains",
+   "Rivers"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Science",
+  "e": "Clouds are made of tiny water drops that fall as rain."
+ },
+ {
+  "id": "kids:84",
+  "q": "A magnet pulls things made of?",
+  "o": [
+   "Iron",
+   "Wood",
+   "Plastic",
+   "Paper"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Science",
+  "e": "Magnets attract iron and steel."
+ },
+ {
+  "id": "kids:85",
+  "q": "What is the boiling point of water?",
+  "o": [
+   "100 °C",
+   "50 °C",
+   "0 °C",
+   "200 °C"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Science",
+  "e": "Water boils at 100 degrees Celsius at sea level."
+ },
+ {
+  "id": "kids:86",
+  "q": "Which of these is a fruit?",
+  "o": [
+   "Apple",
+   "Carrot",
+   "Potato",
+   "Onion"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Food",
+  "e": "An apple is a fruit; the others are vegetables."
+ },
+ {
+  "id": "kids:87",
+  "q": "Which of these is a vegetable?",
+  "o": [
+   "Carrot",
+   "Mango",
+   "Banana",
+   "Grapes"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Food",
+  "e": "A carrot is a vegetable."
+ },
+ {
+  "id": "kids:88",
+  "q": "Milk gives us which nutrient for strong bones?",
+  "o": [
+   "Calcium",
+   "Sugar",
+   "Salt",
+   "Oil"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Food",
+  "e": "Calcium in milk helps bones and teeth."
+ },
+ {
+  "id": "kids:89",
+  "q": "Which food is a good source of protein?",
+  "o": [
+   "Dal (lentils)",
+   "Sugar",
+   "Chips",
+   "Cold drink"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Food",
+  "e": "Dal, eggs and beans give us protein."
+ },
+ {
+  "id": "kids:90",
+  "q": "Which is the hottest season in India?",
+  "o": [
+   "Summer",
+   "Winter",
+   "Monsoon",
+   "Spring"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Nature",
+  "e": "Summer is the hottest season."
+ },
+ {
+  "id": "kids:91",
+  "q": "In which season does it rain the most in India?",
+  "o": [
+   "Monsoon",
+   "Summer",
+   "Winter",
+   "Spring"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Nature",
+  "e": "The monsoon brings heavy rain."
+ },
+ {
+  "id": "kids:92",
+  "q": "Which is the largest ocean?",
+  "o": [
+   "Pacific Ocean",
+   "Indian Ocean",
+   "Atlantic Ocean",
+   "Arctic Ocean"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Nature",
+  "e": "The Pacific is the biggest ocean on Earth."
+ },
+ {
+  "id": "kids:93",
+  "q": "Which is the highest mountain in the world?",
+  "o": [
+   "Mount Everest",
+   "K2",
+   "Kanchenjunga",
+   "Mount Kilimanjaro"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Nature",
+  "e": "Mount Everest is about 8,849 metres tall."
+ },
+ {
+  "id": "kids:94",
+  "q": "Which is the largest desert in India?",
+  "o": [
+   "Thar Desert",
+   "Sahara Desert",
+   "Gobi Desert",
+   "Kalahari Desert"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Nature",
+  "e": "The Thar Desert is in Rajasthan."
+ },
+ {
+  "id": "kids:95",
+  "q": "How many continents are there?",
+  "o": [
+   "7",
+   "5",
+   "6",
+   "8"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Nature",
+  "e": "Asia, Africa, North America, South America, Antarctica, Europe and Australia."
+ },
+ {
+  "id": "kids:96",
+  "q": "Which continent do we live on in India?",
+  "o": [
+   "Asia",
+   "Africa",
+   "Europe",
+   "Australia"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Nature",
+  "e": "India is in Asia."
+ },
+ {
+  "id": "kids:97",
+  "q": "Who invented the light bulb (made a practical one)?",
+  "o": [
+   "Thomas Edison",
+   "Isaac Newton",
+   "Albert Einstein",
+   "Alexander Graham Bell"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "People",
+  "e": "Thomas Edison made a long-lasting light bulb in 1879."
+ },
+ {
+  "id": "kids:98",
+  "q": "Who invented the telephone?",
+  "o": [
+   "Alexander Graham Bell",
+   "Thomas Edison",
+   "James Watt",
+   "Wright brothers"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "People",
+  "e": "Alexander Graham Bell patented the telephone in 1876."
+ },
+ {
+  "id": "kids:99",
+  "q": "Who were the first to fly an aeroplane?",
+  "o": [
+   "Wright brothers",
+   "Newton and Einstein",
+   "Edison brothers",
+   "Bell sisters"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "People",
+  "e": "Orville and Wilbur Wright flew in 1903."
+ },
+ {
+  "id": "kids:100",
+  "q": "Who is known as the 'Missile Man of India'?",
+  "o": [
+   "A. P. J. Abdul Kalam",
+   "C. V. Raman",
+   "Homi Bhabha",
+   "Vikram Sarabhai"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "People",
+  "e": "Dr Kalam led India's missile programme and became President."
+ },
+ {
+  "id": "kids:101",
+  "q": "Which sport is played with a bat and a ball and has 11 players each side?",
+  "o": [
+   "Cricket",
+   "Football",
+   "Hockey",
+   "Tennis"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Sports",
+  "e": "Cricket teams have 11 players."
+ },
+ {
+  "id": "kids:102",
+  "q": "In which sport do you score a goal by kicking a ball into a net?",
+  "o": [
+   "Football",
+   "Cricket",
+   "Badminton",
+   "Chess"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Sports",
+  "e": "Footballers kick the ball into the goal."
+ },
+ {
+  "id": "kids:103",
+  "q": "Which game is played on a board with 64 squares?",
+  "o": [
+   "Chess",
+   "Ludo",
+   "Carrom",
+   "Snakes and ladders"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Sports",
+  "e": "A chessboard has 8 rows of 8 squares."
+ },
+ {
+  "id": "kids:104",
+  "q": "What is the national game of India often said to be?",
+  "o": [
+   "Hockey",
+   "Cricket",
+   "Kabaddi",
+   "Football"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Sports",
+  "e": "Hockey is commonly called India's national game, though none is officially named."
+ },
+ {
+  "id": "kids:105",
+  "q": "How many players are on a football team on the field?",
+  "o": [
+   "11",
+   "9",
+   "7",
+   "15"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Sports",
+  "e": "Each team has 11 players on the field."
+ },
+ {
+  "id": "kids:106",
+  "q": "Which is a safe thing to do before crossing a road?",
+  "o": [
+   "Look left and right",
+   "Run fast without looking",
+   "Close your eyes",
+   "Play on the road"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Safety",
+  "e": "Always stop and look both ways first."
+ },
+ {
+  "id": "kids:107",
+  "q": "What does a red traffic light mean?",
+  "o": [
+   "Stop",
+   "Go",
+   "Go faster",
+   "Turn around"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Safety",
+  "e": "Red means stop; green means go."
+ },
+ {
+  "id": "kids:108",
+  "q": "What does a green traffic light mean?",
+  "o": [
+   "Go",
+   "Stop",
+   "Wait forever",
+   "Honk"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Safety",
+  "e": "Green means it is safe to go."
+ },
+ {
+  "id": "kids:109",
+  "q": "If a stranger online asks for your address, you should?",
+  "o": [
+   "Not tell them and tell a parent",
+   "Tell them",
+   "Send a photo",
+   "Meet them"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Safety",
+  "e": "Never share personal details online. Tell a grown-up."
+ },
+ {
+  "id": "kids:110",
+  "q": "Which number is the biggest?",
+  "o": [
+   "99",
+   "89",
+   "98",
+   "79"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Numbers",
+  "e": "99 is the largest of these."
+ },
+ {
+  "id": "kids:111",
+  "q": "Which number comes just after 49?",
+  "o": [
+   "50",
+   "48",
+   "40",
+   "59"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Numbers",
+  "e": "49 + 1 = 50."
+ },
+ {
+  "id": "kids:112",
+  "q": "How many tens are there in 70?",
+  "o": [
+   "7",
+   "70",
+   "10",
+   "17"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Numbers",
+  "e": "70 is 7 tens."
+ },
+ {
+  "id": "kids:113",
+  "q": "Which number is even?",
+  "o": [
+   "8",
+   "7",
+   "9",
+   "5"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Numbers",
+  "e": "Even numbers can be split into two equal groups: 8 = 4 + 4."
+ },
+ {
+  "id": "kids:114",
+  "q": "Which number is odd?",
+  "o": [
+   "9",
+   "4",
+   "6",
+   "10"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Numbers",
+  "e": "9 cannot be split into two equal whole groups."
+ },
+ {
+  "id": "kids:115",
+  "q": "Half of 20 is?",
+  "o": [
+   "10",
+   "5",
+   "15",
+   "40"
+  ],
+  "a": 0,
+  "d": 1,
+  "t": "Numbers",
+  "e": "20 ÷ 2 = 10."
+ },
+ {
+  "id": "kids:116",
+  "q": "How many paise make one rupee?",
+  "o": [
+   "100",
+   "10",
+   "50",
+   "1000"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Numbers",
+  "e": "1 rupee = 100 paise."
+ },
+ {
+  "id": "kids:117",
+  "q": "What is the Roman numeral for 10?",
+  "o": [
+   "X",
+   "V",
+   "L",
+   "I"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Numbers",
+  "e": "I = 1, V = 5, X = 10."
+ },
+ {
+  "id": "kids:118",
+  "q": "How many centimetres are in 1 metre?",
+  "o": [
+   "100",
+   "10",
+   "1000",
+   "50"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Numbers",
+  "e": "1 metre = 100 centimetres."
+ },
+ {
+  "id": "kids:119",
+  "q": "How many grams are in 1 kilogram?",
+  "o": [
+   "1000",
+   "100",
+   "10",
+   "500"
+  ],
+  "a": 0,
+  "d": 2,
+  "t": "Numbers",
+  "e": "1 kilogram = 1000 grams."
+ }
+]

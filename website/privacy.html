@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="canonical" href="https://lockfeed.netlify.app/privacy" />
+  <title>Privacy Policy – LockFeed</title>
+  <meta name="description" content="LockFeed privacy policy. The app has no accounts, no ads and no tracking. All app data stays on your device." />
+  <meta name="theme-color" content="#f6f0e1" />
+  <link rel="icon" href="/assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script data-goatcounter="https://nihal.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/logo.png" alt="" width="38" height="38" />LockFeed</a>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a class="btn small" href="https://play.google.com/store/apps/details?id=com.lockfeed.myapp&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dsite%26utm_campaign%3Dlaunch" data-goatcounter-click="play-button" data-goatcounter-title="Google Play button">Get the app</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: LockFeed (package <code>com.lockfeed.myapp</code>) · Last updated: 5 November 2026</p>
+
+      <div class="summary">
+        <b>The short version:</b> LockFeed does not collect, store on a server, sell or share any personal data.
+        The app has no accounts, no ads, no analytics and no tracking. Everything the app knows stays on your phone. Our website counts visits anonymously (see section 13).
+      </div>
+
+      <h2>1. Who we are</h2>
+      <p>LockFeed is a free Android app, with an optional Pro subscription, made by an independent developer, Nihal Rodge ("we", "us"). It shows a short quiz before apps you choose to lock are opened, so you learn something instead of scrolling on autopilot.</p>
+
+      <h2>2. Information we collect</h2>
+      <p><b>We do not collect any personal information.</b> LockFeed has no backend servers and no user accounts. The app does not include advertising, analytics, crash-reporting or tracking SDKs.</p>
+      <p>To work, the app keeps the following information <b>only on your device</b>:</p>
+      <table>
+        <tr><th>Stored on your device</th><th>Why</th></tr>
+        <tr><td>Your first name (optional)</td><td>To greet you in the app</td></tr>
+        <tr><td>The list of apps you chose to lock</td><td>So the quiz appears before those apps open</td></tr>
+        <tr><td>Settings (topics, difficulty, unlock time, active hours, theme, where you placed the counter bubble)</td><td>To remember your preferences</td></tr>
+        <tr><td>Quiz statistics (answers, streaks, mistakes, unlock counts per locked app)</td><td>To show your progress and let you review mistakes</td></tr>
+        <tr><td>Questions you write yourself</td><td>To use them in your quizzes</td></tr>
+        <tr><td>Time spent in, and number of opens of, the apps you locked</td><td>To show your daily usage, Scroll IQ and insights</td></tr>
+        <tr><td>Estimated number of Reels/Shorts watched per day</td><td>To show the counter, the mascot's mood and the wellbeing estimate</td></tr>
+        <tr><td>Whether you have LockFeed Pro, and which gift-box offer you opened</td><td>To unlock Pro features and show your offer</td></tr>
+      </table>
+      <p>This data never leaves your device. We cannot see it. It is deleted when you uninstall the app or clear its storage, and you can reset statistics at any time in <i>Settings → Reset statistics</i>.</p>
+
+      <h2>3. Accessibility Service</h2>
+      <p>LockFeed uses Android's <b>AccessibilityService API</b> for two digital-wellbeing features:</p>
+      <ul>
+        <li><b>App lock:</b> to detect which app has come to the foreground, so it can show a quiz when you open an app <b>you</b> have chosen to lock (and, during a whole-phone detox, any non-essential app). If a parent sets a <b>parent PIN</b>, it also asks for that PIN when Android Settings or an uninstall screen opens, so LockFeed can't be switched off without the parent. The PIN is stored only on the device, as a hash.</li>
+        <li><b>Reels &amp; Shorts counter</b> (optional, can be turned off in Settings): inside Instagram and YouTube only, it notices when you scroll to a new video, using only the layout of the video list: view IDs, sizes, which list position is on screen and whether the Reels or Shorts tab is selected, so it can estimate how many short videos you watch. It does not read captions, comments, account names, messages, text or images.</li>
+      </ul>
+      <ul>
+        <li>It listens for "window changed" events (the package name of the app that opened, e.g. <code>com.instagram.android</code>) and, for the counter, scroll events inside Instagram and YouTube.</li>
+        <li>It does <b>not</b> read text, messages, passwords, notifications, images or anything you type. The only screen details used are view IDs, sizes and list positions inside Instagram and YouTube.</li>
+        <li>If a locked app is shown in a floating, pop-up or picture-in-picture window, LockFeed checks the list of open windows and pauses that window's video and sound until you answer. It never taps or changes anything in other apps.</li>
+        <li>On some phones it shows a small LockFeed overlay: the reel counter bubble (you can drag it, tap it to hide it, and it fades by itself), or a cover over a locked app when the phone blocks the quiz screen from opening.</li>
+        <li>It does not perform any actions on your behalf in other apps, other than showing the LockFeed quiz screen.</li>
+        <li>No information obtained through this permission is stored off the device, shared or sold.</li>
+      </ul>
+      <p>The permission is optional and only enabled with your explicit consent. You can turn it off at any time in Android <i>Settings → Accessibility → LockFeed</i>.</p>
+
+      <h2>4. List of installed apps</h2>
+      <p>LockFeed reads the list of launchable apps on your phone (names and icons) only to let you pick which apps to lock. This list is used on your device and is never uploaded or shared.</p>
+
+      <h2>5. Purchases (LockFeed Pro)</h2>
+      <p>LockFeed Pro is an optional subscription sold through Google Play. Payment details are handled entirely by Google; LockFeed never sees your card, UPI or account details. The app only asks Google Play whether your subscription is active. Manage or cancel it in Google Play → Payments &amp; subscriptions. Google's privacy policy applies to the purchase: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+      <h2>6. Notifications</h2>
+      <p>If you allow notifications, LockFeed shows short messages built from the stats on your device (for example, an evening summary and Reels milestones). By default that is about one a day. You can change this in Settings → Nudges or in Android settings.</p>
+
+      <h2>7. Internet and third parties</h2>
+      <p>The app works fully offline apart from Google Play Billing for Pro. It only opens links in your browser when you tap them, for example "Buy me a coffee" (<a href="https://buymeacoffee.com/nihalrodge">buymeacoffee.com</a>) or the Google Play page to rate the app. Those websites have their own privacy policies; LockFeed does not send them any data.</p>
+
+      <h2>8. Data sharing and selling</h2>
+      <p>We do not share, sell, rent or transfer any user data to anyone, because we do not collect any.</p>
+
+      <h2>9. Children</h2>
+      <p>LockFeed is not directed at children under 13 and does not knowingly collect information from anyone, including children.</p>
+
+      <h2>10. Security</h2>
+      <p>Your data is stored in the app's private storage on your device, protected by Android's app sandbox. We recommend keeping a screen lock on your phone.</p>
+
+      <h2>11. Your choices</h2>
+      <ul>
+        <li>Disable the Accessibility permission at any time from Android settings.</li>
+        <li>Reset statistics from inside the app.</li>
+        <li>Delete all app data by clearing storage or uninstalling LockFeed.</li>
+      </ul>
+
+      <h2 id="disclaimer">12. Not a government app</h2>
+      <p>LockFeed is an independent study app. It is not affiliated with, endorsed by, or acting on behalf of any government entity, including UPSC, any state Public Service Commission, SSC, NTA, NCERT or any ministry. Questions are for practice only; always check official sources for exam notices and authoritative information.</p>
+      <p>Questions about the Constitution, exams, the economy, science and geography are based on publicly available material from these official sources:</p>
+      <ul>
+        <li>Constitution of India — Legislative Department: <a href="https://legislative.gov.in/constitution-of-india/" target="_blank" rel="noopener">https://legislative.gov.in/constitution-of-india/</a></li>
+        <li>Union Public Service Commission: <a href="https://upsc.gov.in" target="_blank" rel="noopener">https://upsc.gov.in</a></li>
+        <li>State Public Service Commissions, for example Kerala (<a href="https://www.keralapsc.gov.in" target="_blank" rel="noopener">keralapsc.gov.in</a>), Tamil Nadu (<a href="https://www.tnpsc.gov.in" target="_blank" rel="noopener">tnpsc.gov.in</a>) and Maharashtra (<a href="https://mpsc.gov.in" target="_blank" rel="noopener">mpsc.gov.in</a>)</li>
+        <li>Staff Selection Commission: <a href="https://ssc.gov.in" target="_blank" rel="noopener">https://ssc.gov.in</a></li>
+        <li>National Testing Agency — JEE Main: <a href="https://jeemain.nta.nic.in" target="_blank" rel="noopener">https://jeemain.nta.nic.in</a></li>
+        <li>National Testing Agency — NEET (UG): <a href="https://neet.nta.nic.in" target="_blank" rel="noopener">https://neet.nta.nic.in</a></li>
+        <li>NCERT textbooks: <a href="https://ncert.nic.in/textbook.php" target="_blank" rel="noopener">https://ncert.nic.in/textbook.php</a></li>
+        <li>Reserve Bank of India: <a href="https://www.rbi.org.in" target="_blank" rel="noopener">https://www.rbi.org.in</a></li>
+        <li>Indian Space Research Organisation: <a href="https://www.isro.gov.in" target="_blank" rel="noopener">https://www.isro.gov.in</a></li>
+        <li>Ministry of Environment, Forest and Climate Change: <a href="https://moef.gov.in" target="_blank" rel="noopener">https://moef.gov.in</a></li>
+        <li>National Portal of India: <a href="https://www.india.gov.in" target="_blank" rel="noopener">https://www.india.gov.in</a></li>
+      </ul>
+
+      <h2>13. This website</h2>
+      <p>This website (not the app) uses <a href="https://www.goatcounter.com" target="_blank" rel="noopener">GoatCounter</a> to count page visits and taps on the Google Play button, along with general details such as the referring site, browser and country. If you visit our Vercel address, Vercel Web Analytics counts visits in a similar way. These tools do not use cookies and we do not use them to identify you. You can use an ad blocker to turn it off.</p>
+
+      <h2>14. Changes to this policy</h2>
+      <p>If this policy changes, we will update this page and the "Last updated" date above.</p>
+
+      <h2>15. Contact</h2>
+      <p>Questions about privacy? Email <a href="mailto:lockfeedsupport@gmail.com">lockfeedsupport@gmail.com</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year"></span> LockFeed</span>
+      <span><a href="/">Home</a> · <a href="https://buymeacoffee.com/nihalrodge" target="_blank" rel="noopener">Support</a></span>
+    </div>
+  </footer>
+  <script src="/script.js" defer></script>
+</body>
+</html>

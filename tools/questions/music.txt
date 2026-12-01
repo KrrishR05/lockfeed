@@ -1,0 +1,46 @@
+# Guitar basics
+1|How many strings does a standard guitar have?|*6|4|5|7
+1|What is standard guitar tuning from low to high?|*E A D G B E|E B G D A E|A D G C E A|D A D G B E
+2|What does a capo do?|*Raises the pitch of all strings|Lowers the pitch|Mutes strings|Tunes the guitar
+2|Which string is the thickest on a standard guitar?|*Low E|High E|A|G
+2|The 12th fret note is how far above the open string?|*One octave|A fifth|A fourth|Two octaves
+2|Drop D tuning lowers which string?|*Low E to D|A to G|High E to D|D to C
+2|How many frets apart is a semitone?|*1|2|3|12
+2|A 'power chord' usually contains|*Root and fifth|Root and third|Root, third and fifth|Only the root
+2|What is a 'barre chord'?|*One finger presses several strings across a fret|A chord without fingers|A chord using only open strings|A strummed single note
+2|'Hammer-on' means|*Sounding a note by striking the fret with a finger|Hitting the guitar body|Strumming hard|Bending a string
+2|Which is a common time signature for most pop songs?|*4/4|3/4|6/8|5/4
+2|How many beats does a whole note last in 4/4?|*4|2|1|8
+2|How many beats does a half note last in 4/4?|*2|1|4|3
+2|What does 'tempo' refer to?|*Speed of the music|Loudness|Pitch|Number of instruments
+2|BPM stands for|*Beats per minute|Bars per measure|Bass per melody|Beats per measure
+# Theory
+2|How many notes are in a chromatic scale (one octave)?|*12|7|8|5
+2|How many notes are in a major scale (one octave, no repeat)?|*7|8|5|12
+2|The pattern of whole (W) and half (H) steps in a major scale is|*W W H W W W H|W H W W H W W|W W W H W W H|H W W W H W W
+2|A pentatonic scale has how many notes?|*5|6|7|4
+2|The C major scale has how many sharps or flats?|*None|1 sharp|1 flat|2 sharps
+2|What is the relative minor of C major?|*A minor|E minor|D minor|G minor
+2|An interval of 7 semitones is a|*Perfect fifth|Perfect fourth|Major sixth|Minor seventh
+2|An interval of 4 semitones is a|*Major third|Minor third|Perfect fourth|Tritone
+2|An interval of 6 semitones is called a|*Tritone|Perfect fifth|Major sixth|Minor third
+2|A major chord has a root, a major third and a|*Perfect fifth|Minor third|Major seventh|Fourth
+2|A minor chord has a root, a minor third and a|*Perfect fifth|Major third|Diminished fifth|Sixth
+3|A diminished triad consists of root, minor third and|*Diminished fifth|Perfect fifth|Augmented fifth|Major sixth
+3|In the key of C major, which chord is built on the 5th degree?|*G major|G minor|F major|A minor
+3|The 'I–V–vi–IV' progression in C major is|*C – G – Am – F|C – F – G – C|Am – F – C – G|C – Am – Dm – G
+2|Which clef is also called the G clef?|*Treble clef|Bass clef|Alto clef|Tenor clef
+2|'Forte' (f) means play|*Loudly|Softly|Fast|Slowly
+2|'Piano' (p) as a dynamic marking means|*Softly|Loudly|On the piano|Slowly
+2|A sharp (♯) raises a note by|*One semitone|One tone|Two semitones|An octave
+2|The note A4 is commonly tuned to|*440 Hz|432 Hz|256 Hz|512 Hz
+3|E♯ is enharmonically the same as|*F|E|F♯|D♯
+3|C♭ is enharmonically the same as|*B|C|B♭|D♭
+# Instruments & culture
+2|Which instrument has 88 keys?|*Piano|Harmonium|Organ (always)|Accordion
+2|The sitar is associated with which musician?|*Ravi Shankar|Zakir Hussain|Bismillah Khan|Hariprasad Chaurasia
+2|Zakir Hussain was a legendary player of the|*Tabla|Sitar|Santoor|Flute
+2|Bismillah Khan was famous for the|*Shehnai|Sarod|Veena|Flute
+2|In Indian classical music, 'Sa Re Ga Ma Pa Dha Ni' are called|*Swaras|Ragas|Talas|Bols
+2|A 'tala' in Indian music refers to|*Rhythmic cycle|Melody|Scale|Instrument
+2|Carnatic music is the classical tradition of|*South India|North India|East India|Western Europe

@@ -1,0 +1,369 @@
+# Cell biology
+1|Which organelle is called the 'powerhouse of the cell'?|*Mitochondrion|Ribosome|Golgi apparatus|Lysosome
+2|Which organelle is known as the 'suicide bag' of the cell?|*Lysosome|Vacuole|Peroxisome|Golgi body
+2|Ribosomes are the site of|*Protein synthesis|Lipid synthesis|ATP synthesis|Photosynthesis
+2|The 70S ribosome is found in|*Prokaryotes|Animal cytoplasm|Plant cytoplasm|Fungal cytoplasm|Mitochondria and chloroplasts also have 70S ribosomes.
+2|Which organelle packages and secretes proteins?|*Golgi apparatus|Lysosome|Centriole|Nucleolus
+2|The fluid mosaic model of the plasma membrane was proposed by|*Singer and Nicolson|Watson and Crick|Schleiden and Schwann|Robertson
+2|Which cell organelle has its own DNA?|*Mitochondrion|Golgi body|Lysosome|Endoplasmic reticulum
+2|Crossing over occurs during which stage of meiosis?|*Pachytene|Leptotene|Zygotene|Diakinesis
+2|Synapsis of homologous chromosomes occurs in|*Zygotene|Pachytene|Diplotene|Leptotene
+2|Chiasmata become visible during|*Diplotene|Zygotene|Leptotene|Metaphase I
+2|Mitosis results in|*Two identical diploid cells|Four haploid cells|Two haploid cells|Four diploid cells
+2|The number of chromosomes in a human somatic cell is|*46|23|44|48
+2|The cell theory was proposed by|*Schleiden and Schwann|Watson and Crick|Mendel and Morgan|Hooke and Leeuwenhoek|Virchow later added 'omnis cellula e cellula'.
+# Biomolecules & genetics
+2|The double-helix model of DNA was proposed by|*Watson and Crick|Mendel|Griffith|Meselson and Stahl
+2|In DNA, adenine pairs with|*Thymine|Cytosine|Guanine|Uracil
+2|Uracil is found in|*RNA|DNA|Both DNA and RNA|Proteins
+2|The semi-conservative replication of DNA was proved by|*Meselson and Stahl|Hershey and Chase|Avery, MacLeod and McCarty|Griffith
+2|Hershey and Chase proved that the genetic material is|*DNA|RNA|Protein|Lipid
+2|The enzyme that synthesises RNA from a DNA template is|*RNA polymerase|DNA polymerase|Ligase|Helicase
+2|Which codon is the start codon?|*AUG|UAA|UAG|UGA
+2|Which of these is a stop codon?|*UAA|AUG|GUG|UUU
+2|Okazaki fragments are formed on the|*Lagging strand|Leading strand|Both strands|mRNA
+2|The lac operon is an example of|*Inducible operon|Repressible operon|Constitutive gene|Split gene
+2|Mendel's law of segregation is based on a|*Monohybrid cross|Dihybrid cross|Test cross|Back cross
+2|The phenotypic ratio of a dihybrid cross in F2 is|*9:3:3:1|3:1|1:2:1|1:1:1:1
+2|The genotypic ratio of a monohybrid F2 is|*1:2:1|3:1|9:3:3:1|1:1
+2|A test cross is a cross between F1 and the|*Recessive parent|Dominant parent|F2 hybrid|Wild type
+2|ABO blood groups show|*Multiple allelism and codominance|Incomplete dominance only|Polygenic inheritance|Sex-linked inheritance
+2|Snapdragon flower colour (red × white → pink) is an example of|*Incomplete dominance|Codominance|Epistasis|Pleiotropy
+2|Haemophilia is a|*Sex-linked recessive disorder|Autosomal dominant disorder|Chromosomal disorder|Sex-linked dominant disorder
+2|Down's syndrome is caused by trisomy of chromosome|*21|18|13|23
+2|Turner's syndrome has the karyotype|*45, XO|47, XXY|47, XXX|47, XYY
+2|Klinefelter's syndrome has the karyotype|*47, XXY|45, XO|47, XYY|46, XX
+2|Sickle-cell anaemia is caused by substitution of|*Glutamic acid by valine|Valine by glutamic acid|Lysine by valine|Glycine by valine|At the 6th position of the β-globin chain.
+2|Enzymes are mostly|*Proteins|Lipids|Carbohydrates|Nucleic acids
+2|Which is a polysaccharide?|*Starch|Sucrose|Glucose|Lactose
+2|The Human Genome Project estimated the number of human genes at about|*20,000–25,000|100,000|1 million|5,000
+# Plant physiology
+2|The 'dark reaction' of photosynthesis is also called the|*Calvin cycle|Krebs cycle|Glycolysis|Electron transport chain
+2|The primary CO₂ acceptor in C3 plants is|*RuBP|PEP|OAA|PGA
+2|The primary CO₂ acceptor in C4 plants is|*PEP|RuBP|PGA|Malic acid
+2|Kranz anatomy is characteristic of|*C4 plants|C3 plants|CAM plants|Algae
+2|Photolysis of water occurs in|*Photosystem II|Photosystem I|Stroma|Mitochondria
+2|Which pigment is the primary photosynthetic pigment?|*Chlorophyll a|Chlorophyll b|Carotene|Xanthophyll
+2|The hormone that promotes cell division in plants is|*Cytokinin|Abscisic acid|Ethylene|Auxin
+2|Which plant hormone is a gas?|*Ethylene|Gibberellin|Auxin|Cytokinin
+2|Abscisic acid is known as the|*Stress hormone|Growth hormone|Ripening hormone|Flowering hormone
+2|Bolting in cabbage is induced by|*Gibberellins|Auxins|Cytokinins|Ethylene
+2|Apical dominance is caused by|*Auxin|Cytokinin|Ethylene|ABA
+2|Stomata open when guard cells|*Become turgid|Become flaccid|Lose K⁺ ions|Lose water
+2|Loss of water as vapour from aerial plant parts is called|*Transpiration|Guttation|Imbibition|Plasmolysis
+2|Biological nitrogen fixation is carried out by the enzyme|*Nitrogenase|Nitrate reductase|Rubisco|Hydrogenase
+2|The pink colour of leguminous root nodules is due to|*Leghaemoglobin|Haemoglobin|Anthocyanin|Phycoerythrin
+# Human physiology
+2|The functional unit of the kidney is the|*Nephron|Neuron|Alveolus|Villus
+2|Which part of the brain controls balance and coordination?|*Cerebellum|Cerebrum|Medulla oblongata|Hypothalamus
+2|Breathing and heart rate are regulated by the|*Medulla oblongata|Cerebellum|Cerebrum|Pons only
+2|The pacemaker of the heart is the|*SA node|AV node|Bundle of His|Purkinje fibres
+2|Normal human blood pressure is about|*120/80 mm Hg|80/120 mm Hg|140/100 mm Hg|100/60 mm Hg
+2|Which blood cells help in clotting?|*Platelets|RBCs|Neutrophils|Lymphocytes
+2|The universal blood donor group is|*O negative|AB positive|A positive|B negative
+2|The universal recipient blood group is|*AB positive|O negative|A negative|B positive
+2|Which vitamin is needed for blood clotting?|*Vitamin K|Vitamin C|Vitamin D|Vitamin A
+2|Deficiency of vitamin C causes|*Scurvy|Rickets|Beriberi|Night blindness
+2|Deficiency of vitamin D in children causes|*Rickets|Scurvy|Pellagra|Goitre
+2|Night blindness is caused by deficiency of|*Vitamin A|Vitamin B12|Vitamin E|Vitamin K
+2|Insulin is secreted by|*β-cells of the islets of Langerhans|α-cells of the islets|Adrenal cortex|Thyroid
+2|Which hormone is called the 'emergency hormone'?|*Adrenaline|Insulin|Thyroxine|Cortisol
+2|The master gland of the body is the|*Pituitary|Thyroid|Adrenal|Pineal
+2|Which hormone regulates the body's basal metabolic rate?|*Thyroxine|Insulin|Oxytocin|Vasopressin
+2|ADH (vasopressin) mainly acts on the|*Collecting duct of the kidney|Liver|Pancreas|Stomach
+2|Bile is produced by the|*Liver|Gall bladder|Pancreas|Duodenum|The gall bladder only stores it.
+2|Pepsin digests|*Proteins|Fats|Starch|Nucleic acids
+2|Trypsin is secreted by the|*Pancreas|Stomach|Liver|Salivary glands
+2|Gas exchange in the lungs takes place in the|*Alveoli|Bronchi|Trachea|Pleura
+2|The largest gland in the human body is the|*Liver|Pancreas|Thyroid|Pituitary
+2|Which part of the nephron is impermeable to water?|*Ascending limb of loop of Henle|Descending limb|PCT|Collecting duct (with ADH)
+2|The bone found in the thigh is the|*Femur|Tibia|Humerus|Fibula
+2|The smallest bone in the human body is the|*Stapes|Incus|Malleus|Femur
+2|Neurotransmitter released at the neuromuscular junction is|*Acetylcholine|Dopamine|Serotonin|GABA
+2|The sliding filament theory explains|*Muscle contraction|Nerve conduction|Blood clotting|Digestion
+# Reproduction & health
+2|Fertilisation in humans normally occurs in the|*Ampullary region of the fallopian tube|Uterus|Ovary|Cervix
+2|Implantation of the human embryo occurs at the|*Blastocyst stage|Morula stage|Gastrula stage|Zygote stage
+2|hCG is secreted by the|*Trophoblast/placenta|Pituitary|Ovary|Uterus
+2|Leydig cells secrete|*Testosterone|Oestrogen|Progesterone|FSH
+2|Double fertilisation is a feature of|*Angiosperms|Gymnosperms|Pteridophytes|Bryophytes
+2|The endosperm of angiosperms is usually|*Triploid|Diploid|Haploid|Tetraploid
+2|AIDS is caused by|*HIV|HPV|Hepatitis B virus|Bacteria
+2|Malaria is caused by|*Plasmodium|Entamoeba|Trypanosoma|Leishmania
+2|The vector of malaria is the female|*Anopheles mosquito|Culex mosquito|Aedes mosquito|Sandfly
+2|Dengue is spread by|*Aedes mosquito|Anopheles mosquito|Culex mosquito|Housefly
+2|Typhoid is caused by|*Salmonella typhi|Vibrio cholerae|Plasmodium vivax|Mycobacterium tuberculosis
+2|The BCG vaccine protects against|*Tuberculosis|Polio|Measles|Cholera
+2|Antibodies are produced by|*B lymphocytes (plasma cells)|T lymphocytes|Neutrophils|Platelets
+2|Penicillin was discovered by|*Alexander Fleming|Louis Pasteur|Robert Koch|Edward Jenner
+2|The first vaccine (against smallpox) was developed by|*Edward Jenner|Louis Pasteur|Robert Koch|Jonas Salk
+# Ecology & evolution
+2|The term 'ecosystem' was coined by|*A. G. Tansley|E. P. Odum|Charles Darwin|Haeckel
+2|In a food chain, energy transfer between trophic levels is about|*10%|50%|1%|90%|Lindeman's 10% law.
+2|The pyramid of energy is always|*Upright|Inverted|Spindle-shaped|Variable
+2|The pyramid of biomass in a pond ecosystem is usually|*Inverted|Upright|Spindle-shaped|Linear
+2|'Survival of the fittest' was coined by|*Herbert Spencer|Charles Darwin|Lamarck|Hugo de Vries
+2|Darwin's finches are an example of|*Adaptive radiation|Convergent evolution|Mutation|Genetic drift
+2|Homologous organs indicate|*Divergent evolution|Convergent evolution|Parallel mutation|Analogy
+2|Wings of a bird and a butterfly are|*Analogous organs|Homologous organs|Vestigial organs|Atavistic organs
+2|Which is a vestigial organ in humans?|*Vermiform appendix|Liver|Thumb|Kidney
+2|In situ conservation includes|*National parks and biosphere reserves|Zoos|Botanical gardens|Seed banks
+2|The Hardy–Weinberg principle describes|*Genetic equilibrium in a population|Speciation|Natural selection|Mutation rate
+# Plant diversity
+2|Plants that lack vascular tissue are|*Bryophytes|Pteridophytes|Gymnosperms|Angiosperms
+2|The 'amphibians of the plant kingdom' are|*Bryophytes|Algae|Pteridophytes|Gymnosperms
+2|The first terrestrial plants with vascular tissue were|*Pteridophytes|Bryophytes|Gymnosperms|Angiosperms
+2|Which group has naked seeds?|*Gymnosperms|Angiosperms|Pteridophytes|Bryophytes
+2|The five-kingdom classification was proposed by|*R. H. Whittaker|Carl Linnaeus|Ernst Haeckel|Copeland
+2|Binomial nomenclature was given by|*Carl Linnaeus|Darwin|Whittaker|Mendel
+2|Lichens are a symbiotic association between|*Algae and fungi|Bacteria and fungi|Algae and bacteria|Fungi and plant roots
+2|Mycorrhiza is an association between fungi and|*Plant roots|Algae|Bacteria|Leaves
+2|Which kingdom includes yeast?|*Fungi|Monera|Protista|Plantae
+
+# Physics
+1|The SI unit of electric charge is|*Coulomb|Ampere|Volt|Ohm
+1|Which quantity is a vector?|*Velocity|Speed|Mass|Temperature
+2|A car moves 100 m north and then 100 m south. Its displacement is|*0 m|100 m|200 m|141 m|Displacement is the straight-line change in position, so going and coming back gives zero.
+2|The slope of a velocity-time graph gives|*Acceleration|Displacement|Speed|Jerk
+2|The area under a velocity-time graph gives|*Displacement|Acceleration|Force|Momentum
+2|Newton's first law of motion is also called the law of|*Inertia|Action and reaction|Gravitation|Momentum
+2|Impulse is equal to the change in|*Momentum|Kinetic energy|Velocity only|Acceleration
+2|If the speed of a body is doubled, its kinetic energy becomes|*4 times|2 times|Half|8 times|KE = ½mv², so doubling v multiplies KE by 2² = 4.
+2|The work done by a force perpendicular to the displacement is|*Zero|Maximum|Negative|Infinite
+2|The acceleration due to gravity at the centre of the Earth is|*Zero|9.8 m/s²|Infinite|19.6 m/s²
+2|Escape velocity from the Earth's surface is about|*11.2 km/s|7.9 km/s|3.0 km/s|42 km/s
+2|The time period of a geostationary satellite is|*24 hours|12 hours|1 hour|365 days
+2|Young's modulus is the ratio of|*Longitudinal stress to longitudinal strain|Volume stress to volume strain|Shear stress to shear strain|Strain to stress
+2|Bernoulli's principle is based on the conservation of|*Energy|Mass only|Momentum|Charge
+2|Water has maximum density at|*4 °C|0 °C|100 °C|−4 °C
+2|In an isothermal process, which quantity stays constant?|*Temperature|Pressure|Volume|Heat content
+2|In an adiabatic process, there is no exchange of|*Heat|Work|Pressure|Volume
+2|The efficiency of a Carnot engine depends on|*The temperatures of the source and sink|The working substance|The size of the engine|The fuel used
+2|The time period of a simple pendulum depends on|*Its length and g|Its mass|The amplitude (for small swings)|The material of the bob|T = 2π√(L/g), independent of the bob's mass.
+2|Sound cannot travel through|*Vacuum|Water|Steel|Air
+2|The phenomenon of beats is due to|*Superposition of two waves of slightly different frequencies|Reflection of sound|Diffraction of sound|Refraction of sound
+2|Two equal resistors R are connected in parallel. The equivalent resistance is|*R/2|2R|R|R/4
+2|Ohm's law gives the relation between|*Voltage and current|Power and current|Charge and time|Resistance and temperature
+2|The SI unit of magnetic field is|*Tesla|Weber|Henry|Gauss
+2|Lenz's law is a consequence of the conservation of|*Energy|Charge|Momentum|Mass
+2|A transformer works on|*AC only|DC only|Both AC and DC|Neither AC nor DC
+2|The power of a lens of focal length +50 cm is|*+2 D|+0.5 D|+50 D|−2 D|Power = 1/f in metres = 1/0.5 = 2 dioptre.
+2|Total internal reflection happens when light goes from|*A denser to a rarer medium above the critical angle|A rarer to a denser medium|Air to glass at any angle|A denser to a rarer medium below the critical angle
+2|The sky looks blue because of|*Scattering of light|Total internal reflection|Dispersion in raindrops|Polarisation
+2|In Young's double-slit experiment, fringe width increases if the|*Distance to the screen increases|Slit separation increases|Wavelength decreases|Light gets brighter
+2|The photoelectric effect shows the|*Particle nature of light|Wave nature of light|Transverse nature of light|Polarisation of light
+2|The de Broglie wavelength of a particle is|*h/p|p/h|hp|h/m
+2|In Bohr's model, the angular momentum of an electron is a multiple of|*h/2π|h|2πh|h/4π
+2|The half-life of a radioactive sample is 10 days. After 30 days, the fraction left is|*1/8|1/4|1/3|1/6|30 days is 3 half-lives, so (½)³ = 1/8.
+2|Alpha particles are|*Helium nuclei|Electrons|Photons|Neutrons
+2|In a p-type semiconductor, the majority charge carriers are|*Holes|Electrons|Protons|Neutrons
+2|A Zener diode is mainly used as a|*Voltage regulator|Amplifier|Oscillator|Rectifier of high current
+2|The output of a NAND gate is 0 only when|*Both inputs are 1|Both inputs are 0|Any one input is 1|The inputs differ
+2|The SI unit of capacitance is|*Farad|Henry|Ohm|Coulomb
+2|The direction of the magnetic field around a straight current-carrying wire is given by the|*Right-hand thumb rule|Fleming's left-hand rule|Lenz's law|Ohm's law
+
+# Chemistry
+1|The atomic number of carbon is|*6|12|8|14
+1|The pH of pure water at 25 °C is|*7|0|14|1
+2|One mole of any substance contains about|*6.022 × 10²³ particles|6.022 × 10²² particles|3.011 × 10²³ particles|1 × 10²³ particles
+2|The number of moles in 18 g of water is|*1|18|0.5|2
+2|The maximum number of electrons in a shell with principal quantum number n is|*2n²|n²|2n|n + 1
+2|The shape of an s orbital is|*Spherical|Dumb-bell|Double dumb-bell|Linear
+2|Which principle says no two electrons in an atom can have all four quantum numbers the same?|*Pauli exclusion principle|Hund's rule|Aufbau principle|Heisenberg principle
+2|Across a period from left to right, atomic size generally|*Decreases|Increases|Stays the same|First increases then decreases
+2|The most electronegative element is|*Fluorine|Oxygen|Chlorine|Nitrogen
+2|The shape of the methane (CH₄) molecule is|*Tetrahedral|Square planar|Trigonal planar|Linear
+2|The hybridisation of carbon in ethyne (C₂H₂) is|*sp|sp²|sp³|sp³d
+2|The bond angle in a water molecule is about|*104.5°|109.5°|120°|180°
+2|Which bond is the strongest?|*Covalent triple bond|Hydrogen bond|Van der Waals force|Covalent single bond
+2|At constant temperature, the volume of a gas is inversely proportional to its pressure. This is|*Boyle's law|Charles's law|Avogadro's law|Dalton's law
+2|For a spontaneous process, the change in Gibbs free energy (ΔG) is|*Negative|Positive|Zero|Always equal to ΔH
+2|A catalyst increases the rate of reaction by|*Lowering the activation energy|Raising the activation energy|Changing ΔH|Shifting the equilibrium
+2|The unit of the rate constant of a first-order reaction is|*s⁻¹|mol L⁻¹ s⁻¹|L mol⁻¹ s⁻¹|mol L⁻¹
+2|Adding a catalyst to a reaction at equilibrium|*Does not change the equilibrium position|Shifts it forward|Shifts it backward|Changes the equilibrium constant
+2|A buffer solution resists changes in|*pH|Volume|Temperature|Colour
+2|The oxidation number of Mn in KMnO₄ is|*+7|+5|+6|+4
+2|In a galvanic cell, oxidation takes place at the|*Anode|Cathode|Salt bridge|Electrolyte only
+2|Colligative properties depend on the|*Number of solute particles|Nature of solute particles|Colour of the solution|Type of solvent bond
+2|Which is an example of a lyophilic colloid?|*Starch in water|Gold sol|Arsenic sulphide sol|Ferric hydroxide sol
+2|The most abundant element in the Earth's crust is|*Oxygen|Silicon|Aluminium|Iron
+2|Which alkali metal is the most reactive towards water?|*Caesium|Lithium|Sodium|Potassium
+2|Plaster of Paris is|*CaSO₄·½H₂O|CaSO₄·2H₂O|CaCO₃|Ca(OH)₂
+2|The noble gas with the highest boiling point among these is|*Xenon|Helium|Neon|Argon
+2|The colour of transition metal compounds is mainly due to|*d–d transitions of electrons|Their high melting points|Their metallic bonding|Their large size
+2|The coordination number of the central metal in [Co(NH₃)₆]³⁺ is|*6|3|4|2
+2|The IUPAC name of CH₃CH₂OH is|*Ethanol|Methanol|Ethanal|Propanol
+2|The functional group in aldehydes is|*–CHO|–COOH|–OH|–CO– between two carbons
+2|Markovnikov's rule applies to the addition of HBr to|*Unsymmetrical alkenes|Alkanes|Benzene|Symmetrical alkanes
+2|An SN1 reaction goes through a|*Carbocation intermediate|Single concerted step|Free radical chain|Carbanion intermediate
+2|Benzene undergoes mainly|*Electrophilic substitution|Nucleophilic addition|Free radical addition|Elimination
+2|The Lucas test is used to tell apart|*Primary, secondary and tertiary alcohols|Aldehydes and ketones|Alkenes and alkynes|Acids and bases
+2|Tollens' reagent gives a silver mirror with|*Aldehydes|Ketones|Alcohols|Ethers
+2|Carboxylic acids react with sodium bicarbonate to release|*Carbon dioxide|Hydrogen|Oxygen|Methane
+2|The monomer of natural rubber is|*Isoprene|Ethene|Styrene|Vinyl chloride
+2|Glucose is a|*Aldohexose|Ketohexose|Aldopentose|Disaccharide
+2|Nylon-6,6 is an example of a|*Condensation polymer|Addition polymer|Natural polymer|Elastomer made from isoprene
+
+# Cell biology
+2|The site of ribosomal RNA synthesis in a eukaryotic cell is the|*Nucleolus|Centrosome|Golgi apparatus|Lysosome|The nucleolus is a non-membranous region inside the nucleus where rRNA is actively transcribed.
+1|Which cell organelle has no membrane around it?|*Ribosome|Lysosome|Mitochondrion|Peroxisome|Ribosomes are made only of rRNA and proteins, so they lack any surrounding membrane.
+2|In the cell cycle, DNA replication takes place in the|*S phase|G1 phase|G2 phase|M phase|During the S (synthesis) phase DNA content doubles from 2C to 4C while chromosome number stays the same.
+1|Chromosome morphology is best studied at|*Metaphase|Prophase|Anaphase|Telophase|At metaphase chromosomes are most condensed and lined up at the equator, so their shape is clearest.
+3|A chromosome with its centromere at the very tip is called|*Telocentric|Metacentric|Submetacentric|Acrocentric|Telocentric chromosomes have a terminal centromere; acrocentric ones have it close to, but not at, one end.
+1|The plant cell wall is mainly made of|*Cellulose|Chitin|Peptidoglycan|Glycogen|Plant walls are built of cellulose microfibrils; chitin forms fungal walls and peptidoglycan bacterial walls.
+3|Cristae are infoldings of the|*Inner mitochondrial membrane|Outer mitochondrial membrane|Thylakoid membrane|Nuclear envelope|Cristae increase the surface area of the inner mitochondrial membrane that carries the electron transport chain.
+2|The axoneme of eukaryotic cilia shows which microtubule arrangement?|*9 + 2|9 + 0|9 + 3|8 + 2|Nine peripheral doublet microtubules surround a central pair of singlet microtubules in cilia and flagella.
+3|Homologous chromosomes separate from each other during|*Anaphase I|Anaphase II|Metaphase II|Telophase II|In anaphase I homologues move to opposite poles, which is why meiosis I is the reductional division.
+# Biomolecules & genetics
+1|The start codon AUG codes for the amino acid|*Methionine|Glycine|Tryptophan|Leucine|AUG has a dual role: it starts translation and codes for methionine.
+2|The bond linking two amino acids in a protein is a|*Peptide bond|Glycosidic bond|Phosphodiester bond|Hydrogen bond|A peptide bond forms between the carboxyl group of one amino acid and the amino group of the next, releasing water.
+2|Nucleotides in one DNA strand are joined by|*Phosphodiester bonds|Peptide bonds|Glycosidic bonds|Disulphide bonds|A 3′-5′ phosphodiester bond links the sugar of one nucleotide to the phosphate of the next.
+3|A DNA sample has 20% adenine. Its cytosine content is|*30%|20%|40%|60%|By Chargaff's rule A = T = 20%, so G + C = 60% and cytosine alone is 30%.
+3|In the lac operon, the repressor protein is coded by the|*i gene|z gene|y gene|a gene|The regulatory i gene makes the repressor; z, y and a code β-galactosidase, permease and transacetylase.
+2|Which RNA brings amino acids to the ribosome?|*tRNA|mRNA|rRNA|snRNA|tRNA reads the mRNA codon with its anticodon and carries the matching amino acid at its other end.
+2|Removal of introns and joining of exons is called|*Splicing|Capping|Tailing|Translation|Splicing of the primary transcript removes non-coding introns so only exons remain in mature mRNA.
+2|Colour blindness in humans is inherited as a|*X-linked recessive trait|Autosomal dominant trait|Y-linked trait|Autosomal recessive trait|The gene lies on the X chromosome, so XY males show the defect far more often than females.
+3|Phenylketonuria is an example of|*An autosomal recessive disorder|A sex-linked dominant disorder|A chromosomal aneuploidy|A Y-linked disorder|PKU results from homozygous recessive mutation of an autosomal gene for phenylalanine hydroxylase.
+2|How many of the 64 codons code for amino acids?|*61|64|60|20|Three of the 64 codons (UAA, UAG, UGA) are stop codons, leaving 61 that specify amino acids.
+# Plant physiology
+2|The first stable product of the Calvin cycle in C3 plants is|*3-phosphoglyceric acid|Oxaloacetic acid|Malic acid|Phosphoenolpyruvate|RuBisCO adds CO₂ to RuBP, giving two molecules of 3-PGA, a 3-carbon compound.
+3|The first stable product of CO₂ fixation in C4 plants is|*Oxaloacetic acid|3-phosphoglyceric acid|Pyruvic acid|RuBP|PEP carboxylase in mesophyll cells fixes CO₂ onto PEP to form 4-carbon oxaloacetic acid.
+3|C4 plants show little photorespiration mainly because|*CO₂ is concentrated around RuBisCO|They lack RuBisCO|They lack chloroplasts|Their stomata never open|High CO₂ in bundle sheath cells makes RuBisCO act as a carboxylase rather than an oxygenase.
+2|The reaction centre of Photosystem I is|*P700|P680|P600|P800|The PS I reaction centre chlorophyll a absorbs best at 700 nm, while that of PS II absorbs at 680 nm.
+2|The net gain of ATP in glycolysis per glucose molecule is|*2|4|8|36|Glycolysis makes 4 ATP but uses 2 in its early steps, so the net gain is 2 ATP per glucose.
+1|Glycolysis takes place in the|*Cytoplasm|Mitochondrial matrix|Inner mitochondrial membrane|Chloroplast stroma|Glycolysis (EMP pathway) occurs in the cytoplasm of all living cells, even without oxygen.
+3|The respiratory quotient when carbohydrates are respired aerobically is|*1|0.7|0.9|Infinity|For carbohydrates the volume of CO₂ released equals the volume of O₂ used, so RQ = 1.
+1|Which plant hormone promotes seed dormancy?|*Abscisic acid|Gibberellin|Cytokinin|Auxin|ABA inhibits germination and maintains seed dormancy, while gibberellins help break it.
+2|The rise of water in tall trees is best explained by|*Cohesion-tension (transpiration pull)|Root pressure alone|Imbibition|Osmosis in leaves alone|Transpiration pulls a continuous water column up the xylem, held together by cohesion and adhesion.
+# Human physiology
+2|Most of the oxygen in human blood is carried as|*Oxyhaemoglobin|Dissolved oxygen in plasma|Bicarbonate ions|Carbaminohaemoglobin|About 97% of O₂ is transported bound to haemoglobin in RBCs; only about 3% is dissolved in plasma.
+3|About 70% of the CO₂ in blood is transported as|*Bicarbonate ions|Carbaminohaemoglobin|Dissolved CO₂|Oxyhaemoglobin|Carbonic anhydrase turns CO₂ into HCO₃⁻; about 20-25% goes as carbaminohaemoglobin and 7% dissolved.
+1|The normal tidal volume of a healthy adult is about|*500 mL|1500 mL|3000 mL|100 mL|Tidal volume is the air breathed in or out in one normal breath, roughly 500 mL.
+2|Air left in the lungs after a forceful expiration is the|*Residual volume|Tidal volume|Vital capacity|Inspiratory reserve volume|Residual volume (about 1100-1200 mL) can never be breathed out, keeping alveoli from collapsing.
+2|The glomerular filtration rate of a healthy adult is about|*125 mL/min|25 mL/min|500 mL/min|1200 mL/min|Kidneys filter about 125 mL of plasma per minute, which is around 180 litres per day.
+3|Atrial natriuretic factor (ANF) lowers blood pressure by|*Causing vasodilation|Causing vasoconstriction|Raising Na⁺ reabsorption|Stimulating renin release|ANF released by heart atria dilates blood vessels and acts as a check on the renin-angiotensin mechanism.
+1|Body temperature, hunger and thirst are regulated by the|*Hypothalamus|Cerebellum|Medulla oblongata|Pons|The hypothalamus contains centres controlling body temperature, hunger, thirst and pituitary hormone release.
+3|During muscle contraction, Ca²⁺ ions bind to|*Troponin|Myosin|Tropomyosin|Actin|Ca²⁺ binding to troponin shifts tropomyosin and exposes the myosin-binding sites on actin.
+2|The first heart sound 'lub' is caused by closure of the|*Tricuspid and bicuspid valves|Semilunar valves|Aortic valve only|Pulmonary valve only|'Lub' comes from closing AV valves at the start of ventricular systole; 'dub' from closing semilunar valves.
+2|The hormone that lowers blood calcium level is|*Thyrocalcitonin|Parathormone|Aldosterone|Glucagon|Thyrocalcitonin (TCT) from the thyroid lowers blood Ca²⁺, opposing parathormone, which raises it.
+# Reproduction & health
+2|One primary spermatocyte after meiosis forms how many sperms?|*4|1|2|8|Meiosis of a primary spermatocyte yields four haploid spermatids, each maturing into a sperm.
+3|One primary oocyte after meiosis forms|*One ovum|Four ova|Two ova|Three ova|Unequal cytoplasmic divisions give one large ovum, while the other nuclei go to small polar bodies.
+2|Ovulation is triggered by a mid-cycle surge of|*LH|FSH|Progesterone|Prolactin|A peak of LH around day 14 causes the Graafian follicle to rupture and release the ovum.
+1|The corpus luteum mainly secretes|*Progesterone|LH|FSH|Oxytocin|Progesterone from the corpus luteum maintains the endometrium needed for implantation.
+3|Which of these is a hormone-releasing IUD?|*LNG-20|Lippes loop|CuT|Multiload 375|LNG-20 and Progestasert release hormones; CuT and Multiload are copper IUDs and Lippes loop is non-medicated.
+1|Ringworm in humans is caused by|*Fungi|Bacteria|Viruses|Protozoans|Fungi such as Microsporum, Trichophyton and Epidermophyton cause ringworm of the skin, nails and scalp.
+2|Elephantiasis (filariasis) is caused by|*Wuchereria|Ascaris|Plasmodium|Entamoeba|Filarial worms like Wuchereria bancrofti block lymphatic vessels, causing swelling of the limbs.
+3|The stage of Plasmodium injected by a mosquito into humans is the|*Sporozoite|Gametocyte|Merozoite|Trophozoite|Infective sporozoites in the mosquito's salivary glands enter human blood and first multiply in the liver.
+2|The antibody abundant in colostrum is|*IgA|IgE|IgM|IgD|Colostrum's IgA gives newborns passive immunity in the first days after birth.
+# Ecology & evolution
+2|The 'Evil Quartet' describes the main causes of|*Biodiversity loss|Global warming|Ozone depletion|Eutrophication|Habitat loss, over-exploitation, alien species invasion and co-extinction are the four major causes of biodiversity loss.
+2|The largest contributor to global warming among greenhouse gases is|*Carbon dioxide|Methane|CFCs|Nitrous oxide|NCERT data show CO₂ contributes about 60%, methane 20%, CFCs 14% and N₂O 6% of total warming.
+1|Stratospheric ozone is depleted mainly by|*CFCs|Carbon dioxide|Methane|Sulphur dioxide|UV light breaks CFCs to release chlorine atoms, which catalytically destroy ozone molecules.
+3|A high BOD of a water body indicates|*Heavy organic pollution|Very clean water|High salt content|Low microbial count|BOD is the oxygen microbes need to break down organic matter, so a high value means more organic waste.
+2|An interaction where one species benefits and the other is unaffected is|*Commensalism|Mutualism|Amensalism|Parasitism|In commensalism (e.g. orchid on a mango branch) one partner gains while the other neither gains nor loses.
+2|In primary succession on bare rock, the pioneer species are usually|*Lichens|Mosses|Shrubs|Trees|Lichens secrete acids that weather rock into soil, preparing the way for mosses and later plants.
+3|The 'rivet popper hypothesis' was proposed by|*Paul Ehrlich|Alexander von Humboldt|David Tilman|Robert May|Ehrlich compared species in an ecosystem to rivets in an aeroplane, each loss weakening the whole.
+2|Industrial melanism in peppered moths is an example of|*Natural selection|Genetic drift|Mutation pressure|Use and disuse|Dark moths survived on soot-covered trees because predators could not see them, so their frequency rose.
+2|The founder effect is a form of|*Genetic drift|Natural selection|Gene flow|Mutation|When a few individuals found a new population, allele frequencies change by chance, which is genetic drift.
+# Plant diversity
+2|The dominant phase in the life cycle of a moss is the|*Gametophyte|Sporophyte|Embryo|Spore|In bryophytes the haploid gametophyte is the main plant body; the sporophyte depends on it.
+2|The main plant body of a fern is the|*Sporophyte|Gametophyte|Protonema|Prothallus|In pteridophytes the diploid sporophyte with roots, stem and leaves is the dominant generation.
+3|Agar is commercially obtained from|*Gelidium and Gracilaria|Chlorella and Spirulina|Laminaria and Fucus|Spirogyra and Ulothrix|Agar, used to grow microbes and in jellies, comes from the red algae Gelidium and Gracilaria.
+2|The red colour of red algae is due to|*r-phycoerythrin|Fucoxanthin|Chlorophyll b|β-carotene|Rhodophyceae have the pigment r-phycoerythrin; fucoxanthin gives brown algae their colour.
+3|Heterospory is shown by|*Selaginella|Dryopteris|Equisetum|Lycopodium|Selaginella and Salvinia produce large megaspores and small microspores; the other three are homosporous.
+2|Bacteria that completely lack a cell wall are|*Mycoplasma|Cyanobacteria|Archaebacteria|Actinomycetes|Mycoplasma have no cell wall, are the smallest living cells and can survive without oxygen.
+3|Methanogens found in the gut of cattle belong to|*Archaebacteria|Eubacteria|Cyanobacteria|Protists|Methanogens are archaebacteria that produce methane, and are used in biogas production.
+1|Cycas is an example of a|*Gymnosperm|Bryophyte|Pteridophyte|Angiosperm|Cycas bears naked ovules not enclosed in an ovary, which is the defining feature of gymnosperms.
+# Animal kingdom
+1|The largest phylum of the animal kingdom is|*Arthropoda|Mollusca|Chordata|Annelida|Arthropods, including insects, make up over two-thirds of all named animal species.
+2|A pseudocoelom is found in|*Aschelminthes|Platyhelminthes|Annelida|Arthropoda|Roundworms have a body cavity not fully lined by mesoderm; flatworms are acoelomate and the others eucoelomate.
+2|A water vascular system is characteristic of|*Echinodermata|Porifera|Coelenterata|Mollusca|Echinoderms like starfish use their water vascular system for locomotion, food capture and respiration.
+2|Flame cells are the excretory structures of|*Platyhelminthes|Annelida|Arthropoda|Mollusca|Flatworms such as Planaria use flame cells for excretion and osmoregulation.
+2|Cnidoblasts (stinging cells) are found in|*Coelenterates|Sponges|Flatworms|Roundworms|Cnidarians like Hydra use cnidoblasts on tentacles for anchorage, defence and capturing prey.
+3|Alternation of polyp and medusa forms (metagenesis) is seen in|*Obelia|Hydra|Taenia|Pheretima|Obelia polyps produce medusae asexually, and medusae form polyps sexually.
+3|The notochord persists throughout life in|*Cephalochordates|Urochordates|Vertebrates|Hemichordates|In Branchiostoma the notochord stays for life; urochordates have it only in larval tail, vertebrates replace it.
+3|Among reptiles, a four-chambered heart is found in|*Crocodile|Lizard|Snake|Turtle|Most reptiles have an incompletely divided three-chambered heart; crocodiles are the exception.
+# Biotechnology
+2|The recognition sequence of the restriction enzyme EcoRI is|*GAATTC|GGATCC|AAGCTT|GTTAAC|EcoRI cuts the palindrome 5′-GAATTC-3′ between G and A, leaving sticky ends.
+3|In the vector pBR322, the ampicillin and tetracycline genes act as|*Selectable markers|Origins of replication|Promoters|Terminators|Antibiotic resistance genes let us select transformed cells and identify recombinants by insertional inactivation.
+2|In gel electrophoresis, DNA fragments separate according to their|*Size|Colour|Base composition|Sugar type|Negatively charged DNA moves to the anode, and smaller fragments travel farther through the agarose gel.
+3|The heat-stable DNA polymerase used in PCR is obtained from|*Thermus aquaticus|Escherichia coli|Agrobacterium tumefaciens|Bacillus thuringiensis|Taq polymerase survives the high temperatures needed to denature DNA in each PCR cycle.
+1|Bt cotton is resistant to|*Insect pests|Herbicides|Drought|Viral diseases|Cry genes from Bacillus thuringiensis make toxins that kill pests like the cotton bollworm.
+3|Rosie, the first transgenic cow, produced milk containing|*Human alpha-lactalbumin|Human insulin|Human growth hormone|Vitamin A|Rosie's milk had 2.4 g per litre of human alpha-lactalbumin, more balanced for human babies than cow milk.
+2|The first clinical gene therapy (1990) was given for|*ADA deficiency|Haemophilia|Sickle-cell anaemia|Thalassaemia|A 4-year-old girl with adenosine deaminase deficiency received lymphocytes carrying a functional ADA gene.
+3|Nematode-resistant tobacco made by RNA interference protects against|*Meloidogyne incognita|Helicoverpa armigera|Ascaris lumbricoides|Agrobacterium tumefaciens|RNAi silences a vital mRNA of the root-knot nematode Meloidogyne incognita, so it cannot survive in the roots.
+
+# Physics
+1|The SI unit of power is the|*Watt|Joule|Newton|Pascal|One watt is a rate of energy transfer of one joule per second.
+2|The dimensional formula of force is|*[MLT⁻²]|[ML²T⁻²]|[MLT⁻¹]|[ML⁻¹T⁻²]|Force = mass × acceleration, so its dimensions are M × LT⁻², giving [MLT⁻²].
+2|A ball is thrown straight up at 20 m/s. Its maximum height is (g = 10 m/s²)|*20 m|40 m|10 m|2 m|Maximum height h = u²/2g = 400/20 = 20 m.
+1|On level ground, a projectile has maximum range when launched at|*45°|30°|60°|90°|Range R = u² sin 2θ / g is largest when sin 2θ = 1, that is θ = 45°.
+2|Two projectiles thrown at the same speed at 30° and 60° have|*Equal ranges|Equal maximum heights|Equal times of flight|Ranges in the ratio 1:2|Complementary angles give the same sin 2θ, so their horizontal ranges are equal.
+1|A 2 kg body moving at 3 m/s has momentum|*6 kg m/s|9 kg m/s|1.5 kg m/s|18 kg m/s|Momentum p = mv = 2 × 3 = 6 kg m/s.
+2|A 5 kg body goes from rest to 10 m/s in 2 s. The net force on it is|*25 N|50 N|10 N|100 N|Acceleration = 10/2 = 5 m/s², so F = ma = 5 × 5 = 25 N.
+2|The moment of inertia of a thin ring (mass M, radius R) about its central axis is|*MR²|MR²/2|2MR²/5|2MR²/3|All the mass of a ring lies at distance R from the axis, so I = MR².
+3|If Earth shrank to half its radius with the same mass, surface g would become|*4 times|2 times|Half|Unchanged|g = GM/R², so halving R makes g four times larger.
+2|Kepler's law of areas follows from conservation of|*Angular momentum|Linear momentum|Energy|Mass|Gravity is a central force with no torque about the Sun, so the planet's angular momentum stays constant.
+3|The terminal velocity of a small sphere falling through a viscous fluid is proportional to|*r²|r|1/r|r³|By Stokes' law, terminal velocity = 2r²(ρ − σ)g / 9η, so it varies as the square of the radius.
+1|Small liquid drops are spherical because of|*Surface tension|Viscosity|Gravity|Buoyancy|Surface tension minimises surface area, and a sphere has the least area for a given volume.
+2|A Carnot engine works between 500 K and 300 K. Its efficiency is|*40%|60%|30%|67%|Efficiency = 1 − T₂/T₁ = 1 − 300/500 = 0.4, i.e. 40%.
+2|For one mole of an ideal gas, Cp − Cv equals|*R|2R|R/2|γR|Mayer's relation: the extra heat at constant pressure does work P dV = R dT per mole.
+2|The rms speed of gas molecules is proportional to|*√T|T|T²|1/T|v(rms) = √(3RT/M), so for a given gas it varies as the square root of absolute temperature.
+2|The speed of sound in air increases with an increase in|*Temperature|Pressure at constant temperature|Wavelength alone|Amplitude|Speed of sound in a gas varies as √T; at fixed temperature it does not depend on pressure.
+2|A pipe closed at one end produces|*Only odd harmonics|Only even harmonics|All harmonics|No harmonics|A closed end must be a node and the open end an antinode, allowing only frequencies v/4L × (1, 3, 5, ...).
+2|In simple harmonic motion, speed is maximum at the|*Mean position|Extreme positions|Midway to the extreme|It is constant|At the mean position all energy is kinetic, so speed is highest; at the extremes speed is zero.
+1|Coulomb's force between two point charges varies inversely with the|*Square of the distance|Distance|Cube of the distance|Square root of the distance|F = kq₁q₂/r², so doubling the separation reduces the force to one-fourth.
+3|The electric field inside a charged hollow conducting sphere is|*Zero|Maximum at the centre|Uniform and non-zero|Infinite|Charge stays on the outer surface, and by Gauss's law no charge is enclosed inside, so E = 0.
+2|Two 2 μF capacitors connected in series give a net capacitance of|*1 μF|4 μF|2 μF|0.5 μF|For series capacitors 1/C = 1/2 + 1/2 = 1, so C = 1 μF.
+2|A wire is stretched to double its length. Its resistance becomes|*4 times|2 times|Half|Unchanged|Volume stays fixed, so doubling length halves area; R = ρl/A then becomes 2 × 2 = 4 times.
+2|Kirchhoff's junction rule is based on conservation of|*Charge|Energy|Momentum|Mass|The total current entering a junction equals that leaving it, since charge cannot pile up at a point.
+2|The magnetic force on a moving charge acts|*Perpendicular to both v and B|Along the velocity|Along the magnetic field|Opposite to the velocity|F = q(v × B), so the force is always at right angles to both velocity and field, and does no work.
+2|Two parallel wires carrying currents in the same direction|*Attract each other|Repel each other|Exert no force|Twist about each other|Each wire's field exerts a force on the other's current; like-direction currents attract, opposite ones repel.
+2|A galvanometer is converted into an ammeter by connecting a|*Low resistance in parallel|High resistance in series|Low resistance in series|High resistance in parallel|A small shunt in parallel carries most of the current, giving the ammeter a very low total resistance.
+2|The SI unit of self-inductance is the|*Henry|Weber|Tesla|Farad|One henry is the inductance in which a current change of 1 A/s induces an emf of 1 V.
+3|In a purely inductive AC circuit, the current|*Lags the voltage by π/2|Leads the voltage by π/2|Is in phase with the voltage|Lags the voltage by π|The induced back emf in an inductor delays the current by a quarter cycle relative to the voltage.
+3|At resonance in a series LCR circuit, the impedance equals|*R|Zero|Infinity|XL + XC|At resonance XL = XC, so they cancel and Z = √(R² + 0) = R, giving maximum current.
+1|Which of these electromagnetic waves has the shortest wavelength?|*Gamma rays|X-rays|Ultraviolet rays|Microwaves|Gamma rays lie at the high-frequency end of the spectrum, so they have the shortest wavelength.
+1|A concave mirror of focal length 10 cm has a radius of curvature of|*20 cm|10 cm|5 cm|40 cm|For a spherical mirror R = 2f, so R = 2 × 10 = 20 cm.
+3|The critical angle for a glass of refractive index √2 is|*45°|30°|60°|90°|sin C = 1/n = 1/√2, so the critical angle C = 45°.
+1|Light can be polarised because light waves are|*Transverse|Longitudinal|Mechanical|Stationary|Only transverse waves have vibrations that can be restricted to a single plane.
+3|Photons of 5 eV fall on a metal of work function 2 eV. The maximum KE of photoelectrons is|*3 eV|7 eV|2.5 eV|10 eV|Einstein's equation: KE(max) = hν − φ = 5 − 2 = 3 eV.
+2|In a nuclear reactor, the moderator is used to|*Slow down neutrons|Absorb all neutrons|Speed up neutrons|Produce neutrons|Slow (thermal) neutrons are far more likely to cause fission of U-235, so moderators like heavy water slow them.
+
+# Chemistry
+2|The mass of 0.5 mol of CO₂ is|*22 g|44 g|11 g|88 g|Molar mass of CO₂ is 44 g/mol, so 0.5 mol weighs 0.5 × 44 = 22 g.
+2|Which quantum number decides the shape of an orbital?|*Azimuthal (l)|Principal (n)|Magnetic (mₗ)|Spin (mₛ)|The azimuthal quantum number gives the subshell type: l = 0 is s, 1 is p, 2 is d.
+2|The number of orbitals in a subshell with l = 2 is|*5|3|7|1|A subshell has 2l + 1 orbitals, so l = 2 (d subshell) has 5 orbitals.
+3|The ground-state electronic configuration of Cr (Z = 24) is|*[Ar] 3d⁵ 4s¹|[Ar] 3d⁴ 4s²|[Ar] 3d⁶|[Ar] 3d³ 4s² 4p¹|A half-filled 3d⁵ subshell has extra stability from exchange energy, so one 4s electron shifts to 3d.
+1|Which element has the highest first ionisation enthalpy?|*Helium|Hydrogen|Neon|Fluorine|Helium's two electrons sit in a small 1s shell close to the nucleus, making them hardest to remove.
+2|The shape of the SF₆ molecule is|*Octahedral|Trigonal bipyramidal|Tetrahedral|Square planar|Sulphur has six bond pairs and no lone pair, giving sp³d² hybridisation and an octahedral shape.
+3|The hybridisation of phosphorus in PCl₅ is|*sp³d|sp³|sp³d²|dsp²|Five bond pairs around P need five hybrid orbitals, giving sp³d and a trigonal bipyramidal shape.
+2|The shape of the ammonia molecule is|*Trigonal pyramidal|Trigonal planar|Tetrahedral|T-shaped|NH₃ has three bond pairs and one lone pair; the lone pair pushes bonds down into a pyramid.
+3|The bond order of the O₂ molecule is|*2|1|2.5|3|By MO theory O₂ has 10 bonding and 6 antibonding electrons, so bond order = (10 − 6)/2 = 2.
+3|Which of these molecules is paramagnetic?|*O₂|N₂|H₂|F₂|O₂ has two unpaired electrons in its π* antibonding orbitals, so it is attracted by a magnetic field.
+1|The compressibility factor Z of an ideal gas is|*1|0|Always greater than 1|Always less than 1|Z = PV/nRT, which equals exactly 1 for an ideal gas at all temperatures and pressures.
+2|Heat absorbed at constant pressure equals the change in|*Enthalpy|Internal energy|Entropy|Gibbs free energy|By definition qp = ΔH; at constant volume heat absorbed instead equals ΔU.
+2|Raising the pressure on N₂ + 3H₂ ⇌ 2NH₃ shifts the equilibrium|*Towards NH₃|Towards N₂ and H₂|Nowhere|Only if a catalyst is present|By Le Chatelier's principle the system moves to the side with fewer gas moles, which is NH₃.
+2|The conjugate base of H₂O is|*OH⁻|H₃O⁺|O²⁻|H₂O₂|Removing a proton from H₂O leaves OH⁻, its conjugate base; adding one gives H₃O⁺.
+2|The pH of a 0.001 M HCl solution is|*3|11|1|0.001|HCl fully ionises, so [H⁺] = 10⁻³ M and pH = −log 10⁻³ = 3.
+1|According to Lewis, an acid is an|*Electron pair acceptor|Electron pair donor|Proton donor|Hydroxide ion donor|Lewis acids such as BF₃ accept an electron pair; Lewis bases such as NH₃ donate one.
+2|The oxidation number of Cr in K₂Cr₂O₇ is|*+6|+7|+3|+12|2(+1) + 2x + 7(−2) = 0 gives 2x = 12, so each Cr is +6.
+3|The half-life of a first-order reaction equals|*0.693/k|1/k|k/0.693|[A]₀/2k|For first order t½ = ln 2 / k = 0.693/k, independent of initial concentration; [A]₀/2k is zero order.
+2|Molality is defined as moles of solute per|*Kilogram of solvent|Litre of solution|Litre of solvent|Kilogram of solution|Molality uses solvent mass, so unlike molarity it does not change with temperature.
+3|Which 0.1 m aqueous solution has the highest boiling point?|*CaCl₂|NaCl|Glucose|Urea|CaCl₂ gives 3 ions (i = 3), the most solute particles, so it shows the largest boiling point elevation.
+1|The Faraday constant is about|*96500 C/mol|9650 C/mol|6.022 × 10²³ C|1.6 × 10⁻¹⁹ C|One faraday is the charge on one mole of electrons: 6.022 × 10²³ × 1.6 × 10⁻¹⁹ C ≈ 96500 C.
+1|The standard hydrogen electrode is assigned a potential of|*0 V|1 V|−1 V|0.76 V|The SHE is the reference electrode, so its standard potential is defined as exactly zero at all temperatures.
+2|The hybridisation of carbon in graphite is|*sp²|sp³|sp|sp³d|Each carbon in graphite bonds to three others in flat hexagonal layers, using sp² orbitals.
+1|Which halogen is a liquid at room temperature?|*Bromine|Chlorine|Iodine|Fluorine|Bromine is a red-brown liquid; fluorine and chlorine are gases and iodine is a solid.
+3|Because of lanthanoid contraction, Zr and Hf have|*Almost identical atomic radii|Very different atomic radii|Different common valencies|Opposite magnetic behaviour|Poor shielding by 4f electrons shrinks Hf so its radius nearly equals Zr's, making them hard to separate.
+3|The IUPAC name of K₄[Fe(CN)₆] is|*Potassium hexacyanidoferrate(II)|Potassium hexacyanidoferrate(III)|Potassium hexacyanidoiron(II)|Iron(II) potassium cyanide|4(+1) + x + 6(−1) = 0 gives Fe = +2, and anionic complexes use the suffix -ate: ferrate.
+1|The general formula of alkanes is|*CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂|CₙHₙ|Alkanes are saturated with only single bonds, so each has 2n + 2 hydrogens, e.g. CH₄ and C₂H₆.
+1|Which carbocation is the most stable?|*Tertiary|Secondary|Primary|Methyl|More alkyl groups stabilise the positive charge by inductive and hyperconjugation effects.
+2|An alkyl halide heated with sodium in dry ether gives an alkane. This is the|*Wurtz reaction|Kolbe reaction|Cannizzaro reaction|Friedel-Crafts reaction|In the Wurtz reaction two alkyl groups join, e.g. 2CH₃Br + 2Na → C₂H₆ + 2NaBr.
+3|Aldehydes with no α-hydrogen, like HCHO, undergo the|*Cannizzaro reaction|Aldol condensation|Wurtz reaction|Etard reaction|With concentrated alkali they disproportionate into an alcohol and a carboxylic acid salt.
+3|Phenol is more acidic than ethanol because|*Phenoxide ion is resonance stabilised|Ethoxide ion is resonance stabilised|Phenol has a lower molar mass|Ethanol has an aromatic ring|The negative charge of phenoxide spreads into the benzene ring, while ethoxide has no such stabilisation.
+3|Hoffmann bromamide degradation gives an amine with|*One carbon less than the amide|One carbon more than the amide|The same number of carbons|Two carbons less than the amide|Amide + Br₂ + NaOH loses the C=O carbon as carbonate, e.g. acetamide gives methylamine.
+2|The carbylamine test is given by|*Primary amines|Secondary amines|Tertiary amines|Quaternary ammonium salts|Primary amines with CHCl₃ and alcoholic KOH form isocyanides, recognised by their foul smell.
+2|Hydrolysis of sucrose gives|*Glucose and fructose|Glucose and galactose|Two glucose units|Fructose only|Sucrose is a disaccharide of α-D-glucose and β-D-fructose; lactose gives glucose and galactose.
+2|Teflon is a polymer of|*Tetrafluoroethene|Chloroethene|Styrene|Caprolactam|Teflon (PTFE) is made by addition polymerisation of CF₂=CF₂; it is chemically inert and non-stick.

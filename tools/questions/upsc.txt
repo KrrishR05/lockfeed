@@ -1,0 +1,386 @@
+# Polity
+1|Who is known as the chief architect of the Indian Constitution?|*Dr. B. R. Ambedkar|Jawaharlal Nehru|Dr. Rajendra Prasad|B. N. Rau|Ambedkar chaired the Drafting Committee.
+2|Who was the President of the Constituent Assembly of India?|*Dr. Rajendra Prasad|Dr. B. R. Ambedkar|Sachchidananda Sinha|Jawaharlal Nehru|Sachchidananda Sinha was the temporary (provisional) president.
+2|The Right to Education was made a Fundamental Right by which Amendment?|*86th Amendment, 2002|42nd Amendment, 1976|44th Amendment, 1978|73rd Amendment, 1992|It inserted Article 21A.
+2|Article 21A of the Constitution deals with|*Right to education|Right to life|Protection against arrest|Right to privacy
+2|The Right to Property was removed from the list of Fundamental Rights by the|*44th Amendment, 1978|42nd Amendment, 1976|24th Amendment, 1971|52nd Amendment, 1985|It is now a legal right under Article 300A.
+3|Consider the statements:\n1. The Right to Education is a Fundamental Right under Article 21A.\n2. The Right to Property is a Fundamental Right.\nWhich is/are correct?|*1 only|2 only|Both 1 and 2|Neither 1 nor 2|Right to Property became a legal right (Art. 300A) after 1978.
+2|Which Article abolishes untouchability?|*Article 17|Article 14|Article 15|Article 18
+2|Which Article guarantees equality before law?|*Article 14|Article 19|Article 21|Article 32
+2|Dr. Ambedkar called which Article the 'heart and soul' of the Constitution?|*Article 32|Article 21|Article 14|Article 226|Article 32 is the right to constitutional remedies.
+2|Protection of life and personal liberty is guaranteed by|*Article 21|Article 19|Article 22|Article 20
+2|The words 'Socialist' and 'Secular' were added to the Preamble by the|*42nd Amendment|44th Amendment|1st Amendment|86th Amendment|In 1976; 'Integrity' was also added.
+2|Fundamental Duties were added to the Constitution on the recommendation of|*Swaran Singh Committee|Sarkaria Commission|Balwant Rai Mehta Committee|Kothari Commission
+2|Fundamental Duties are listed in|*Article 51A|Article 32|Article 48A|Article 50
+3|How many Fundamental Duties are there at present?|*11|10|9|12|The 11th (education of children 6–14) was added by the 86th Amendment.
+2|Directive Principles of State Policy were borrowed from the constitution of|*Ireland|USA|UK|Canada
+2|The idea of Fundamental Rights was borrowed mainly from the constitution of|*USA|UK|Ireland|Australia
+2|The concept of 'Concurrent List' was borrowed from|*Australia|Canada|USA|Ireland
+2|The procedure for impeachment of the President was borrowed from|*USA|UK|Ireland|Germany
+2|Suspension of Fundamental Rights during an Emergency was borrowed from|*Germany (Weimar)|USA|UK|France
+2|Which Schedule contains the anti-defection law?|*Tenth Schedule|Ninth Schedule|Eighth Schedule|Eleventh Schedule|Added by the 52nd Amendment, 1985.
+2|The Eleventh Schedule relates to|*Panchayats|Municipalities|Languages|Anti-defection
+2|The 73rd Constitutional Amendment deals with|*Panchayati Raj|Municipalities|GST|Right to Education
+2|The 74th Amendment Act deals with|*Urban local bodies|Panchayats|Cooperative societies|Official languages
+2|The Goods and Services Tax was introduced by the|*101st Amendment|100th Amendment|99th Amendment|103rd Amendment|It came into effect on 1 July 2017.
+3|The 10% reservation for Economically Weaker Sections was introduced by the|*103rd Amendment|102nd Amendment|104th Amendment|101st Amendment
+3|The 102nd Amendment gave constitutional status to the|*National Commission for Backward Classes|National Commission for SCs|NITI Aayog|Finance Commission
+2|Who appoints the Chief Justice of India?|*The President|The Prime Minister|Parliament|The Law Minister
+2|What is the minimum age to become a member of the Lok Sabha?|*25 years|21 years|30 years|35 years
+2|What is the minimum age to become a member of the Rajya Sabha?|*30 years|25 years|35 years|21 years
+2|The minimum age to be elected President of India is|*35 years|30 years|25 years|40 years
+2|Money Bills can be introduced only in|*Lok Sabha|Rajya Sabha|Either House|A joint sitting|Article 110 defines a Money Bill.
+2|Who decides whether a bill is a Money Bill?|*Speaker of the Lok Sabha|President|Chairman of Rajya Sabha|Finance Minister
+2|A joint sitting of Parliament is presided over by the|*Speaker of the Lok Sabha|President|Vice-President|Prime Minister
+2|Who is the ex officio Chairman of the Rajya Sabha?|*Vice-President of India|Speaker|President|Deputy Chairman
+2|National Emergency is provided under|*Article 352|Article 356|Article 360|Article 365
+2|President's Rule in a state is imposed under|*Article 356|Article 352|Article 360|Article 370
+2|Financial Emergency is covered by|*Article 360|Article 352|Article 356|Article 365|It has never been declared in India.
+2|The Comptroller and Auditor General of India is appointed under|*Article 148|Article 280|Article 324|Article 315
+2|The Finance Commission is constituted under|*Article 280|Article 148|Article 324|Article 312
+2|The Election Commission of India is provided for in|*Article 324|Article 280|Article 315|Article 343
+2|Which writ means 'you may have the body'?|*Habeas corpus|Mandamus|Certiorari|Quo warranto
+2|Which writ commands a public official to perform a duty?|*Mandamus|Prohibition|Habeas corpus|Quo warranto
+3|Which writ asks 'by what authority' a person holds a public office?|*Quo warranto|Certiorari|Prohibition|Mandamus
+2|The Governor of a state is appointed by the|*President|Prime Minister|Chief Minister|Chief Justice
+3|Which Article deals with the Governor's power to reserve bills for the President's consideration?|*Article 200|Article 213|Article 163|Article 356
+2|Ordinances can be issued by the President under|*Article 123|Article 213|Article 72|Article 110
+2|The pardoning power of the President is given in|*Article 72|Article 161|Article 123|Article 74
+2|The Preamble declares India to be a|*Sovereign Socialist Secular Democratic Republic|Federal Democratic Republic|Sovereign Democratic Union|Secular Parliamentary Monarchy
+3|In which case did the Supreme Court propound the 'basic structure' doctrine?|*Kesavananda Bharati (1973)|Golaknath (1967)|Minerva Mills (1980)|Maneka Gandhi (1978)
+3|The Right to Privacy was declared a Fundamental Right in|*K. S. Puttaswamy v. Union of India (2017)|Maneka Gandhi v. Union of India|Navtej Singh Johar case|Shreya Singhal case
+2|NITI Aayog replaced which body in 2015?|*Planning Commission|Finance Commission|National Development Council|Inter-State Council
+3|Official language of the Union is covered in Part|*XVII|XV|XIV|XVIII|Articles 343–351.
+2|Which part of the Constitution deals with Fundamental Rights?|*Part III|Part IV|Part II|Part IVA
+2|Directive Principles of State Policy are in|*Part IV|Part III|Part V|Part IVA
+# Modern history
+1|The Jallianwala Bagh massacre took place in|*1919|1920|1915|1922
+2|Who was the British general responsible for the Jallianwala Bagh massacre?|*Reginald Dyer|Michael O'Dwyer|Lord Chelmsford|Lord Irwin|Michael O'Dwyer was Lieutenant Governor of Punjab.
+2|The Indian National Congress was founded in|*1885|1857|1905|1906|By A. O. Hume; first session in Bombay under W. C. Bonnerjee.
+2|Who presided over the first session of the Indian National Congress?|*W. C. Bonnerjee|Dadabhai Naoroji|A. O. Hume|Surendranath Banerjee
+2|The partition of Bengal was announced in 1905 by|*Lord Curzon|Lord Minto|Lord Ripon|Lord Dalhousie
+2|The Muslim League was founded in|*1906|1905|1909|1916
+2|The Dandi March (Salt Satyagraha) started in|*1930|1920|1942|1919|Gandhi marched from Sabarmati Ashram to Dandi, 12 March – 6 April 1930.
+2|The Quit India Movement was launched in|*1942|1940|1945|1930
+2|'Do or Die' was Gandhi's call during the|*Quit India Movement|Non-Cooperation Movement|Civil Disobedience Movement|Champaran Satyagraha
+2|Gandhi's first satyagraha in India was at|*Champaran (1917)|Kheda (1918)|Ahmedabad (1918)|Bardoli (1928)
+2|The Non-Cooperation Movement was called off after the|*Chauri Chaura incident|Jallianwala Bagh massacre|Simon Commission|Rowlatt Act
+2|The Simon Commission was boycotted because|*It had no Indian members|It recommended partition|It abolished dyarchy|It was led by Lord Irwin
+2|'Swaraj is my birthright and I shall have it' – who said this?|*Bal Gangadhar Tilak|Gopal Krishna Gokhale|Lala Lajpat Rai|Bipin Chandra Pal
+2|Who gave the slogan 'Jai Hind'?|*Subhas Chandra Bose|Bhagat Singh|Jawaharlal Nehru|Mahatma Gandhi
+2|Who gave the slogan 'Inquilab Zindabad'?|*Maulana Hasrat Mohani|Bhagat Singh|Subhas Chandra Bose|Chandrashekhar Azad|It was popularised by Bhagat Singh.
+2|The Indian National Army (Azad Hind Fauj) was led by|*Subhas Chandra Bose|Rash Behari Bose only|Mohan Singh only|Bhagat Singh|It was first formed by Mohan Singh and later revived under Bose.
+2|Who founded the Brahmo Samaj?|*Raja Ram Mohan Roy|Debendranath Tagore|Keshab Chandra Sen|Ishwar Chandra Vidyasagar
+2|Arya Samaj was founded by|*Swami Dayanand Saraswati|Swami Vivekananda|Ramakrishna Paramahamsa|Raja Ram Mohan Roy
+2|The Ramakrishna Mission was founded by|*Swami Vivekananda|Ramakrishna Paramahamsa|Dayanand Saraswati|Sri Aurobindo
+2|Satyashodhak Samaj was founded by|*Jyotirao Phule|B. R. Ambedkar|Periyar|Narayana Guru|In 1873 in Maharashtra.
+2|Sati was abolished in 1829 under Governor-General|*Lord William Bentinck|Lord Dalhousie|Lord Cornwallis|Lord Canning
+2|The 'Doctrine of Lapse' was introduced by|*Lord Dalhousie|Lord Wellesley|Lord Curzon|Lord Canning
+2|The 'Subsidiary Alliance' system was introduced by|*Lord Wellesley|Lord Dalhousie|Lord Cornwallis|Warren Hastings
+2|The Permanent Settlement of Bengal (1793) was introduced by|*Lord Cornwallis|Lord Wellesley|Warren Hastings|Lord Hastings
+2|The Revolt of 1857 began at|*Meerut|Delhi|Kanpur|Lucknow
+2|Who was the Governor-General during the Revolt of 1857?|*Lord Canning|Lord Dalhousie|Lord Lytton|Lord Ripon
+2|The Battle of Plassey was fought in|*1757|1764|1857|1761
+2|The Battle of Buxar was fought in|*1764|1757|1761|1799
+2|Who was the first Governor-General of independent India?|*Lord Mountbatten|C. Rajagopalachari|Lord Wavell|Lord Linlithgow|C. Rajagopalachari was the first and only Indian Governor-General.
+2|The Poona Pact (1932) was signed between|*Gandhi and Ambedkar|Gandhi and Irwin|Nehru and Jinnah|Tilak and Jinnah
+2|The Lucknow Pact of 1916 was between|*Congress and the Muslim League|Gandhi and Ambedkar|Moderates and Extremists|British and Congress
+2|The Gandhi–Irwin Pact was signed in|*1931|1930|1932|1929
+3|Who was the founder of the 'Servants of India Society'?|*Gopal Krishna Gokhale|Bal Gangadhar Tilak|M. G. Ranade|Dadabhai Naoroji
+3|Who wrote 'Poverty and Un-British Rule in India'?|*Dadabhai Naoroji|R. C. Dutt|M. G. Ranade|G. K. Gokhale|He presented the 'drain of wealth' theory.
+# Ancient & medieval history
+2|The Indus Valley site of Dholavira is in|*Gujarat|Rajasthan|Haryana|Punjab
+2|The 'Great Bath' was found at|*Mohenjo-daro|Harappa|Lothal|Kalibangan
+3|The dockyard of the Harappan civilisation was found at|*Lothal|Dholavira|Banawali|Ropar
+2|Which is the oldest of the four Vedas?|*Rigveda|Samaveda|Yajurveda|Atharvaveda
+2|Gautama Buddha attained enlightenment at|*Bodh Gaya|Sarnath|Lumbini|Kushinagar|He gave his first sermon at Sarnath.
+2|Mahavira was the ___ Tirthankara of Jainism.|*24th|1st|23rd|12th
+2|Who founded the Maurya Empire?|*Chandragupta Maurya|Ashoka|Bindusara|Bimbisara
+2|Ashoka embraced Buddhism after which war?|*Kalinga War|Battle of Hydaspes|Battle of Tarain|Battle of Panipat
+2|The Lion Capital, India's national emblem, comes from|*Sarnath|Sanchi|Bodh Gaya|Kushinagar
+2|Who wrote the 'Arthashastra'?|*Kautilya (Chanakya)|Megasthenes|Kalidasa|Banabhatta
+2|'Indica' was written by|*Megasthenes|Fa-Hien|Hiuen Tsang|Al-Biruni
+2|The Gupta period is often called the|*Golden Age of ancient India|Dark Age|Vedic Age|Iron Age
+2|The ancient Nalanda Mahavihara was founded under which dynasty?|*Guptas|Mauryas|Kushanas|Satavahanas|It was founded in the 5th century CE and later flourished under Harsha and the Palas.
+2|The First Battle of Panipat (1526) was fought between Babur and|*Ibrahim Lodi|Rana Sanga|Hemu|Sher Shah Suri
+2|The Second Battle of Panipat (1556) was between Akbar and|*Hemu|Ibrahim Lodi|Rana Pratap|Sher Shah
+2|The Third Battle of Panipat (1761) was fought between the Marathas and|*Ahmad Shah Abdali|Nadir Shah|The British|The Mughals
+2|Who introduced the 'Din-i-Ilahi'?|*Akbar|Jahangir|Shah Jahan|Humayun
+2|The Battle of Haldighati (1576) was fought between Akbar's army and|*Maharana Pratap|Rana Sanga|Shivaji|Hemu
+2|Shivaji Maharaj was crowned Chhatrapati in 1674 at|*Raigad|Pratapgad|Sinhagad|Torna
+2|Who built the Qutub Minar's first storey?|*Qutb-ud-din Aibak|Iltutmish|Alauddin Khilji|Firoz Shah Tughlaq|Iltutmish completed it.
+2|Who shifted his capital from Delhi to Daulatabad?|*Muhammad bin Tughlaq|Alauddin Khilji|Firoz Shah Tughlaq|Balban
+2|Which dynasty built the Brihadeeswarar Temple at Thanjavur?|*Chola|Pallava|Chalukya|Pandya|Built by Rajaraja Chola I.
+2|The rock-cut Kailasa temple at Ellora was built by the|*Rashtrakutas|Chalukyas|Pallavas|Cholas
+2|The shore temple at Mamallapuram was built by the|*Pallavas|Cholas|Pandyas|Cheras
+2|Vijayanagara Empire's most famous ruler was|*Krishnadevaraya|Harihara I|Bukka Raya|Deva Raya II
+# Geography
+3|Which is the highest mountain peak lying entirely within India?|*Nanda Devi|Kangchenjunga|Kamet|Saltoro Kangri|Kangchenjunga is higher but lies on the India–Nepal border.
+2|The Tropic of Cancer passes through how many Indian states?|*8|6|7|9|Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.
+2|Which Indian state has the longest coastline?|*Gujarat|Andhra Pradesh|Tamil Nadu|Maharashtra
+2|Which river is known as the 'Sorrow of Bihar'?|*Kosi|Gandak|Son|Damodar
+2|Which river was once called the 'Sorrow of Bengal'?|*Damodar|Hooghly|Teesta|Kosi
+2|Which of these rivers flows westward into the Arabian Sea?|*Narmada|Godavari|Krishna|Mahanadi|The Narmada and Tapi flow west through rift valleys.
+2|Majuli, one of the world's largest river islands, is in the|*Brahmaputra|Ganga|Godavari|Mahanadi
+2|The Palk Strait separates India from|*Sri Lanka|Maldives|Myanmar|Bangladesh
+2|Which pass connects Lhasa with Sikkim?|*Nathu La|Shipki La|Zoji La|Rohtang|Zoji La connects Srinagar and Leh.
+2|Which is the largest freshwater lake in India?|*Wular Lake|Dal Lake|Loktak Lake|Chilika Lake|Chilika is a brackish-water lagoon.
+2|Loktak Lake, with its floating phumdis, is in|*Manipur|Mizoram|Assam|Meghalaya
+2|Black soil (regur) is best suited for|*Cotton|Rice|Tea|Jute
+2|Which state is the largest producer of tea in India?|*Assam|West Bengal|Kerala|Tamil Nadu
+2|Which state is the largest producer of coffee in India?|*Karnataka|Kerala|Tamil Nadu|Andhra Pradesh
+2|Kaziranga National Park is famous for the|*One-horned rhinoceros|Asiatic lion|Bengal tiger|Snow leopard
+2|The Gir forest is the last home of the|*Asiatic lion|Bengal tiger|Indian rhino|Clouded leopard
+2|Which is the southernmost point of India?|*Indira Point|Kanyakumari|Rameswaram|Dhanushkodi|Kanyakumari is the southern tip of mainland India.
+2|The Western Ghats are also known as|*Sahyadri|Satpura|Vindhya|Aravalli
+2|Which is the oldest fold mountain range in India?|*Aravalli|Himalaya|Vindhya|Satpura
+2|Which Indian state receives rainfall from both the south-west and north-east monsoons most notably in winter?|*Tamil Nadu|Kerala|Gujarat|Rajasthan|The Coromandel coast gets much of its rain in Oct–Dec.
+3|Mawsynram and Cherrapunji are located in|*Meghalaya|Assam|Arunachal Pradesh|Nagaland
+2|The Sundarbans delta is formed by the|*Ganga and Brahmaputra|Godavari and Krishna|Mahanadi and Brahmani|Indus and Sutlej
+2|Which is the largest saltwater lagoon in India?|*Chilika Lake|Pulicat Lake|Vembanad Lake|Sambhar Lake
+3|Which line separates India and China in the eastern sector?|*McMahon Line|Durand Line|Radcliffe Line|Line of Control
+2|The Radcliffe Line is the boundary between India and|*Pakistan & Bangladesh|China|Nepal|Afghanistan
+# Economy
+2|Who regulates monetary policy in India?|*Reserve Bank of India|Ministry of Finance|SEBI|NITI Aayog
+2|The repo rate is the rate at which|*RBI lends to commercial banks|Banks lend to the public|Banks lend to RBI|Government borrows from RBI
+2|The reverse repo rate is the rate at which|*RBI borrows from commercial banks|RBI lends to commercial banks|Banks lend to each other|The government borrows abroad
+2|SEBI regulates|*Securities markets|Insurance|Banks|Pension funds
+2|The Reserve Bank of India was established in|*1935|1947|1949|1969|It was nationalised in 1949.
+2|Who signs Indian currency notes (other than ₹1)?|*RBI Governor|Finance Minister|Finance Secretary|President
+2|Who signs the ₹1 note?|*Finance Secretary|RBI Governor|Finance Minister|Prime Minister
+2|GDP measures|*The value of final goods and services produced within a country|Total exports minus imports|Income of residents abroad|Government revenue
+2|Inflation that is very high and out of control is called|*Hyperinflation|Stagflation|Deflation|Disinflation
+2|Stagflation is a combination of|*High inflation and stagnant growth|Low inflation and high growth|Deflation and high growth|Low unemployment and deflation
+2|The 'Green Revolution' in India is mainly associated with|*Wheat and rice|Milk|Oilseeds|Fish
+2|Operation Flood is associated with|*Milk production|Flood control|Fish farming|Oilseeds|Led by Verghese Kurien.
+2|The 'Yellow Revolution' relates to|*Oilseeds|Eggs|Honey|Mustard only
+2|Which Five-Year Plan was based on the Mahalanobis model?|*Second|First|Third|Fifth
+2|Economic liberalisation in India began in|*1991|1985|1980|1999
+2|GST in India came into force on|*1 July 2017|1 April 2017|1 January 2018|8 November 2016
+2|Which tax is a direct tax?|*Income tax|GST|Customs duty|Excise duty
+2|The fiscal deficit is|*Total expenditure minus total receipts excluding borrowings|Revenue expenditure minus revenue receipts|Imports minus exports|Money printed by the RBI
+3|The 'Laffer curve' shows the relationship between|*Tax rates and tax revenue|Inflation and unemployment|Income and consumption|Interest rates and investment
+3|The Phillips curve shows the relationship between|*Inflation and unemployment|Tax rate and revenue|Price and demand|Savings and investment
+2|NABARD mainly provides credit for|*Agriculture and rural development|Exports|Housing|Small industries only
+2|Pradhan Mantri Jan Dhan Yojana is mainly about|*Financial inclusion through bank accounts|Housing for all|Crop insurance|Skill training
+2|UPI stands for|*Unified Payments Interface|Universal Payment Index|Unified Payment Instrument|Unique Payment ID
+2|UPI was developed by|*NPCI|RBI|SBI|SEBI
+# Environment
+2|The Kyoto Protocol is related to|*Greenhouse gas emissions|Ozone depletion|Biodiversity|Wetlands
+2|The Montreal Protocol aims to protect the|*Ozone layer|Wetlands|Migratory species|Oceans
+2|The Ramsar Convention is about|*Wetlands|Ozone layer|Desertification|Hazardous waste
+2|The Paris Agreement aims to limit global warming to well below|*2 °C above pre-industrial levels|1 °C|3 °C|4 °C|With efforts toward 1.5 °C.
+2|Which gas is the main contributor to the greenhouse effect from human activity?|*Carbon dioxide|Oxygen|Nitrogen|Argon
+2|Project Tiger was launched in|*1973|1972|1980|1992
+2|The 'Chipko Movement' was about|*Saving trees|Saving rivers|Saving tigers|Against dams
+2|The Silent Valley National Park is in|*Kerala|Karnataka|Tamil Nadu|Goa
+2|Which is the first national park of India?|*Jim Corbett National Park|Kaziranga|Gir|Bandipur|Established in 1936 as Hailey National Park.
+2|IUCN publishes the|*Red List of threatened species|Living Planet Index|Global Forest Report|Climate Risk Index
+2|Biodiversity hotspots in India include the Western Ghats and|*The Himalaya, Indo-Burma and Sundaland (Nicobar)|The Thar Desert|The Deccan Plateau|The Gangetic Plain
+3|Which is the only ape found in India?|*Hoolock gibbon|Orangutan|Chimpanzee|Lion-tailed macaque|Macaques are monkeys, not apes.
+3|The Great Indian Bustard is found mainly in|*Rajasthan|Kerala|Assam|West Bengal
+2|Ozone in the stratosphere protects us from|*Ultraviolet radiation|Infrared radiation|Microwaves|Gamma rays only
+# Science & tech
+2|ISRO's headquarters is located in|*Bengaluru|Sriharikota|Thiruvananthapuram|Ahmedabad
+2|India's satellite launch centre is at|*Sriharikota|Thumba|Chandipur|Balasore|Satish Dhawan Space Centre, Andhra Pradesh.
+2|India's own satellite navigation system is called|*NavIC|GAGAN|Bhuvan|Aadhaar
+2|Gaganyaan is India's mission for|*Human spaceflight|Mars exploration|Moon landing|Solar study
+2|Which is India's first indigenous aircraft carrier?|*INS Vikrant|INS Vikramaditya|INS Viraat|INS Arihant|Commissioned in 2022.
+2|Agni and Prithvi are|*Missiles|Satellites|Submarines|Tanks
+2|BrahMos is a joint venture between India and|*Russia|Israel|France|USA
+2|Which body regulates nuclear safety in India?|*Atomic Energy Regulatory Board|BARC|NTPC|DRDO
+
+# Art & culture
+2|Bharatanatyam is a classical dance form of|*Tamil Nadu|Kerala|Odisha|Andhra Pradesh
+2|Sattriya, a classical dance, comes from|*Assam|Manipur|Odisha|West Bengal
+2|Kuchipudi takes its name from a village in|*Andhra Pradesh|Tamil Nadu|Telangana|Karnataka
+2|Odissi dance is closely linked to which temple tradition?|*Jagannath temple, Puri|Meenakshi temple, Madurai|Kamakhya temple, Guwahati|Somnath temple, Gujarat
+2|How many dance forms are recognised as classical by the Sangeet Natak Akademi?|*8|6|10|12
+2|The Ajanta caves are mainly known for|*Buddhist paintings and sculpture|Jain bronze statues|Mughal miniatures|Rock-cut Hindu temples only
+2|The Kailasa temple, carved from a single rock, is at|*Ellora|Ajanta|Elephanta|Badami
+2|The Brihadeeswara temple at Thanjavur was built by|*Rajaraja Chola I|Rajendra Chola I|Narasimhavarman I|Krishna I
+2|The Nagara style of temple architecture is mainly found in|*North India|South India|Only in the Deccan|Only in Kerala
+2|The tall gateway towers of South Indian temples are called|*Gopurams|Shikharas|Mandapas|Vimanas
+2|The Sun Temple at Konark is in|*Odisha|Gujarat|Madhya Pradesh|Rajasthan
+2|The Khajuraho group of temples was built by the|*Chandelas|Paramaras|Solankis|Gahadavalas
+2|The Dilwara temples at Mount Abu belong to which faith?|*Jainism|Buddhism|Shaivism|Vaishnavism
+2|The Gandhara school of art shows strong influence of|*Greco-Roman art|Persian art|Chinese art|Egyptian art
+2|The Mathura school of art mostly used|*Red sandstone|White marble|Black basalt|Granite
+2|The Sanchi Stupa was originally commissioned by|*Ashoka|Kanishka|Harsha|Chandragupta Maurya
+2|Madhubani painting comes from|*Bihar|Odisha|Maharashtra|Rajasthan
+2|Warli painting is a tribal art of|*Maharashtra|Gujarat|Jharkhand|Chhattisgarh
+2|Pattachitra is a traditional scroll painting of|*Odisha|Kerala|Assam|Punjab
+2|Kalamkari is a hand-painted textile art mainly from|*Andhra Pradesh|Punjab|Assam|Himachal Pradesh
+2|Tanjore painting is known for its use of|*Gold foil|Charcoal|Natural indigo only|Mud plaster
+2|Which instrument is Pandit Shivkumar Sharma known for?|*Santoor|Sitar|Sarod|Shehnai
+2|Ustad Bismillah Khan is famous for the|*Shehnai|Tabla|Sarangi|Flute
+2|The two main traditions of Indian classical music are|*Hindustani and Carnatic|Dhrupad and Khayal|Thumri and Tappa|Kriti and Varnam
+2|Thyagaraja, Muthuswami Dikshitar and Syama Sastri are called the|*Trinity of Carnatic music|Navaratnas|Ashtadiggajas|Alvars
+2|Yakshagana is a folk theatre form of|*Karnataka|Tamil Nadu|Kerala|Goa
+2|Hornbill Festival is held in|*Nagaland|Mizoram|Meghalaya|Arunachal Pradesh
+2|The Qutub Minar was started by|*Qutb-ud-din Aibak|Iltutmish|Alauddin Khalji|Firoz Shah Tughlaq
+2|The Buland Darwaza at Fatehpur Sikri was built by|*Akbar|Babur|Shah Jahan|Aurangzeb
+2|Gol Gumbaz is located in|*Vijayapura (Bijapur)|Hyderabad|Golconda|Gulbarga
+2|Which Indian festival is on UNESCO's list of Intangible Cultural Heritage?|*Kumbh Mela|Onam|Pongal|Lohri
+2|Kutiyattam, on UNESCO's intangible heritage list, is a Sanskrit theatre tradition of|*Kerala|Tamil Nadu|Odisha|Bengal
+2|Manipuri dance is closely associated with themes of|*Radha and Krishna (Raas Leela)|The Ramayana only|Shiva as Nataraja|Buddhist Jataka tales
+2|Gita Govinda was written by|*Jayadeva|Kalidasa|Banabhatta|Tulsidas
+
+# Polity
+1|The Constitution of India came into force on|*26 January 1950|26 November 1949|15 August 1947|26 January 1930|It was adopted by the Constituent Assembly on 26 November 1949.
+2|Which Article provides for the office of the Attorney General of India?|*Article 76|Article 148|Article 165|Article 124|Article 165 provides for the Advocate General of a state.
+2|The Vice-President of India is elected by|*Members of both Houses of Parliament|Elected MPs and MLAs|Lok Sabha members only|Rajya Sabha members only|Under Article 66, the electoral college consists of members of both Houses of Parliament.
+3|Which Article lays down the power of Parliament to amend the Constitution?|*Article 368|Article 360|Article 352|Article 370|Article 368 lays down both the power and the procedure of constitutional amendment.
+2|The Supreme Court's original jurisdiction in Centre-state disputes is under|*Article 131|Article 32|Article 136|Article 143|Article 131 gives the Supreme Court exclusive original jurisdiction in federal disputes.
+3|The advisory jurisdiction of the Supreme Court is provided under|*Article 143|Article 131|Article 137|Article 141|Under Article 143 the President may seek the opinion of the Supreme Court.
+2|Special Leave Petitions to the Supreme Court are filed under|*Article 136|Article 32|Article 226|Article 143|Article 136 lets the Supreme Court grant special leave to appeal from any court or tribunal.
+2|High Courts issue writs under|*Article 226|Article 32|Article 227|Article 214|Writ jurisdiction under Article 226 is wider than that of the Supreme Court under Article 32.
+1|What is the maximum gap allowed between two sessions of Parliament?|*Six months|Three months|One year|Four months|Article 85 says six months shall not intervene between two sessions.
+2|The Union Public Service Commission is provided for under|*Article 315|Article 324|Article 280|Article 148|Article 315 provides for Public Service Commissions for the Union and the states.
+2|An Inter-State Council may be established under|*Article 263|Article 262|Article 280|Article 249|Article 263 lets the President set up an Inter-State Council.
+3|Adjudication of inter-state river water disputes is dealt with in|*Article 262|Article 263|Article 131|Article 246|Article 262 lets Parliament bar courts from hearing inter-state water disputes.
+2|Which Schedule lists the languages recognised by the Constitution?|*Eighth Schedule|Seventh Schedule|Ninth Schedule|Sixth Schedule|The Eighth Schedule has listed 22 languages since the 92nd Amendment of 2003.
+1|The Union, State and Concurrent Lists are in the|*Seventh Schedule|Fifth Schedule|Sixth Schedule|Eighth Schedule|The Seventh Schedule divides legislative powers under Article 246.
+3|The Sixth Schedule covers tribal area administration in|*Assam, Meghalaya, Tripura, Mizoram|All north-eastern states|Jharkhand and Odisha|Andaman and Nicobar Islands|It provides for autonomous district councils in these four states.
+2|The Ninth Schedule was added by the|*First Amendment, 1951|Seventh Amendment|42nd Amendment|24th Amendment|It was meant to shield land reform laws from judicial review.
+3|The 61st Amendment Act reduced the voting age from|*21 to 18 years|25 to 21 years|18 to 16 years|21 to 19 years|Enacted in 1988, it amended Article 326 of the Constitution.
+2|Which Article prohibits employment of children below 14 in factories?|*Article 24|Article 23|Article 21A|Article 45|Article 24 is part of the right against exploitation.
+2|Traffic in human beings and forced labour are prohibited by|*Article 23|Article 24|Article 17|Article 19|Article 23 is part of the right against exploitation.
+2|Freedom of speech and expression is guaranteed under|*Article 19(1)(a)|Article 21|Article 14|Article 25|Article 19 lists the six freedoms available to citizens.
+3|Protection against double jeopardy is provided by|*Article 20|Article 21|Article 22|Article 19|Article 20 bars ex post facto laws, double jeopardy and self-incrimination.
+2|A Uniform Civil Code is mentioned in which Article?|*Article 44|Article 40|Article 48|Article 50|Article 44 is a Directive Principle of State Policy.
+3|Equal justice and free legal aid is a Directive Principle under|*Article 39A|Article 41|Article 38|Article 47|Article 39A was added by the 42nd Amendment in 1976.
+2|Separation of the judiciary from the executive is directed by|*Article 50|Article 48|Article 51|Article 44|Article 50 is a Directive Principle of State Policy.
+2|One-third of Rajya Sabha members retire every|*Two years|Three years|Five years|Six years|The Rajya Sabha is a permanent body and members serve six-year terms under Article 83.
+3|The Contingency Fund of India is provided for under|*Article 267|Article 266|Article 112|Article 280|Article 266 deals with the Consolidated Fund and Public Accounts.
+2|The Constitution calls the Union budget the|*Annual Financial Statement|Finance Bill|Appropriation Statement|Budget Estimate|Article 112 uses the term Annual Financial Statement.
+3|Rajya Sabha can let Parliament legislate on a State List subject under|*Article 249|Article 250|Article 252|Article 253|It needs a resolution supported by two-thirds of members present and voting.
+1|Citizenship provisions are in which Part of the Constitution?|*Part II|Part I|Part III|Part V|Articles 5 to 11 deal with citizenship.
+2|How many members can the President nominate to the Rajya Sabha?|*12|2|10|14|Article 80 provides for 12 members with expertise in literature, science, art and social service.
+# Modern history
+2|The Rowlatt Act was passed in|*1919|1918|1920|1917|It allowed detention without trial and sparked nationwide protests.
+2|The Khilafat Movement in India was led by the|*Ali brothers|Nehrus|Bose brothers|Tagores|Shaukat Ali and Mohammad Ali led the movement from 1919.
+2|The Cripps Mission came to India in|*1942|1940|1945|1946|It offered dominion status after the Second World War.
+2|The Cabinet Mission arrived in India in|*1946|1942|1945|1947|It proposed a three-tier federal structure and a Constituent Assembly.
+2|The August Offer of 1940 was made by Viceroy|*Lord Linlithgow|Lord Wavell|Lord Irwin|Lord Willingdon|It sought Indian support during the Second World War.
+3|The Communal Award of 1932 was announced by|*Ramsay MacDonald|Winston Churchill|Lord Irwin|Stafford Cripps|The British PM's award of separate electorates led to the Poona Pact.
+1|Who led the Bardoli Satyagraha of 1928?|*Vallabhbhai Patel|Mahatma Gandhi|Rajendra Prasad|J. B. Kripalani|The women of Bardoli gave him the title Sardar.
+2|The Ilbert Bill controversy occurred under Viceroy|*Lord Ripon|Lord Lytton|Lord Curzon|Lord Dufferin|The 1883 bill sought to let Indian judges try Europeans.
+2|The Vernacular Press Act of 1878 was passed under|*Lord Lytton|Lord Ripon|Lord Mayo|Lord Dalhousie|It was repealed by Lord Ripon in 1882.
+3|Who founded the Ghadar Party in 1913?|*Lala Har Dayal|Rash Behari Bose|Bhagat Singh|Madan Lal Dhingra|It was founded in the USA with Sohan Singh Bhakna as its president.
+3|The Hindustan Socialist Republican Association was formed in 1928 at|*Delhi|Lahore|Kanpur|Allahabad|Bhagat Singh and Chandrashekhar Azad reorganised the HRA at Feroz Shah Kotla.
+1|Who is called the 'Iron Man of India'?|*Sardar Vallabhbhai Patel|Bal Gangadhar Tilak|Lala Lajpat Rai|Subhas Chandra Bose|He led the integration of princely states into the Indian Union.
+2|The 1929 Lahore Session demanding Purna Swaraj was presided over by|*Jawaharlal Nehru|Mahatma Gandhi|Motilal Nehru|Subhas Chandra Bose|26 January 1930 was then observed as Independence Day.
+3|The Montagu-Chelmsford Reforms introduced dyarchy in the|*Provinces|Centre|Princely states|Both Centre and provinces|The Government of India Act 1919 introduced dyarchy at the provincial level.
+3|Dyarchy at the Centre was provided for by the|*Government of India Act, 1935|Government of India Act, 1919|Indian Councils Act, 1909|Indian Independence Act|It was never implemented as the proposed federation did not come into being.
+2|Separate electorates for Muslims were introduced by the|*Indian Councils Act, 1909|Government of India Act, 1919|Government of India Act, 1935|Indian Councils Act, 1892|The 1909 Act is also known as the Morley-Minto Reforms.
+1|Who wrote 'Vande Mataram'?|*Bankim Chandra Chattopadhyay|Rabindranath Tagore|Aurobindo Ghosh|Sarojini Naidu|It appears in his novel Anandamath, published in 1882.
+2|The Home Rule Leagues of 1916 were led by|*Annie Besant and Tilak|Gandhi and Nehru|Gokhale and Naoroji|The Ali brothers|Tilak and Annie Besant launched separate Home Rule Leagues in 1916.
+3|The Kakori train robbery of 1925 is associated with|*Ram Prasad Bismil|Bhagat Singh|Udham Singh|Surya Sen|It was carried out by HRA revolutionaries including Ashfaqulla Khan.
+2|The Chittagong Armoury Raid of 1930 was led by|*Surya Sen|Jatin Das|Batukeshwar Dutt|Khudiram Bose|Surya Sen was popularly known as Masterda.
+# Ancient & medieval history
+2|Which Harappan site is in present-day Rajasthan?|*Kalibangan|Lothal|Banawali|Rakhigarhi|Kalibangan yielded evidence of a ploughed field and fire altars.
+2|The Harappan site of Rakhigarhi is located in|*Haryana|Gujarat|Punjab|Uttar Pradesh|Rakhigarhi in Hisar district is among the largest Harappan sites.
+1|The Gayatri Mantra is found in the|*Rigveda|Samaveda|Yajurveda|Atharvaveda|It is addressed to the solar deity Savitr.
+3|Which Veda contains many spells and charms?|*Atharvaveda|Rigveda|Samaveda|Yajurveda|The Atharvaveda deals with magic, healing and everyday life.
+2|Where did the Buddha attain mahaparinirvana?|*Kushinagar|Lumbini|Sarnath|Vaishali|Kushinagar is in present-day Uttar Pradesh.
+3|The First Buddhist Council was held at|*Rajagriha|Vaishali|Pataliputra|Kashmir|It was held soon after the Buddha's death under the patronage of Ajatashatru.
+3|The Fourth Buddhist Council was held under the patronage of|*Kanishka|Ashoka|Ajatashatru|Harsha|It was held in Kashmir under the presidency of Vasumitra.
+2|The 23rd Jain Tirthankara was|*Parshvanatha|Rishabhanatha|Neminatha|Mahavira|Rishabhanatha was the first and Mahavira the 24th Tirthankara.
+2|Which Gupta ruler is called the 'Napoleon of India'?|*Samudragupta|Chandragupta I|Chandragupta II|Skandagupta|Historian V. A. Smith gave him this title for his military conquests.
+2|The Allahabad Pillar inscription was composed by|*Harisena|Kalidasa|Banabhatta|Ravikirti|Harisena's prashasti describes the conquests of Samudragupta.
+3|The Aihole inscription records the achievements of|*Pulakeshin II|Harsha|Samudragupta|Rajendra Chola|Composed by Ravikirti, it mentions Pulakeshin II's victory over Harsha.
+2|Which Chinese pilgrim visited India during Chandragupta II's reign?|*Fa-Hien|Hiuen Tsang|I-Tsing|Sung Yun|Hiuen Tsang came later, during the reign of Harsha.
+2|'Harshacharita' was written by|*Banabhatta|Kalidasa|Harisena|Vishakhadatta|Banabhatta was the court poet of Harshavardhana.
+1|Who wrote 'Abhijnanashakuntalam'?|*Kalidasa|Banabhatta|Bhasa|Shudraka|Kalidasa is generally associated with the Gupta period.
+2|Who founded the Mamluk (Slave) dynasty of Delhi?|*Qutb-ud-din Aibak|Iltutmish|Balban|Razia Sultan|Aibak ruled from 1206 to 1210.
+1|Who was the first woman ruler of the Delhi Sultanate?|*Razia Sultan|Nur Jahan|Chand Bibi|Rani Durgavati|Razia, daughter of Iltutmish, ruled from 1236 to 1240.
+3|Market control reforms in the Delhi Sultanate are linked with|*Alauddin Khalji|Balban|Firoz Shah Tughlaq|Iltutmish|He fixed prices of goods and set up separate markets in Delhi.
+2|Babur's memoir is known as the|*Baburnama|Akbarnama|Humayunnama|Ain-i-Akbari|Babur wrote the Tuzuk-i-Baburi in Chagatai Turkic.
+2|The Ain-i-Akbari was written by|*Abul Fazl|Faizi|Badauni|Birbal|It forms the third volume of Abul Fazl's Akbarnama.
+3|Who introduced the Mansabdari system in the Mughal empire?|*Akbar|Babur|Humayun|Jahangir|Mansabdars held dual ranks called zat and sawar.
+# Geography
+2|The Narmada river originates at|*Amarkantak|Mahabaleshwar|Trimbakeshwar|Multai|Multai in Madhya Pradesh is the source of the Tapi.
+2|The Godavari river rises at|*Trimbakeshwar|Amarkantak|Mahabaleshwar|Talakaveri|The Godavari, rising near Nashik, is the longest peninsular river.
+2|The Kaveri river originates in the|*Brahmagiri hills, Kodagu|Nilgiri hills|Satpura range|Amarkantak plateau|Its source, Talakaveri, lies in Karnataka.
+3|Which river flows through a rift valley between the Vindhya and Satpura ranges?|*Narmada|Tapi|Mahanadi|Chambal|The Tapi flows in a rift valley south of the Satpura range.
+2|Which is the highest peak of the Western Ghats?|*Anamudi|Doddabetta|Mahendragiri|Guru Shikhar|Anamudi in Kerala rises to about 2,695 m.
+2|Guru Shikhar, the highest peak of the Aravallis, is in|*Rajasthan|Gujarat|Haryana|Madhya Pradesh|It lies near Mount Abu.
+3|The Duncan Passage separates|*South Andaman and Little Andaman|Little Andaman and Car Nicobar|India and Sri Lanka|Lakshadweep and Maldives|The Ten Degree Channel separates Little Andaman from Car Nicobar.
+2|The Eight Degree Channel separates|*Minicoy and the Maldives|Andaman and Nicobar|India and Sri Lanka|Minicoy and Kavaratti|The Nine Degree Channel separates Minicoy from the main Lakshadweep group.
+1|Which is the largest Indian state by area?|*Rajasthan|Madhya Pradesh|Maharashtra|Uttar Pradesh|Rajasthan covers about 3.42 lakh sq km.
+1|Which is the largest desert in India?|*Thar Desert|Rann of Kutch|Ladakh cold desert|Deccan Plateau|The Thar lies mainly in western Rajasthan.
+2|Laterite soil forms mainly under|*High heat and heavy rainfall|Low rainfall and cold|Glacial action|Wind deposition|Intense leaching removes silica, leaving iron and aluminium oxides.
+2|Which soil covers the largest area in India?|*Alluvial soil|Black soil|Red soil|Laterite soil|Alluvial soils dominate the northern plains and river deltas.
+3|'Mango showers' are pre-monsoon rains in|*Kerala and Karnataka|Punjab and Haryana|West Bengal|Rajasthan|These showers help ripen mangoes before the monsoon arrives.
+3|'Kalbaisakhi' are pre-monsoon thunderstorms in|*West Bengal|Kerala|Punjab|Gujarat|They are also called Nor'westers.
+2|The Strait of Gibraltar connects the Mediterranean Sea with the|*Atlantic Ocean|Red Sea|Black Sea|Indian Ocean|It separates Spain in Europe from Morocco in Africa.
+2|The Mariana Trench, the deepest known ocean trench, is in the|*Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean|Its deepest point, the Challenger Deep, is about 11 km deep.
+2|The International Date Line roughly follows the|*180° meridian|0° meridian|Tropic of Cancer|Equator|Crossing it changes the calendar date by one day.
+3|The Doldrums are found near the|*Equator|Tropic of Cancer|Poles|60° latitudes|They are a belt of calm winds in the equatorial low-pressure zone.
+1|Which is the longest continental mountain range in the world?|*Andes|Rockies|Himalayas|Alps|The Andes run about 7,000 km along western South America.
+3|The 82.5°E meridian used for Indian Standard Time passes near|*Mirzapur|Lucknow|Nagpur|Bhopal|IST is 5 hours 30 minutes ahead of Greenwich Mean Time.
+# Economy
+2|The Cash Reserve Ratio is the share of deposits banks must keep with|*The RBI|NABARD|The Finance Ministry|SEBI|CRR is held as cash balances with the RBI and earns no interest.
+2|Statutory Liquidity Ratio requires banks to maintain|*Liquid assets like cash, gold, G-secs|Only cash reserves with the RBI|Foreign exchange reserves|Loans to priority sectors|SLR assets are kept by banks themselves, unlike CRR.
+2|Which index measures retail inflation in India?|*Consumer Price Index|Wholesale Price Index|GDP deflator|Index of Industrial Production|The RBI's inflation target is defined in terms of CPI inflation.
+3|Gross National Product equals GDP plus|*Net factor income from abroad|Depreciation|Indirect taxes|Subsidies|GNP adds income earned by residents abroad minus income of foreigners at home.
+2|Net Domestic Product equals GDP minus|*Depreciation|Net factor income from abroad|Indirect taxes|Subsidies|Depreciation is the consumption of fixed capital during the year.
+3|Revenue deficit is|*Revenue expenditure minus revenue receipts|Total expenditure minus total receipts|Fiscal deficit minus interest|Imports minus exports|It shows the government borrowing to meet day-to-day expenses.
+3|Primary deficit is|*Fiscal deficit minus interest payments|Revenue deficit minus grants|Fiscal deficit plus interest|Exports minus imports|It shows current borrowing needs excluding interest on past debt.
+2|Devaluation of a currency usually makes exports|*Cheaper for foreign buyers|Costlier for foreign buyers|Unaffected in price|Banned under WTO rules|A weaker currency lowers the foreign-currency price of exports.
+2|The two main accounts of the Balance of Payments are|*Current and capital account|Revenue and capital budget|Fiscal and monetary account|Trade and tariff account|The current account records trade in goods, services and transfers.
+1|Which organisation succeeded GATT in 1995?|*World Trade Organization|IMF|World Bank|UNCTAD|The WTO was set up on 1 January 1995.
+2|Special Drawing Rights are created by the|*IMF|World Bank|WTO|Asian Development Bank|The SDR is an international reserve asset created by the IMF in 1969.
+2|Which of these is an indirect tax?|*GST|Income tax|Corporation tax|Capital gains tax|Indirect taxes are collected on goods and services and passed on to consumers.
+3|A tax whose rate rises as income rises is called a|*Progressive tax|Regressive tax|Proportional tax|Flat tax|Under a progressive tax, higher incomes are taxed at higher rates.
+2|Priority Sector Lending norms for banks are set by the|*RBI|SEBI|NABARD|Ministry of Agriculture|They direct a share of bank credit to sectors like agriculture and MSMEs.
+1|The 'Blue Revolution' is associated with|*Fisheries|Milk|Oilseeds|Pulses|It aims to raise fish production through fisheries and aquaculture.
+3|Gresham's Law states that|*Bad money drives out good money|Supply creates its own demand|Demand creates its own supply|Prices rise with money supply|Supply creating its own demand is Say's Law.
+1|Disinvestment means|*Selling government stake in PSUs|Withdrawal of foreign investment|Reducing bank deposits|Cutting income tax rates|It reduces the government's ownership in public sector enterprises.
+2|Which body recommends Minimum Support Prices for crops?|*CACP|FCI|NABARD|NITI Aayog|The Commission for Agricultural Costs and Prices recommends MSPs to the government.
+3|Open Market Operations by the RBI involve|*Buying and selling government securities|Setting the bank rate|Printing currency notes|Fixing the exchange rate|They are used to adjust liquidity in the banking system.
+2|The Gini coefficient measures|*Income inequality|Inflation|Unemployment|Trade balance|A value of 0 means perfect equality and 1 means maximum inequality.
+# Environment
+2|The Convention on Biological Diversity was opened for signature at the|*Rio Earth Summit, 1992|Stockholm Conference, 1972|Johannesburg Summit, 2002|Kyoto Conference, 1997|It aims at conservation, sustainable use and fair benefit-sharing.
+2|The Nagoya Protocol deals with|*Access and benefit-sharing|Ozone depletion|Climate finance|Wetland conservation|It is a supplementary agreement to the CBD, adopted in 2010.
+3|The Cartagena Protocol deals with|*Biosafety of living modified organisms|Persistent organic pollutants|Trade in endangered species|Ozone layer protection|It is a supplementary agreement to the CBD, adopted in 2000.
+2|CITES regulates|*International trade in endangered species|Wetland conservation|Ozone depletion|Hazardous waste|CITES was signed in Washington, D.C. in 1973.
+3|The Basel Convention concerns|*Hazardous waste movement|Persistent organic pollutants|Ozone depletion|Migratory species|It controls transboundary movement and disposal of hazardous wastes.
+3|The Stockholm Convention of 2001 targets|*Persistent organic pollutants|Hazardous waste trade|Greenhouse gases|Wetland loss|It aims to eliminate or restrict chemicals such as DDT and PCBs.
+2|The Bonn Convention (CMS) protects|*Migratory species|Wetlands|The ozone layer|Tropical forests|CMS stands for the Convention on the Conservation of Migratory Species of Wild Animals.
+2|The 1972 UN Conference on the Human Environment was held at|*Stockholm|Rio de Janeiro|Kyoto|Nairobi|It led to the creation of the UN Environment Programme.
+2|UNEP is headquartered in|*Nairobi|Geneva|New York|Paris|UNEP was set up in 1972 after the Stockholm Conference.
+3|The Kigali Amendment to the Montreal Protocol phases down|*Hydrofluorocarbons|Chlorofluorocarbons|Methane|Carbon dioxide|Agreed in 2016, it targets HFCs, which are potent greenhouse gases.
+1|What is the chemical formula of ozone?|*O3|O2|CO2|N2O|Ozone is a molecule made of three oxygen atoms.
+2|Eutrophication of water bodies is mainly caused by excess|*Nitrates and phosphates|Dissolved oxygen|Sodium chloride|Mercury|Nutrient enrichment causes algal blooms and oxygen depletion.
+2|Biomagnification refers to|*Rise of toxins up the food chain|Increase in species numbers|Growth of total biomass|Spread of invasive species|DDT and mercury are classic examples of biomagnifying toxins.
+2|The Environment (Protection) Act was enacted in|*1986|1972|1980|1974|It was enacted after the Bhopal gas tragedy of 1984.
+2|The Wildlife (Protection) Act was enacted in|*1972|1986|1980|1974|It provides schedules listing protected plant and animal species.
+3|The Water (Prevention and Control of Pollution) Act was enacted in|*1974|1981|1986|1972|It set up the Central and State Pollution Control Boards.
+1|The Bhopal gas tragedy of 1984 involved leakage of|*Methyl isocyanate|Chlorine|Carbon monoxide|Ammonia|The gas leaked from the Union Carbide pesticide plant.
+2|The Appiko Movement to protect forests took place in|*Karnataka|Uttarakhand|Kerala|Rajasthan|Inspired by the Chipko Movement, it began in 1983.
+3|Which tree did the Bishnois famously die protecting at Khejarli?|*Khejri|Sal|Teak|Banyan|In 1730, Amrita Devi and many Bishnois gave their lives to protect khejri trees.
+2|The National Green Tribunal was established in|*2010|2005|2015|1998|It was set up under the National Green Tribunal Act, 2010.
+# Science & tech
+1|Which vitamin is made in the skin on exposure to sunlight?|*Vitamin D|Vitamin A|Vitamin C|Vitamin K|Ultraviolet B rays help the skin synthesise vitamin D.
+2|Deficiency of vitamin C causes|*Scurvy|Rickets|Beriberi|Night blindness|Rickets results from vitamin D deficiency and beriberi from lack of vitamin B1.
+2|Which blood group is the universal red cell donor?|*O negative|AB positive|A positive|B negative|O negative red cells lack A, B and Rh D antigens.
+3|Which substance is used as a moderator in many nuclear reactors?|*Heavy water|Uranium|Cadmium|Boron|Moderators slow down neutrons, while cadmium and boron absorb them.
+2|India's first satellite was|*Aryabhata|Bhaskara|Rohini|INSAT-1A|Aryabhata was launched in 1975 by a Soviet rocket.
+2|Chandrayaan-1 is credited with detecting|*Water molecules on the Moon|Methane on Mars|Ice on Europa|Rings of Jupiter|Its Moon Mineralogy Mapper found evidence of water on the lunar surface in 2009.
+3|India's Mars Orbiter Mission (Mangalyaan) was launched in|*2013|2014|2008|2019|It entered Mars orbit in September 2014.
+1|The BCG vaccine protects against|*Tuberculosis|Polio|Measles|Tetanus|BCG stands for Bacillus Calmette-Guerin.
+3|CRISPR-Cas9 is a tool used for|*Gene editing|Protein folding|Carbon dating|Cloud seeding|The Cas9 enzyme cuts DNA at sites chosen by a guide RNA.
+2|LIGO observatories are designed to detect|*Gravitational waves|Neutrinos|Cosmic rays|Dark matter|LIGO made the first direct detection of gravitational waves in 2015.
+# Art & culture
+1|Kathakali is a classical dance form of|*Kerala|Karnataka|Tamil Nadu|Odisha|Kathakali is known for elaborate make-up and costumes.
+2|Mohiniyattam is a classical dance form from|*Kerala|Assam|Manipur|Andhra Pradesh|It is a graceful solo dance traditionally performed by women.
+3|Kathak flourished in the courts of the|*Mughals and nawabs of Awadh|Cholas|Vijayanagara rulers|Ahom kings|It grew from the storytelling tradition of the kathakars.
+2|The Elephanta Caves near Mumbai are famous for the|*Three-headed Shiva sculpture|Buddhist paintings|Jain idols|Mughal frescoes|The Maheshmurti (Trimurti) image is the highlight of the caves.
+3|The Vesara style of temple architecture blends|*Nagara and Dravida styles|Indo-Islamic styles|Greek and Indian styles|Buddhist and Jain styles|It is associated with Chalukyan and Hoysala temples of the Deccan.
+2|The Hoysala temples of Belur and Halebidu are in|*Karnataka|Tamil Nadu|Andhra Pradesh|Maharashtra|They are known for intricate soapstone carvings.
+2|The Charminar in Hyderabad was built by|*Muhammad Quli Qutb Shah|Aurangzeb|Ibrahim Adil Shah|Tipu Sultan|It was built in 1591 by the Qutb Shahi ruler.
+3|Dhrupad is a genre of|*Hindustani music|Carnatic music|Folk theatre|Classical dance|Dhrupad is one of the oldest surviving forms of Hindustani vocal music.
+1|The Taj Mahal was built by|*Shah Jahan|Akbar|Jahangir|Aurangzeb|Shah Jahan built it in memory of his wife Mumtaz Mahal.
+3|The Bhimbetka rock shelters are located in|*Madhya Pradesh|Maharashtra|Chhattisgarh|Odisha|They contain prehistoric rock paintings and are a UNESCO World Heritage Site.

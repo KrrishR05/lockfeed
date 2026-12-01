@@ -1,0 +1,1 @@
+Read and follow AGENTS.md at the root of this repository. It covers the AGPL-3.0 rules for forks and re-skins, the LockFeed trademark, AI disclosure in pull requests, and how to work in this codebase.

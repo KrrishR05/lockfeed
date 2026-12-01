@@ -1,0 +1,122 @@
+# Python output
+1|What will be the output?{{x = [1, 2, 3]\nprint(x[-1])}}|*3|1|Error|[3]
+2|What will be the output?{{print(type(3 / 2))}}|*<class 'float'>|<class 'int'>|<class 'double'>|Error|In Python 3, / always returns a float.
+2|What will be the output?{{print(7 // 2, 7 % 2)}}|*3 1|3.5 1|3 0|4 1
+2|What will be the output?{{print(2 ** 3 ** 2)}}|*512|64|36|Error|Exponentiation is right-associative: 2 ** 9 = 512.
+2|What will be the output?{{s = "hello"\nprint(s[1:4])}}|*ell|hel|ello|hell
+2|What will be the output?{{print("ab" * 3)}}|*ababab|ab3|Error|ab ab ab
+2|What will be the output?{{a = [1, 2]\nb = a\nb.append(3)\nprint(a)}}|*[1, 2, 3]|[1, 2]|[3]|Error|a and b refer to the same list.
+2|What will be the output?{{print(len({1, 2, 2, 3}))}}|*3|4|2|Error|Sets drop duplicates.
+2|What will be the output?{{print(bool([]), bool([0]))}}|*False True|False False|True True|True False|Only empty containers are falsy.
+2|What will be the output?{{print([i * i for i in range(4)])}}|*[0, 1, 4, 9]|[1, 4, 9, 16]|[0, 1, 2, 3]|[0, 2, 4, 6]
+2|What will be the output?{{d = {"a": 1}\nprint(d.get("b", 0))}}|*0|None|Error|KeyError
+2|What will be the output?{{x = (1)\nprint(type(x).__name__)}}|*int|tuple|list|Error|A one-element tuple needs a comma: (1,).
+3|What will be the output?{{def f(a, l=[]):\n    l.append(a)\n    return l\nf(1)\nprint(f(2))}}|*[1, 2]|[2]|[1]|Error|Default arguments are created once and shared.
+2|What will be the output?{{print(sorted([3, 1, 2], reverse=True))}}|*[3, 2, 1]|[1, 2, 3]|None|[3, 1, 2]
+3|What will be the output?{{x = [1, 2, 3]\nprint(x.sort())}}|*None|[1, 2, 3]|[3, 2, 1]|Error|list.sort() sorts in place and returns None.
+2|What will be the output?{{print("Python"[::-1])}}|*nohtyP|Python|P|Error
+2|What will be the output?{{print(0.1 + 0.2 == 0.3)}}|*False|True|Error|None|Floating-point rounding makes it 0.30000000000000004.
+2|What will be the output?{{print(list(range(1, 10, 3)))}}|*[1, 4, 7]|[1, 4, 7, 10]|[1, 3, 6, 9]|[3, 6, 9]
+3|What will be the output?{{a = [[0] * 2] * 2\na[0][0] = 1\nprint(a)}}|*[[1, 0], [1, 0]]|[[1, 0], [0, 0]]|[[1, 1], [0, 0]]|Error|Both rows are the same list object.
+2|What will be the output?{{print(" ".join(["a", "b", "c"]))}}|*a b c|abc|['a', 'b', 'c']|a,b,c
+2|What will be the output?{{print(10 if 3 > 5 else 20)}}|*20|10|True|Error
+3|What will be the output?{{print(any([]), all([]))}}|*False True|False False|True True|True False|all() of an empty iterable is True.
+# JavaScript
+2|What does this print?{{console.log(typeof null)}}|*object|null|undefined|number|A long-standing JavaScript quirk.
+2|What does this print?{{console.log(1 + "2")}}|*12|3|NaN|Error
+2|What does this print?{{console.log("5" - 2)}}|*3|52|NaN|Error|- converts strings to numbers.
+2|What does this print?{{console.log(0.1 + 0.2 === 0.3)}}|*false|true|undefined|Error
+2|What does this print?{{console.log([1, 2, 3].map(x => x * 2))}}|*[2, 4, 6]|[1, 2, 3]|6|[1, 4, 9]
+3|What does this print?{{console.log([10, 1, 2].sort())}}|*[1, 10, 2]|[1, 2, 10]|[10, 2, 1]|Error|Default sort compares strings.
+2|What does this print?{{console.log(typeof NaN)}}|*number|NaN|undefined|object
+2|What does this print?{{console.log(null == undefined, null === undefined)}}|*true false|true true|false false|false true
+3|What does this print?{{for (var i = 0; i < 3; i++) {\n  setTimeout(() => console.log(i), 0);\n} }}|*3 3 3|0 1 2|0 0 0|undefined ×3|var is function-scoped; use let for 0 1 2.
+2|Which keyword declares a block-scoped constant in JavaScript?|*const|var|static|final
+2|What does '===' check in JavaScript?|*Value and type|Only value|Only type|Reference only
+# Data structures & algorithms
+2|What is the time complexity of binary search?|*O(log n)|O(n)|O(n log n)|O(1)
+2|Which data structure follows LIFO?|*Stack|Queue|Heap|Linked list
+2|Which data structure follows FIFO?|*Queue|Stack|Tree|Graph
+2|Average-case time complexity of quicksort is|*O(n log n)|O(n²)|O(n)|O(log n)
+2|Worst-case time complexity of quicksort is|*O(n²)|O(n log n)|O(n)|O(2ⁿ)
+2|Which sorting algorithm is stable and always O(n log n)?|*Merge sort|Quicksort|Heap sort|Selection sort
+2|Average lookup time in a hash table is|*O(1)|O(log n)|O(n)|O(n log n)
+2|Which traversal of a binary search tree gives sorted output?|*Inorder|Preorder|Postorder|Level order
+2|BFS on a graph uses a|*Queue|Stack|Heap|Hash map
+2|DFS on a graph naturally uses a|*Stack (or recursion)|Queue|Priority queue|Array only
+2|Dijkstra's algorithm finds|*Shortest paths with non-negative weights|Minimum spanning tree|Topological order|Maximum flow
+2|Which algorithm finds a minimum spanning tree?|*Kruskal's algorithm|Dijkstra's algorithm|Bellman–Ford|Floyd–Warshall
+3|Which algorithm handles negative edge weights and detects negative cycles?|*Bellman–Ford|Dijkstra|Prim|Kruskal
+2|A binary heap is commonly used to implement a|*Priority queue|Stack|Hash table|Trie
+2|The maximum number of nodes in a binary tree of height h (root at height 1) is|*2ʰ − 1|2ʰ|h²|2h
+2|Which data structure is best for autocomplete of words?|*Trie|Queue|Stack|Circular buffer
+2|Inserting at the head of a singly linked list takes|*O(1)|O(n)|O(log n)|O(n²)
+3|Dynamic programming relies on|*Overlapping subproblems and optimal substructure|Random choices|Greedy choice only|Sorting first
+2|The time complexity of building a heap from n elements (heapify) is|*O(n)|O(n log n)|O(log n)|O(n²)
+2|Topological sorting applies to|*Directed acyclic graphs|Undirected graphs|Cyclic graphs|Complete graphs
+# CS fundamentals
+1|What does CPU stand for?|*Central Processing Unit|Central Program Unit|Computer Personal Unit|Core Processing Utility
+1|What does RAM stand for?|*Random Access Memory|Read Access Memory|Rapid Action Memory|Run All Memory
+2|1 byte equals how many bits?|*8|4|16|10
+2|What is 1010 in binary as a decimal number?|*10|8|12|5
+2|What is the decimal number 15 in hexadecimal?|*F|E|10|1F
+2|Which memory is volatile?|*RAM|ROM|SSD|Hard disk
+2|Which is NOT an operating system?|*Oracle|Linux|Windows|Android
+2|A deadlock requires mutual exclusion, hold and wait, no preemption and|*Circular wait|Starvation|Paging|Thrashing
+2|Thrashing occurs when a system spends too much time|*Paging|Computing|Doing I/O on network|Compiling
+2|Which scheduling algorithm can cause starvation?|*Shortest Job First|Round Robin|FCFS|FIFO
+2|A compiler translates|*Whole source code into machine code before running|One line at a time while running|Machine code to source|Bytecode to source
+# Networking & web
+2|What does HTTP stand for?|*HyperText Transfer Protocol|High Transfer Text Protocol|Hyper Terminal Transfer Protocol|Host Text Transfer Program
+2|Which port does HTTPS use by default?|*443|80|21|22
+2|Which port does SSH use by default?|*22|21|25|443
+2|DNS translates|*Domain names to IP addresses|IP addresses to MAC addresses|HTML to CSS|Text to binary
+2|Which protocol is connection-oriented?|*TCP|UDP|IP|ICMP
+2|How many bits are in an IPv4 address?|*32|64|128|16
+2|How many bits are in an IPv6 address?|*128|64|32|256
+2|HTTP status code 404 means|*Not Found|Server Error|Unauthorized|Moved Permanently
+2|HTTP status code 500 means|*Internal Server Error|Not Found|Bad Request|OK
+2|HTTP 201 means|*Created|OK|Accepted|No Content
+2|Which HTTP method is idempotent and used to fetch data?|*GET|POST|PATCH|CONNECT
+2|The OSI model has how many layers?|*7|5|4|6
+2|Which OSI layer handles routing?|*Network layer|Transport layer|Data link layer|Session layer
+2|CSS is used for|*Styling web pages|Database queries|Server logic|Version control
+# Databases
+2|What does SQL stand for?|*Structured Query Language|Simple Query Language|Sequential Query Logic|Standard Question Language
+2|Which SQL command removes all rows but keeps the table?|*TRUNCATE|DROP|DELETE TABLE|REMOVE
+2|Which SQL clause filters groups after GROUP BY?|*HAVING|WHERE|ORDER BY|LIMIT
+2|A primary key must be|*Unique and not null|Unique but may be null|Repeated|A foreign key
+2|ACID stands for Atomicity, Consistency, Isolation and|*Durability|Distribution|Dependency|Data
+2|Which JOIN returns only matching rows from both tables?|*INNER JOIN|LEFT JOIN|FULL OUTER JOIN|CROSS JOIN
+2|Which normal form removes partial dependencies?|*2NF|1NF|3NF|BCNF
+2|MongoDB is a|*Document database|Relational database|Graph database|Spreadsheet
+# Git & tools
+2|Which command creates a new Git repository?|*git init|git start|git new|git create
+2|Which command shows changes not yet staged?|*git diff|git log|git status -v only|git show
+2|Which command uploads local commits to a remote?|*git push|git pull|git fetch|git commit
+2|'git pull' is roughly 'git fetch' followed by|*git merge|git push|git clone|git reset
+2|Which file tells Git which files to ignore?|*.gitignore|.gitconfig|.ignore|gitignore.txt
+2|Which Linux command lists files in a directory?|*ls|cd|pwd|cat
+2|Which Linux command shows the current directory?|*pwd|ls|cd|whoami
+2|chmod 755 gives the owner|*Read, write and execute|Read only|Read and write|Execute only
+# OOP & languages
+2|Which OOP concept hides internal details behind an interface?|*Encapsulation|Inheritance|Polymorphism|Recursion
+2|Method overriding is an example of|*Runtime polymorphism|Compile-time polymorphism|Encapsulation|Abstraction only
+2|Which language runs on the JVM?|*Kotlin|C|Go|Swift
+2|Flutter apps are written in|*Dart|Kotlin|JavaScript|Swift
+2|Which language is primarily used for iOS apps today?|*Swift|Kotlin|C#|Ruby
+2|Which of these is a compiled, memory-safe systems language without a garbage collector?|*Rust|Python|Java|JavaScript
+2|In Java, which keyword prevents a class from being inherited?|*final|static|private|const
+2|In C, what does the '&' operator before a variable give?|*Its address|Its value|A bitwise NOT|A reference count
+3|What will this C code print?{{int a = 5;\nprintf("%d", a++ + ++a);}}|*Undefined behaviour|11|12|10|Modifying a twice without a sequence point is undefined.
+# AI & modern tech
+2|What does 'AI' stand for?|*Artificial Intelligence|Automated Interface|Advanced Internet|Analog Integration
+2|A neural network learns by adjusting its|*Weights|Pixels|Files|Clock speed
+2|Which technique trains a model using labelled examples?|*Supervised learning|Unsupervised learning|Clustering|Compression
+2|Overfitting means a model|*Performs well on training data but poorly on new data|Is too simple|Has no parameters|Trains too slowly
+2|Which algorithm is commonly used to train neural networks?|*Backpropagation with gradient descent|Binary search|Dijkstra's algorithm|Bubble sort
+2|What does 'LLM' stand for?|*Large Language Model|Low-Level Machine|Linear Learning Method|Logical Language Module
+2|In cryptography, HTTPS relies on|*TLS|FTP|SMTP|UDP only
+2|Which is a hashing algorithm?|*SHA-256|AES|RSA|JPEG
+2|AES is a|*Symmetric encryption algorithm|Asymmetric algorithm|Hash function|Compression format
+2|Public-key cryptography is also called|*Asymmetric cryptography|Symmetric cryptography|Hashing|Steganography

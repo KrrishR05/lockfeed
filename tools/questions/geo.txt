@@ -1,0 +1,83 @@
+# World geography
+1|Which is the largest country in South America?|*Brazil|Argentina|Peru|Colombia
+2|Which river flows through Baghdad?|*Tigris|Euphrates|Jordan|Nile
+2|Which river flows through Paris?|*Seine|Thames|Rhine|Danube
+2|Which river flows through London?|*Thames|Seine|Severn|Avon
+2|The Danube flows into which sea?|*Black Sea|Caspian Sea|Mediterranean Sea|North Sea
+2|Mount Kilimanjaro is in|*Tanzania|Kenya|Uganda|Ethiopia
+2|The Andes mountains run along which continent?|*South America|North America|Africa|Asia
+2|The Alps are mainly in|*Europe|Asia|South America|Africa
+2|Which strait separates Europe and Africa?|*Strait of Gibraltar|Strait of Hormuz|Bosphorus|Strait of Malacca
+2|Which canal links the Mediterranean and the Red Sea?|*Suez Canal|Panama Canal|Kiel Canal|Corinth Canal
+2|The Panama Canal connects the Atlantic and the|*Pacific Ocean|Indian Ocean|Arctic Ocean|Caribbean only
+2|The Equator does NOT pass through|*India|Brazil|Indonesia|Kenya
+2|Which country has the most natural lakes?|*Canada|Russia|USA|Finland
+2|The Dead Sea lies between Jordan and|*Israel/West Bank|Egypt|Syria|Saudi Arabia
+2|Which is the largest island in the world?|*Greenland|Australia|Borneo|Madagascar|Australia counts as a continent.
+2|Which country is both in Europe and Asia?|*Turkey|Greece|Egypt|Iran
+2|Mount Everest lies on the border of Nepal and|*China (Tibet)|India|Bhutan|Pakistan
+2|The Prime Meridian passes through|*Greenwich|Paris|New York|Cairo
+2|The International Date Line roughly follows the|*180° meridian|0° meridian|Equator|Tropic of Cancer
+2|Which desert lies mostly in Mongolia and China?|*Gobi|Thar|Kalahari|Atacama
+2|The driest non-polar desert in the world is the|*Atacama|Sahara|Gobi|Thar
+2|Which African country was formerly called Abyssinia?|*Ethiopia|Ghana|Zimbabwe|Tanzania
+2|Myanmar was formerly called|*Burma|Siam|Ceylon|Persia
+2|Sri Lanka was formerly called|*Ceylon|Siam|Burma|Formosa
+2|Thailand was formerly called|*Siam|Burma|Persia|Ceylon
+2|Iran was formerly known as|*Persia|Mesopotamia|Siam|Abyssinia
+# Indian geography
+1|Which is the capital of India?|*New Delhi|Mumbai|Kolkata|Chennai
+2|How many states does India have (2026)?|*28|29|30|27
+2|How many Union Territories does India have (2026)?|*8|7|9|6
+2|Which state is known as the 'Land of Five Rivers'?|*Punjab|Haryana|Assam|Kashmir
+2|The Thar Desert is mainly in|*Rajasthan|Gujarat|Punjab|Haryana
+2|Which Indian state is called 'God's Own Country'?|*Kerala|Goa|Karnataka|Himachal Pradesh
+2|Which Indian river forms the Hogenakkal Falls?|*Kaveri|Krishna|Godavari|Tungabhadra
+2|Jog Falls is on which river?|*Sharavathi|Kaveri|Krishna|Netravati
+2|The Andaman and Nicobar Islands are in the|*Bay of Bengal|Arabian Sea|Indian Ocean west of India|Gulf of Mannar
+2|Lakshadweep is in the|*Arabian Sea|Bay of Bengal|Andaman Sea|Gulf of Kutch
+2|The Bhakra Nangal Dam is on the|*Sutlej|Beas|Ravi|Chenab
+2|The Hirakud Dam is on the|*Mahanadi|Godavari|Krishna|Narmada
+2|The Sardar Sarovar Dam is on the|*Narmada|Tapi|Sabarmati|Mahi
+2|The Nilgiri Hills are mainly in|*Tamil Nadu|Kerala|Karnataka|Andhra Pradesh
+2|Which state has the largest forest cover by area?|*Madhya Pradesh|Arunachal Pradesh|Chhattisgarh|Odisha
+
+# World geography
+1|Which is the largest ocean on Earth?|*Pacific Ocean|Atlantic Ocean|Indian Ocean|Arctic Ocean
+1|Which is the largest continent by area?|*Asia|Africa|North America|Europe
+1|Which is the smallest continent by area?|*Australia|Europe|Antarctica|South America
+1|Which is the longest river in Africa?|*Nile|Congo|Niger|Zambezi
+2|Which is the largest hot desert in the world?|*Sahara|Arabian Desert|Kalahari|Gobi
+2|The Amazon rainforest is mostly in which country?|*Brazil|Peru|Colombia|Venezuela
+2|Which country has the largest population in the world (2025)?|*India|China|United States|Indonesia|India passed China in 2023.
+2|Which is the largest country in the world by area?|*Russia|Canada|China|United States
+2|Which country has the most time zones, including overseas territories?|*France|Russia|United States|United Kingdom
+2|Mount Fuji is in which country?|*Japan|China|South Korea|Nepal
+2|Which mountain range separates Europe from Asia in Russia?|*Ural Mountains|Caucasus|Carpathians|Altai
+2|Which sea lies between Europe and Africa?|*Mediterranean Sea|Red Sea|Black Sea|Arabian Sea
+2|Which is the deepest ocean trench?|*Mariana Trench|Java Trench|Puerto Rico Trench|Tonga Trench|Its deepest point is about 11 km down.
+2|Victoria Falls lies on the border of Zambia and|*Zimbabwe|Kenya|Tanzania|Mozambique
+2|Which country is shaped like a boot?|*Italy|Greece|Portugal|Chile
+2|The Great Barrier Reef is off the coast of|*Australia|Indonesia|Philippines|New Zealand
+3|Which is the largest lake in Africa by area?|*Lake Victoria|Lake Tanganyika|Lake Malawi|Lake Chad
+3|Which river is the longest in Europe?|*Volga|Danube|Rhine|Dnieper
+2|Machu Picchu is in which country?|*Peru|Bolivia|Chile|Mexico
+2|Which is the largest country in Africa by area?|*Algeria|Sudan|Democratic Republic of the Congo|Libya
+2|Which ocean lies between Africa and Australia?|*Indian Ocean|Pacific Ocean|Atlantic Ocean|Southern Ocean
+3|Which is the highest waterfall in the world?|*Angel Falls|Niagara Falls|Victoria Falls|Iguazu Falls|In Venezuela, about 979 m.
+2|Which line of latitude divides Earth into north and south halves?|*The Equator|Tropic of Cancer|Prime Meridian|Arctic Circle
+2|Which continent has no permanent residents?|*Antarctica|Australia|Europe|South America
+3|Which country has the longest coastline in the world?|*Canada|Russia|Australia|Indonesia
+2|Which is the tallest mountain in Africa?|*Kilimanjaro|Mount Kenya|Mount Stanley|Table Mountain
+2|The Rocky Mountains are in which continent?|*North America|South America|Europe|Asia
+3|Which country is completely surrounded by South Africa?|*Lesotho|Eswatini|Botswana|Malawi
+2|Which two countries share the longest international border?|*Canada and the United States|Russia and China|India and Bangladesh|Chile and Argentina
+
+2|Which river flows through Cairo?|*Nile|Euphrates|Jordan|Tigris
+2|The Sahara Desert is on which continent?|*Africa|Asia|Australia|South America
+2|Which mountain range contains Mount Everest?|*Himalayas|Andes|Alps|Rockies
+2|Which is the longest river in South America?|*Amazon|Paraná|Orinoco|São Francisco
+2|Which country has the city of Istanbul, which lies on two continents?|*Turkey|Greece|Egypt|Russia
+3|Which strait separates Asia from North America?|*Bering Strait|Strait of Malacca|Strait of Hormuz|Bass Strait
+2|Which ocean is the smallest?|*Arctic Ocean|Indian Ocean|Southern Ocean|Atlantic Ocean
+2|Madagascar is an island nation off the coast of which continent?|*Africa|Asia|Australia|South America

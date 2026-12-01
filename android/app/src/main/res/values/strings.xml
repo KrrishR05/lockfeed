@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">LockFeed</string>
+    <string name="lock_service_summary">Optional: exact Reels and Shorts count. Google Pay may block payments while this is on.</string>
+    <string name="lock_service_description">Optional. LockFeed works without this switch. Turn it on only for an exact Reels and Shorts count: in Instagram and YouTube it notices each swipe to a new video and which tab you tapped. It cannot read your screen: no text, messages, passwords or images. Note: Google Pay blocks payments while this switch is on (PhonePe and Paytm are not affected). Nothing leaves your phone.</string>
+    <string name="widget_description">Scroll IQ, streak and time saved today</string>
+</resources>
