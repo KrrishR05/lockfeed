@@ -34,7 +34,7 @@ Permissions used: **Usage access** (which app is open) and **Display over other 
 You need Flutter (stable, Dart 3.12 or newer) and the Android SDK.
 
 ```bash
-git clone https://github.com/<owner>/lockfeed.git
+git clone https://github.com/MrSpideyNihal/lockfeed.git
 cd lockfeed
 flutter pub get
 flutter run            # debug build on a phone or emulator
