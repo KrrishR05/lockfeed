@@ -88,7 +88,7 @@ Copyright (C) 2026 Nihal Rodge.
 
 Not a developer? You can still help:
 
-- [Sponsor on GitHub](https://github.com/sponsors/MrSpideyNihal). Sponsorships are added to the contributor pool on top of app revenue.
+- [Sponsor on GitHub](https://github.com/sponsors/MrSpideyNihal) to support development.
 - Rate it on [Google Play](https://play.google.com/store/apps/details?id=com.lockfeed.myapp) and tell a friend who scrolls too much.
 
 ## Security
