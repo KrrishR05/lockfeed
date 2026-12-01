@@ -64,7 +64,6 @@ def buddy(size, mood="happy", bg=PAPER, rim=INK, tilt=-4.0):
 
     # body: rounded block, slightly wider at the bottom
     bl, bt, br, bb = 0.14, 0.37, 0.86, 0.955
-    body = [(bl + 0.03, bt), (br - 0.03, bt), (br, bt + 0.03), (br + 0.005, bb - 0.06), (br - 0.04, bb), (bl + 0.04, bb), (bl - 0.005, bb - 0.06), (bl, bt + 0.03)]
     rad = 0.12
 
     def rounded_poly(pts, rr, n=8):
@@ -132,10 +131,12 @@ def buddy(size, mood="happy", bg=PAPER, rim=INK, tilt=-4.0):
 
     my = 0.78
     if mood == "happy":
-        eye_open(exl); eye_open(exr)
+        eye_open(exl)
+        eye_open(exr)
         line(arc_pts(0.5, my - 0.03, 0.085, 0.07, 20, 160), 0.032, INK)
     elif mood == "meh":
-        eye_open(exl, (0.008, -0.004)); eye_open(exr, (0.008, -0.004))
+        eye_open(exl, (0.008, -0.004))
+        eye_open(exr, (0.008, -0.004))
         line([(exl - 0.045, ey - 0.12), (exl + 0.045, ey - 0.125)], 0.026, INK)
         line([(exr - 0.045, ey - 0.135), (exr + 0.045, ey - 0.11)], 0.026, INK)
         line([(0.43, my), (0.5, my + 0.008), (0.57, my - 0.01)], 0.03, INK)
@@ -148,7 +149,7 @@ def buddy(size, mood="happy", bg=PAPER, rim=INK, tilt=-4.0):
             line([(x - ew - 0.012, ey - 0.002), (x + ew + 0.012, ey - 0.002)], 0.03, INK)
         line(arc_pts(0.5, my + 0.01, 0.045, 0.035, 0, 360, 16), 0.026, INK)
         # sleepy z's
-        for i, (zx, zy, zs) in enumerate(((0.80, 0.30, 0.07), (0.88, 0.2, 0.05))):
+        for zx, zy, zs in ((0.80, 0.30, 0.07), (0.88, 0.2, 0.05)):
             line([(zx - zs, zy - zs), (zx + zs, zy - zs), (zx - zs, zy + zs), (zx + zs, zy + zs)], 0.022, INK)
     elif mood == "dizzy":
         for x in (exl, exr):

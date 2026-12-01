@@ -216,7 +216,10 @@ class Billing extends ChangeNotifier {
         if (p.pendingCompletePurchase) {
           try {
             await _iap.completePurchase(p);
-          } catch (_) {}
+          } catch (e) {
+            // Best effort: the app works without it.
+            debugPrint('LockFeed: acknowledge purchase failed: $e');
+          }
         }
         if (!store.pro) {
           await _grant(p);
@@ -235,14 +238,20 @@ class Billing extends ChangeNotifier {
       if (_misses < 2) return;
       await store.setPro(false);
       await ProLifecycle.ended(store, trial: store.onFreeTrial);
-    } catch (_) {}
+    } catch (e) {
+      // Best effort: the app works without it.
+      debugPrint('LockFeed: entitlement refresh failed: $e');
+    }
   }
 
   Future<void> restore() async {
     await refreshEntitlement();
     try {
       await _iap.restorePurchases();
-    } catch (_) {}
+    } catch (e) {
+      // Best effort: the app works without it.
+      debugPrint('LockFeed: restore purchases failed: $e');
+    }
   }
 
   @override

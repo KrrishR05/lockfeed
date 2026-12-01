@@ -69,7 +69,7 @@ def build(path):
                 errors.append(f"{cat}:{n}: duplicate question: {q[:60]}")
                 continue
             prompts.add(key)
-            qid = cat + ":" + hashlib.md5(key.encode()).hexdigest()[:10]
+            qid = cat + ":" + hashlib.md5(key.encode(), usedforsecurity=False).hexdigest()[:10]
             item = {"id": qid, "q": q.replace(BS + "n", "\n"), "o": opts, "a": stars[0], "d": int(d)}
             if topic:
                 item["t"] = topic

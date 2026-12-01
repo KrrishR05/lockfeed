@@ -21,7 +21,10 @@ class PianoSound {
     try {
       await p.stop();
       await p.play(AssetSource('audio/piano/n$midi.ogg'), volume: 0.9);
-    } catch (_) {}
+    } catch (e) {
+      // Best effort: the app works without it.
+      debugPrint('LockFeed: piano note failed: $e');
+    }
   }
 }
 

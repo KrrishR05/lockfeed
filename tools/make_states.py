@@ -251,7 +251,7 @@ S = {
     ]),
 }
 
-import sys
+import sys  # noqa: E402
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from states_more import MORE  # noqa: E402
 from states_more2 import MORE2  # noqa: E402

@@ -91,7 +91,8 @@ def legal_uci(board):
 def main():
     want1 = int(sys.argv[1]) if len(sys.argv) > 1 else 250
     want2 = int(sys.argv[2]) if len(sys.argv) > 2 else 80
-    rng = random.Random(20261013)
+    # Seeded on purpose: the same puzzles every run. Not used for anything secret.
+    rng = random.Random(20261013)  # nosec B311
     seen = set()
     m1, m2 = [], []
     games = 0

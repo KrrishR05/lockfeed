@@ -899,7 +899,10 @@ class Store extends ChangeNotifier {
     // The quiz gate and the app run in separate engines: merge what the other one saved instead of overwriting it.
     try {
       await _p.reload();
-    } catch (_) {}
+    } catch (e) {
+      // Best effort: the app works without it.
+      debugPrint('LockFeed: prefs reload failed: $e');
+    }
     // "Reset stats" in the other engine: drop what this one still holds in memory instead of merging it back.
     final reset = _p.getInt('seen_reset') ?? 0;
     if (reset != _seenReset) {

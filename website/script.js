@@ -44,7 +44,8 @@
     { q: "Choose the synonym of 'Frugal'.", o: ["Wasteful", "Thrifty", "Generous", "Rich"], a: 1, e: "Frugal means careful with money." },
   ];
 
-  const template = screen.innerHTML;
+  // The demo's starting markup, kept as nodes so a restart never parses HTML strings.
+  const template = Array.from(screen.childNodes, (n) => n.cloneNode(true));
   let el = {};
   let order = [];
   let misses = 0;
@@ -63,7 +64,7 @@
   }
 
   function renderDots() {
-    el.dots.innerHTML = "";
+    el.dots.replaceChildren();
     for (let i = 0; i < 3; i++) {
       const d = document.createElement("span");
       d.className = "dot" + (i < misses ? " miss" : "");
@@ -78,7 +79,7 @@
     if (!order.length) order = shuffled();
     const item = questions[order.shift()];
     el.q.textContent = item.q;
-    el.opts.innerHTML = "";
+    el.opts.replaceChildren();
     el.fb.textContent = "Answer right to unlock. Try it!";
     item.o.forEach((text, i) => {
       const b = document.createElement("button");
@@ -110,7 +111,7 @@
       setTimeout(() => unlocked("Unlocked anyway", "You still learned 3 new answers."), 1100);
       return;
     }
-    el.fb.innerHTML = "";
+    el.fb.replaceChildren();
     const msg = document.createElement("span");
     msg.textContent = `Not quite. ${item.e} `;
     const next = document.createElement("button");
@@ -122,10 +123,16 @@
   }
 
   function unlocked(title, body) {
-    screen.innerHTML = "";
+    screen.replaceChildren();
     const box = document.createElement("div");
     box.className = "earned";
-    box.innerHTML = '<img class="lock" src="/assets/logo.png" alt="" width="96" height="100" /><h3></h3><p></p>';
+    const img = document.createElement("img");
+    img.className = "lock";
+    img.src = "/assets/logo.png";
+    img.alt = "";
+    img.width = 96;
+    img.height = 100;
+    box.append(img, document.createElement("h3"), document.createElement("p"));
     box.querySelector("h3").textContent = title;
     box.querySelector("p").textContent = body;
     const again = document.createElement("button");
@@ -138,7 +145,7 @@
   }
 
   function start() {
-    screen.innerHTML = template;
+    screen.replaceChildren(...template.map((n) => n.cloneNode(true)));
     misses = 0;
     bind();
     ask();

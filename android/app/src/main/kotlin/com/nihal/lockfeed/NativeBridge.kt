@@ -307,7 +307,7 @@ class NativeBridge(private val context: Context, private val isGate: Boolean) :
 
     private fun hint(text: String) {
         main.postDelayed({
-            try { android.widget.Toast.makeText(context, text, android.widget.Toast.LENGTH_LONG).show() } catch (_: Exception) {}
+            quietly("makeText") { android.widget.Toast.makeText(context, text, android.widget.Toast.LENGTH_LONG).show() }
         }, 700)
     }
 

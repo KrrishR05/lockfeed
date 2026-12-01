@@ -10,7 +10,7 @@ Please **do not** open a public issue for:
 - privacy leaks;
 - ways to bypass the lock.
 
-Report them privately instead, through [GitHub private vulnerability reporting](../../security/advisories/new) on this repository.
+Report them privately instead, through [GitHub private vulnerability reporting](https://github.com/MrSpideyNihal/lockfeed/security/advisories/new) on this repository.
 
 Include:
 

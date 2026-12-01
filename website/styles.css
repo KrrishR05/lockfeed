@@ -91,6 +91,7 @@ a { color: inherit; }
 }
 .screen { border-radius: 28px; background: var(--paper); padding: 22px 18px; min-height: 470px; display: flex; flex-direction: column; }
 .waiting { display: flex; align-items: center; gap: 10px; font-family: var(--hand); font-size: 22px; }
+/* Instagram's own brand gradient, for the mock Instagram icon in the demo. */
 .ig { width: 36px; height: 36px; border-radius: 10px; background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); position: relative; }
 .ig::after { content: ""; position: absolute; inset: 9px; border: 3px solid #fff; border-radius: 50%; }
 .q { font-weight: 600; margin: 14px 0 12px; font-size: 16px; }

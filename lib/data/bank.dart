@@ -88,7 +88,10 @@ class QuestionBank {
       for (final c in [..._authored, 'chess', 'states']) {
         try {
           raw[c] = await rootBundle.loadString('assets/q/$c.json');
-        } catch (_) {}
+        } catch (e) {
+          // Best effort: the app works without it.
+          debugPrint('LockFeed: load questions $c failed: $e');
+        }
       }
       final data = await compute(_parse, raw);
       return _instance = QuestionBank._(data);

@@ -149,7 +149,10 @@ class _GateFlowState extends State<GateFlow> with WidgetsBindingObserver {
       try {
         await Billing.instance.init(store).timeout(const Duration(seconds: 8));
         await Billing.instance.refreshEntitlement().timeout(const Duration(seconds: 8));
-      } catch (_) {}
+      } catch (e) {
+        // Best effort: the app works without it.
+        debugPrint('LockFeed: entitlement check failed: $e');
+      }
     }
     await ProLifecycle.applyGraceIfDue(store);
     if (mounted) setState(() {});

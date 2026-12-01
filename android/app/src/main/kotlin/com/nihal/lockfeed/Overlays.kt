@@ -380,7 +380,7 @@ class IslandOverlay(private val service: Service) {
         handler.removeCallbacks(cloudOff)
         val v = cloudView ?: return
         cloudView = null
-        try { wm.removeView(v) } catch (_: Exception) {}
+        quietly("removeView") { wm.removeView(v) }
     }
 
     private fun onMoved(x: Int, y: Int) {
@@ -389,7 +389,7 @@ class IslandOverlay(private val service: Service) {
         val d = service.resources.displayMetrics
         lp.x = x.coerceIn(0, d.widthPixels - lp.width)
         lp.y = y.coerceIn(0, d.heightPixels - lp.height)
-        try { wm.updateViewLayout(v, lp) } catch (_: Exception) {}
+        quietly("updateViewLayout") { wm.updateViewLayout(v, lp) }
         store.pillX = lp.x
         store.pillY = lp.y
         removeCloud()
@@ -408,7 +408,7 @@ class IslandOverlay(private val service: Service) {
         val v = view ?: return
         view = null
         params = null
-        try { wm.removeView(v) } catch (_: Exception) {}
+        quietly("removeView") { wm.removeView(v) }
     }
 }
 
@@ -604,7 +604,7 @@ class BlockOverlay(
             active = WeakReference(this)
             handler.postDelayed(frameCheck, 5000)
         } catch (_: Throwable) {
-            try { wm.removeView(box) } catch (_: Exception) {}
+            quietly("removeView") { wm.removeView(box) }
             root = null
             this.pkg = null
         }
@@ -652,7 +652,7 @@ class BlockOverlay(
         col.addView(text("Answer one quick question to open it.", 16f, false))
         col.addView(button("Answer a question", true) {
             dismiss()
-            try { LockActivity.show(service, pkg) } catch (_: Throwable) {}
+            quietlyAny("show") { LockActivity.show(service, pkg) }
         }, LinearLayout.LayoutParams(-1, -2).apply { topMargin = (12 * d).toInt() })
         col.addView(button("Go home", false) {
             dismiss()
@@ -691,12 +691,12 @@ class BlockOverlay(
         loading = null
         pkg = null
         if (v != null) {
-            try { v.removeOnFirstFrameRenderedListener(frameListener) } catch (_: Throwable) {}
+            quietlyAny("removeOnFirstFrameRenderedListener") { v.removeOnFirstFrameRenderedListener(frameListener) }
             // Tell the quiz it went away (Home, another app): it pauses the clock and counts the exit.
-            try { v.attachedFlutterEngine?.lifecycleChannel?.appIsPaused() } catch (_: Throwable) {}
-            try { v.detachFromFlutterEngine() } catch (_: Throwable) {}
+            quietlyAny("appIsPaused") { v.attachedFlutterEngine?.lifecycleChannel?.appIsPaused() }
+            quietlyAny("detachFromFlutterEngine") { v.detachFromFlutterEngine() }
         }
-        try { wm.removeView(r) } catch (_: Exception) {}
+        quietly("removeView") { wm.removeView(r) }
     }
 
     companion object {

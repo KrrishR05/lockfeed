@@ -161,7 +161,10 @@ class Growth {
     if (info.updatePriority >= 4 && info.immediateUpdateAllowed) {
       try {
         await InAppUpdate.performImmediateUpdate();
-      } catch (_) {}
+      } catch (e) {
+        // Best effort: the app works without it.
+        debugPrint('LockFeed: in-app update failed: $e');
+      }
       return true;
     }
     if (!info.flexibleUpdateAllowed || !context.mounted) return false;
@@ -224,7 +227,10 @@ class Growth {
       if (!await review.isAvailable()) return;
       await store.markReviewPrompted();
       await review.requestReview();
-    } catch (_) {}
+    } catch (e) {
+      // Best effort: the app works without it.
+      debugPrint('LockFeed: review prompt failed: $e');
+    }
   }
 
   static void _snack(BuildContext context, String text) =>

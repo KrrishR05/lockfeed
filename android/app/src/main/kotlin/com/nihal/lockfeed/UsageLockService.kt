@@ -153,7 +153,7 @@ class UsageLockService : Service() {
         pollHandler.removeCallbacksAndMessages(null)
         pollThread.quitSafely()
         handler.removeCallbacksAndMessages(null)
-        try { unregisterReceiver(screen) } catch (_: Exception) {}
+        quietly("unregisterReceiver") { unregisterReceiver(screen) }
         endTracking()
         if (::island.isInitialized) island.dismiss(immediate = true)
         if (::blocker.isInitialized) blocker.dismiss()
@@ -614,7 +614,7 @@ class UsageLockService : Service() {
                 } catch (_: Exception) {
                     LockOffAlert.post(app)
                 }
-                h.postDelayed({ try { wm.removeView(v) } catch (_: Exception) {} }, 1_500)
+                h.postDelayed({ quietly("removeView") { wm.removeView(v) } }, 1_500)
             }, 300)
             return true
         }
