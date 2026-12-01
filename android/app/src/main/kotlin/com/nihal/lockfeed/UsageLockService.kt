@@ -128,6 +128,7 @@ class UsageLockService : Service() {
         island = IslandOverlay(this)
         blocker = BlockOverlay(this) { pkg -> if (front == pkg && needsQuiz(pkg)) LockActivity.show(this, pkg) }
         startInForeground()
+        store.serviceEverStarted = true
         // A new app version tries the normal quiz screen again (one slow start must not stick for ever).
         val version = try {
             val info = packageManager.getPackageInfo(packageName, 0)

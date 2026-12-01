@@ -566,6 +566,17 @@ class _OnboardingState extends State<Onboarding> with WidgetsBindingObserver {
         button: _perm['usage'] == true || _perm['overlay'] != true ? null : 'Open',
         onTap: Native.openUsageAccess,
       ),
+      // Every phone: Android puts apps it thinks are unused (LockFeed works without being opened) into
+      // "Restricted" battery mode, and then the lock stops until LockFeed is opened again.
+      SetupStep(
+        n: ++n,
+        title: 'Battery: Unrestricted',
+        body: 'Set LockFeed’s battery use to “Unrestricted” (or “Not optimised”). Otherwise your phone can stop '
+            'the lock overnight, and it only comes back when you open LockFeed.',
+        done: _oem['batteryOk'] == true,
+        button: _oem['batteryOk'] == true ? null : 'Open',
+        onTap: () => Native.openOem('battery'),
+      ),
       if (_needsPhoneSetup) ...[
         if (xiaomi)
           SetupStep(
@@ -583,14 +594,6 @@ class _OnboardingState extends State<Onboarding> with WidgetsBindingObserver {
           done: _oem['autostartAllowed'] == true,
           button: _oem['autostartAllowed'] == true ? null : 'Open',
           onTap: () => Native.openOem('autostart'),
-        ),
-        SetupStep(
-          n: ++n,
-          title: 'Battery: No restrictions',
-          body: 'Same reason: battery saving stops the lock.',
-          done: _oem['batteryOk'] == true,
-          button: _oem['batteryOk'] == true ? null : 'Open',
-          onTap: () => Native.openOem('battery'),
         ),
         SetupStep(
           n: ++n,

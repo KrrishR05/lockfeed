@@ -48,6 +48,25 @@ object Oem {
         false
     }
 
+    /**
+     * Android has put LockFeed in "Restricted" battery mode: the user did, or the phone did automatically because
+     * LockFeed itself is rarely opened. Then the lock can't restart in the background once stopped, and only
+     * comes back when the app is opened.
+     */
+    fun backgroundRestricted(context: Context): Boolean {
+        return try {
+            val am = context.getSystemService(Context.ACTIVITY_SERVICE) as android.app.ActivityManager
+            if (Build.VERSION.SDK_INT >= 28 && am.isBackgroundRestricted) return true
+            if (Build.VERSION.SDK_INT >= 30) {
+                val usm = context.getSystemService(Context.USAGE_STATS_SERVICE) as android.app.usage.UsageStatsManager
+                return usm.appStandbyBucket >= android.app.usage.UsageStatsManager.STANDBY_BUCKET_RESTRICTED
+            }
+            false
+        } catch (_: Exception) {
+            false
+        }
+    }
+
     private fun start(context: Context, vararg intents: Intent): Boolean {
         for (i in intents) {
             try {
@@ -83,11 +102,17 @@ object Oem {
         appDetails(context),
     )
 
+    /**
+     * Xiaomi's own battery saver list; elsewhere LockFeed's App info page, where Android 12+ has "App battery
+     * usage: Unrestricted / Optimised / Restricted" (the general optimisation list can't undo "Restricted").
+     */
     fun openBattery(context: Context) = start(
         context,
-        Intent("miui.intent.action.POWER_HIDE_MODE_APP_LIST").addCategory(Intent.CATEGORY_DEFAULT),
-        Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS),
-        appDetails(context),
+        *listOfNotNull(
+            if (isXiaomi) Intent("miui.intent.action.POWER_HIDE_MODE_APP_LIST").addCategory(Intent.CATEGORY_DEFAULT) else null,
+            appDetails(context),
+            Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS),
+        ).toTypedArray(),
     )
 
     fun info(context: Context): Map<String, Any?> = mapOf(
@@ -97,5 +122,7 @@ object Oem {
         "popupAllowed" to backgroundPopupAllowed(context),
         "autostartAllowed" to autostartAllowed(context),
         "batteryOk" to batteryUnrestricted(context),
+        "restricted" to backgroundRestricted(context),
+        "lockWasOffAt" to LockStore.get(context).lockWasOffAt,
     )
 }

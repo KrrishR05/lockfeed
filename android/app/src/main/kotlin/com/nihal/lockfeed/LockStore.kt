@@ -364,6 +364,19 @@ class LockStore private constructor(context: Context) {
         get() = prefs.getBoolean("overlay_broken", false)
         set(value) = prefs.edit().putBoolean("overlay_broken", value).apply()
 
+    /**
+     * When LockFeed was opened and found the lock not running although it was set up: the phone had stopped it
+     * and nothing could restart it. 0 = not since the user last saw the warning.
+     */
+    /** The lock service has run at least once, so "not running" later means something stopped it. */
+    var serviceEverStarted: Boolean
+        get() = prefs.getBoolean("service_ever_started", false)
+        set(value) = prefs.edit().putBoolean("service_ever_started", value).apply()
+
+    var lockWasOffAt: Long
+        get() = prefs.getLong("lock_was_off_at", 0L)
+        set(value) = prefs.edit().putLong("lock_was_off_at", value).apply()
+
     /** Quiz screens in a row that didn't appear in time. Two in a row switch to the overlay (one slow start doesn't). */
     var gateMisses: Int
         get() = prefs.getInt("gate_misses", 0)

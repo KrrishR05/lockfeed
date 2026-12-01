@@ -16,6 +16,14 @@ class MainActivity : FlutterActivity() {
 
     override fun onResume() {
         super.onResume()
+        // Set up and switched on, but not running: the phone stopped it and nothing could restart it. Opening the
+        // app fixes it right now; remember it so Home can say so and show how to stop it happening again.
+        val store = LockStore.get(this)
+        if (UsageLockService.instance == null && UsageLockService.ready(this) && store.enabled &&
+            store.lockedApps.isNotEmpty() && store.serviceEverStarted
+        ) {
+            store.lockWasOffAt = System.currentTimeMillis()
+        }
         // Coming back from the permission screens (or any time): start the lock if it can run.
         UsageLockService.ensure(applicationContext)
     }

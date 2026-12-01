@@ -226,6 +226,10 @@ class NativeBridge(private val context: Context, private val isGate: Boolean) :
             }
             "diagReport" -> result.success(ReelDiag.report(context))
             "oemInfo" -> result.success(Oem.info(context))
+            "clearLockWasOff" -> {
+                LockStore.get(context).lockWasOffAt = 0L
+                result.success(null)
+            }
             "openOem" -> {
                 when (call.argument<String>("page")) {
                     "popup" -> Oem.openPopupPermission(context)

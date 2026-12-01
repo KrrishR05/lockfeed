@@ -281,6 +281,9 @@ class Native {
   static Future<Map<String, dynamic>> reelStatus() async =>
       (await _call<Map>('reelStatus'))?.cast<String, dynamic>() ?? const {};
 
+  /// Forget that the lock was found off (the user has seen the warning).
+  static Future<void> clearLockWasOff() => _call('clearLockWasOff');
+
   /// page: 'popup', 'autostart' or 'battery'.
   static Future<void> openOem(String page) => _call('openOem', {'page': page});
 

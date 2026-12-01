@@ -189,6 +189,23 @@ class ProtectionStatus extends ChangeNotifier {
   /// Switched on but not running: the phone stopped the service (common on Xiaomi/Redmi).
   bool stopped = false;
 
+  /// Android has LockFeed in "Restricted" battery mode: the lock can't restart in the background.
+  bool restricted = false;
+
+  /// When LockFeed was last opened and found the lock not running (the phone had stopped it), or null.
+  DateTime? wasOffAt;
+
+  /// Show the "your phone paused the lock" warning.
+  bool get pausedWarning =>
+      restricted || (wasOffAt != null && DateTime.now().difference(wasOffAt!) < const Duration(days: 3));
+
+  /// The user opened the fix: forget the "was off" event (Restricted keeps showing until it's fixed).
+  Future<void> dismissWasOff() async {
+    wasOffAt = null;
+    await Native.clearLockWasOff();
+    notifyListeners();
+  }
+
   /// Notifications are off, so LockFeed can't warn when the phone stops the lock.
   bool notificationsOff = false;
   LockConfig config = const LockConfig();
@@ -235,6 +252,12 @@ class ProtectionStatus extends ChangeNotifier {
     locked = r[2] as Set<String>;
     exactCounter = await Native.exactCounterEnabled();
     notificationsOff = Native.demoApps == null && !await Native.notificationsAllowed();
+    if (Native.demoApps == null) {
+      final oem = await Native.oemInfo();
+      restricted = oem['restricted'] == true;
+      final off = (oem['lockWasOffAt'] as num?)?.toInt() ?? 0;
+      wasOffAt = off > 0 ? DateTime.fromMillisecondsSinceEpoch(off) : null;
+    }
     await _findBrowserTip();
     loaded = true;
     notifyListeners();
@@ -384,6 +407,45 @@ class HomeTab extends StatelessWidget {
                             Text(
                               'Turn on two quick switches so locked apps ask a question.',
                               style: TextStyle(fontSize: 13, height: 1.3),
+                            ),
+                          ],
+                        ),
+                      ),
+                      Icon(Icons.chevron_right_rounded, color: lf.muted),
+                    ],
+                  ),
+                ),
+                const SizedBox(height: 12),
+              ],
+              if (status.loaded && status.accessibility && status.pausedWarning && !status.stopped) ...[
+                Panel(
+                  onTap: () async {
+                    await status.dismissWasOff();
+                    if (context.mounted) await showPhoneSetup(context);
+                    await status.refresh();
+                  },
+                  color: lf.dangerSoft,
+                  borderColor: lf.danger.withValues(alpha: 0.35),
+                  child: Row(
+                    children: [
+                      Icon(Icons.battery_alert_rounded, color: lf.danger),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            const Text(
+                              'Your phone paused the lock',
+                              style: TextStyle(fontWeight: FontWeight.w700),
+                            ),
+                            const SizedBox(height: 2),
+                            Text(
+                              status.restricted
+                                  ? 'LockFeed’s battery is set to Restricted, so the lock stops in the background and '
+                                      'only comes back when you open LockFeed. Tap to set it to Unrestricted.'
+                                  : 'The lock wasn’t running until you opened LockFeed just now, so locked apps opened '
+                                      'without a quiz. Tap to stop your phone doing this.',
+                              style: const TextStyle(fontSize: 13, height: 1.3),
                             ),
                           ],
                         ),
