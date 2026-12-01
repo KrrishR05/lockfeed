@@ -9,6 +9,7 @@
 [![FixMySlop slop score](https://img.shields.io/badge/FixMySlop-0.3%2F100%20%C2%B7%20grade%20A-brightgreen)](https://github.com/MrSpideyNihal/FixMySlop)
 [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-LockFeed-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.lockfeed.myapp)
 [![Contributors get paid](https://img.shields.io/badge/contributors-20%25%20revenue%20share-F5C431)](CONTRIBUTOR_REWARDS.md)
+[![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MrSpideyNihal)
 
 LockFeed puts a quick quiz in front of Instagram Reels, YouTube Shorts and any other app you pick. Answer a question, then decide if you still want to scroll. Most of the time you won't.
 
@@ -64,7 +65,7 @@ Questions live in `tools/questions/*.txt`, one per line:
 difficulty|Question?|*Right answer|Wrong|Wrong|Wrong|Optional explanation
 ```
 
-After editing, run `python tools/build_questions.py` to rebuild `assets/q/*.json`. Facts must be correct and checkable. Please add a source in your PR for anything that isn't common knowledge.
+Helper scripts need `pip install -r tools/requirements.txt`. After editing, run `python tools/build_questions.py` to rebuild `assets/q/*.json`. Facts must be correct and checkable. Please add a source in your PR for anything that isn't common knowledge.
 
 ## Contributing
 
@@ -82,6 +83,13 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 - **Fonts:** Patrick Hand and the chess glyphs (a subset of Noto Sans Symbols 2) are under the SIL Open Font License. See `assets/fonts/`.
 
 Copyright (C) 2026 Nihal Rodge.
+
+## Support LockFeed
+
+Not a developer? You can still help:
+
+- [Sponsor on GitHub](https://github.com/sponsors/MrSpideyNihal). Sponsorships are added to the contributor pool on top of app revenue.
+- Rate it on [Google Play](https://play.google.com/store/apps/details?id=com.lockfeed.myapp) and tell a friend who scrolls too much.
 
 ## Security
 

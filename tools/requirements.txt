@@ -1,0 +1,5 @@
+# Only for the helper scripts in tools/ (icons, piano samples, chess puzzles, previews).
+# The app itself does not need Python.
+pillow>=10
+numpy>=1.26
+chess>=1.10
