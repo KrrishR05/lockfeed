@@ -10,12 +10,15 @@
 [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-LockFeed-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.lockfeed.myapp)
 [![Contributors get paid](https://img.shields.io/badge/contributors-20%25%20revenue%20share-F5C431)](CONTRIBUTOR_REWARDS.md)
 [![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/MrSpideyNihal)
+[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/gC9KsTeyZW)
 
 LockFeed puts a quick quiz in front of Instagram Reels, YouTube Shorts and any other app you pick. Answer a question, then decide if you still want to scroll. Most of the time you won't.
 
 It is live on Google Play: [LockFeed on Google Play](https://play.google.com/store/apps/details?id=com.lockfeed.myapp) · Website: [lockfeed.netlify.app](https://lockfeed.netlify.app/)
 
 LockFeed is open source under the **GNU AGPL-3.0**, and contributors get a share of what the app earns. See [Contributor rewards](CONTRIBUTOR_REWARDS.md).
+
+If you like the idea, please **star this repo**. It helps more people find it. Then come say hi on [Discord](https://discord.gg/gC9KsTeyZW).
 
 ## What it does
 
@@ -71,10 +74,11 @@ Helper scripts need `pip install -r tools/requirements.txt`. After editing, run 
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 
-1. Pick an issue labelled `good first issue`, or open one first for bigger changes.
-2. Keep PRs small, and make sure `flutter analyze`, the tests and the [FixMySlop](https://github.com/MrSpideyNihal/FixMySlop) scan pass (`pip install fixmyslop`, then `fixmyslop scan .`).
-3. Sign off every commit (`git commit -s`). This is the [Developer Certificate of Origin](https://developercertificate.org/).
-4. Merged contributions count towards the [contributor rewards pool](CONTRIBUTOR_REWARDS.md).
+1. Join the [LockFeed Discord](https://discord.gg/gC9KsTeyZW). Only PRs from people in the Discord who can explain their change get reviewed.
+2. Pick an issue labelled `good first issue`, comment to get it assigned, or open one first for bigger changes.
+3. Keep PRs small, and make sure `flutter analyze`, the tests and the [FixMySlop](https://github.com/MrSpideyNihal/FixMySlop) scan pass (`pip install fixmyslop`, then `fixmyslop scan .`).
+4. Sign off every commit (`git commit -s`). This is the [Developer Certificate of Origin](https://developercertificate.org/).
+5. Merged contributions count towards the [contributor rewards pool](CONTRIBUTOR_REWARDS.md).
 
 ## License and trademark
 

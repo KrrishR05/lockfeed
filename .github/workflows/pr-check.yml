@@ -1,0 +1,56 @@
+name: PR checklist
+
+# Checks that the PR template is really filled in: Discord username, the change explained in the
+# contributor's own words, and the AI disclosure. See CONTRIBUTING.md, "Review rules".
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  checklist:
+    if: github.event.pull_request.user.login != 'MrSpideyNihal' && github.event.pull_request.user.type != 'Bot'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the PR description
+        env:
+          BODY: ${{ github.event.pull_request.body }}
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          body = os.environ.get("BODY") or ""
+          text = re.sub(r"<!--.*?-->", "", body, flags=re.S)   # ignore the template's hints
+          problems, notes = [], []
+
+          m = re.search(r"Discord username:[ \t]*(\S.*)", text)
+          if not m or len(m.group(1).strip()) < 2:
+              problems.append("Add your Discord username (join the LockFeed Discord first, see CONTRIBUTING.md).")
+
+          sec = re.search(r"## What this changes, in my own words[ \t]*\n(.*?)(?=^## |\Z)", text, flags=re.S | re.M)
+          words = len(sec.group(1).split()) if sec else 0
+          if words < 25:
+              problems.append(f"Explain the change in your own words: what, why and how you tested it (found {words} words, need at least 25).")
+
+          ai = re.search(r"AI used:[ \t]*(.*)", text)
+          answer = re.sub(r"[^a-z]", "", ai.group(1).lower()) if ai else ""
+          if answer not in ("yes", "no"):
+              problems.append("Answer 'AI used:' with Yes or No, and fill in the rest of the AI disclosure.")
+          elif answer == "yes":
+              tool = re.search(r"Tool and model:[ \t]*(\S.*)", text)
+              if not tool:
+                  problems.append("AI was used: name the tool and model.")
+
+          if not re.search(r"(?i)\b(fixes|closes|resolves)\s+#\d+", text):
+              notes.append("No 'Fixes #<issue>' found. Only tiny fixes (a typo, one question) may skip the issue.")
+
+          for n in notes:
+              print(f"::warning::{n}")
+          for p in problems:
+              print(f"::error::{p}")
+          if problems:
+              print("\nThis PR won't be reviewed until the description is complete. Edit the description to re-run this check.")
+              sys.exit(1)
+          print("PR checklist complete.")
+          PY

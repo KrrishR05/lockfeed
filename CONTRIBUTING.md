@@ -2,9 +2,26 @@
 
 Thanks for helping. Every merged contribution counts towards the [contributor rewards pool](CONTRIBUTOR_REWARDS.md).
 
+## Review rules
+
+LockFeed gets a lot of PRs, many of them AI-generated. To keep review time for real work, a PR is **only reviewed** if all of these hold:
+
+1. **You're in the [LockFeed Discord](https://discord.gg/gC9KsTeyZW)** and your Discord username is in the PR.
+2. **The PR fixes an issue you were assigned to.** Comment on the issue to ask for it first. Typo and single-question fixes don't need an issue.
+3. **You explain the change in your own words** in the PR, and you can explain it on Discord if asked: what you changed, why, and how you tested it.
+4. **The AI disclosure is filled in** honestly (see [AGENTS.md](AGENTS.md)).
+5. **CI passes**, including the FixMySlop check.
+
+A check on every PR flags a missing section. PRs that break these rules are closed without review and don't earn rewards.
+
+## Reporting bugs
+
+Install LockFeed from [Google Play](https://play.google.com/store/apps/details?id=com.lockfeed.myapp) and use it, so you know how it really behaves on a phone. A new bug report must include a **screen recording** that shows the problem. Issues without one are closed until it's added.
+
 ## Before you start
 
-- **Small fixes** (typos, wrong facts in a question, small bugs): just open a PR.
+- **Tiny fixes** (a typo, one wrong fact in a question): just open a PR.
+- **Everything else**: ask to be assigned on the issue first.
 - **Bigger changes** (new features, new dependencies, changes to how the lock works): open an issue first and wait for a reply, so your work doesn't go to waste.
 - **Easy tasks to start with:** look for the `good first issue` label.
 

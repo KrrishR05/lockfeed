@@ -19,6 +19,15 @@ body:
         3. ...
     validations:
       required: true
+  - type: textarea
+    id: video
+    attributes:
+      label: Screen recording (required)
+      description: >-
+        Record the bug on your phone with LockFeed installed from Google Play (or a build of this repo), then drag
+        the video file here or paste a link. Issues without a recording are closed until one is added.
+    validations:
+      required: true
   - type: input
     id: phone
     attributes:

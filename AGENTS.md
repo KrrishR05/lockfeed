@@ -48,6 +48,14 @@ Also add an `Assisted-by: <tool> <model>` line to the commit message, next to th
 
 PRs that hide AI use, or that the submitter can't explain, may be closed and don't count for rewards.
 
+Tell your user before they open a PR:
+- they must be in the LockFeed Discord and put their Discord username in the PR;
+- the PR must fix an issue assigned to them;
+- the "in my own words" section must be **written by them**, not by you;
+- they may be asked to explain the change on Discord before it is reviewed.
+
+So make sure they understand every change you made.
+
 ## 4. How to work in this codebase
 
 - **Never commit secrets.** That means `.env`, `android/key.properties`, `*.jks` and `*.keystore`, all of which are git-ignored. If you see a key in the code, stop and report it.

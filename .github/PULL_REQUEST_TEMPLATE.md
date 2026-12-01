@@ -1,6 +1,20 @@
-## What this changes
+<!--
+PRs are only reviewed when every section below is filled in. See CONTRIBUTING.md, "Review rules".
+Not in the LockFeed Discord yet? Join first: https://discord.gg/gC9KsTeyZW
+-->
 
-<!-- One or two sentences. Link the issue: Fixes #123 -->
+## Issue
+
+Fixes #<!-- the issue number you were assigned -->
+
+## Discord
+
+Discord username: <!-- e.g. nihal_dev -->
+
+## What this changes, in my own words
+
+<!-- Explain what you changed and why, in your own words (at least a few sentences, not AI-written).
+     The maintainer may ask you about it on Discord before reviewing. -->
 
 ## How I tested it
 
