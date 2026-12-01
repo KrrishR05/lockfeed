@@ -31,7 +31,7 @@ Permissions used: **Usage access** (which app is open) and **Display over other 
 
 ## Build it
 
-You need Flutter (stable, Dart 3.12 or newer) and the Android SDK.
+You need Flutter 3.44.9 (stable), the same version CI uses, and the Android SDK.
 
 ```bash
 git clone https://github.com/MrSpideyNihal/lockfeed.git
