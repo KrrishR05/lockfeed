@@ -43,3 +43,14 @@ jobs:
           (cd .. && flutter build apk --debug)
           chmod +x gradlew
           ./gradlew :app:testDebugUnitTest
+
+  slop:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fixmyslop
+      # Fails the PR on any high-severity finding. The score badge in the README shows the last full scan.
+      - run: fixmyslop scan . --fail-on high

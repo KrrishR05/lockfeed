@@ -4,6 +4,12 @@
 
 # LockFeed
 
+[![CI](https://github.com/MrSpideyNihal/lockfeed/actions/workflows/ci.yml/badge.svg)](https://github.com/MrSpideyNihal/lockfeed/actions/workflows/ci.yml)
+[![License: AGPL v3](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
+[![FixMySlop slop score](https://img.shields.io/badge/FixMySlop-0.3%2F100%20%C2%B7%20grade%20A-brightgreen)](https://github.com/MrSpideyNihal/FixMySlop)
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-LockFeed-34A853?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.lockfeed.myapp)
+[![Contributors get paid](https://img.shields.io/badge/contributors-20%25%20revenue%20share-F5C431)](CONTRIBUTOR_REWARDS.md)
+
 LockFeed puts a quick quiz in front of Instagram Reels, YouTube Shorts and any other app you pick. Answer a question, then decide if you still want to scroll. Most of the time you won't.
 
 It is live on Google Play: [LockFeed on Google Play](https://play.google.com/store/apps/details?id=com.lockfeed.myapp) · Website: [lockfeed.netlify.app](https://lockfeed.netlify.app/)
@@ -65,7 +71,7 @@ After editing, run `python tools/build_questions.py` to rebuild `assets/q/*.json
 Read [CONTRIBUTING.md](CONTRIBUTING.md). In short:
 
 1. Pick an issue labelled `good first issue`, or open one first for bigger changes.
-2. Keep PRs small, and make sure `flutter analyze` and the tests pass.
+2. Keep PRs small, and make sure `flutter analyze`, the tests and the [FixMySlop](https://github.com/MrSpideyNihal/FixMySlop) scan pass (`pip install fixmyslop`, then `fixmyslop scan .`).
 3. Sign off every commit (`git commit -s`). This is the [Developer Certificate of Origin](https://developercertificate.org/).
 4. Merged contributions count towards the [contributor rewards pool](CONTRIBUTOR_REWARDS.md).
 

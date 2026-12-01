@@ -2,11 +2,9 @@
 
 LockFeed shares what it earns with the people who build it.
 
-> **DRAFT. The maintainer must fill in the bracketed values before this goes public.**
-
 ## The pool
 
-- **[XX]%** of LockFeed's net revenue each month goes into the contributor pool. Net revenue is what Google Play pays out, after Google's fee and taxes.
+- **20%** of LockFeed's net revenue each month goes into the contributor pool. Net revenue is what Google Play pays out, after Google's fee and taxes.
 - The pool is split between everyone whose contributions were merged in that month, by **points**.
 
 ## Points
@@ -23,8 +21,8 @@ LockFeed shares what it earns with the people who build it.
 
 ## Payouts
 
-- Monthly, once your share is at least [minimum amount]. Smaller amounts roll over.
-- Paid by [payment method]. You give your payment details privately, never in an issue or PR.
+- Monthly, once your share is at least ₹500 (or the same in your currency). Smaller amounts roll over.
+- Paid by UPI in India and PayPal everywhere else. You give your payment details privately, never in an issue or PR.
 - You are responsible for any taxes on what you receive.
 
 ## Rules
