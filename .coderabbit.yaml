@@ -1,0 +1,40 @@
+language: "en-US"
+tone_instructions: "Be direct. Flag security and privacy issues first."
+
+reviews:
+  profile: "assertive"
+  auto_review:
+    enabled: true
+    auto_incremental_review: true
+    drafts: false
+  path_filters:
+    - "!assets/q/**"
+    - "!docs/**"
+    - "!website/**"
+    - "!tools/questions/**"
+    - "!*.md"
+  path_instructions:
+    - path: "android/app/src/main/kotlin/com/nihal/lockfeed/**"
+      instructions: >
+        This is the lock service and its helpers. Security is critical.
+        No Accessibility service or screen reading must ever be added.
+        The service uses Usage access and Display over other apps only.
+        Flag any new permission, any data leaving the device, any
+        network call, or any use of AccessibilityService.
+    - path: "lib/**"
+      instructions: >
+        Flutter/Dart UI and data layer. No emojis in UI text.
+        Check that generated questions are factually correct.
+    - path: ".github/workflows/**"
+      instructions: >
+        CI workflows. Flag any use of pull_request_target with
+        checkout of the PR head, any secret exposure, or any
+        new permissions beyond what already exists.
+  tools:
+    semgrep:
+      enabled: true
+    gitleaks:
+      enabled: true
+
+chat:
+  auto_reply: true
