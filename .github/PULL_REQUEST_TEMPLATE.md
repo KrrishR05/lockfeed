@@ -1,5 +1,6 @@
 <!--
 PRs are only reviewed when every section below is filled in. See CONTRIBUTING.md, "Review rules".
+Whatever is merged here ships to real people who use LockFeed every day, so test it properly.
 Not in the LockFeed Discord yet? Join first: https://discord.gg/gC9KsTeyZW
 -->
 

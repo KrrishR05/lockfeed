@@ -2,6 +2,14 @@
 
 Thanks for helping. Every merged contribution counts towards the [contributor rewards pool](CONTRIBUTOR_REWARDS.md).
 
+Please keep in mind that whatever gets merged into `main` goes out in the next Play Store release, and real people use LockFeed every day to stay off their phones. A bug here means someone's lock stops working, so test properly and keep changes small.
+
+## Branches and releases
+
+There is one branch, `main`, and it is protected. Nobody pushes to it directly. Every change comes in as a pull request from your fork, needs CI to pass (`dart`, `kotlin`, `slop`, `checklist`) and needs the maintainer's approval. If you push new commits after an approval, the approval is dropped and the PR is reviewed again. Every PR is also checked for malicious or suspicious code before merging. Anything that adds network calls, new permissions, new dependencies, obfuscated code or changes to workflows gets a much closer look, and may be closed.
+
+Releases are cut by the maintainer from `main`: the version in `pubspec.yaml` is bumped, a `vX.Y.Z` tag is pushed, and the signed app bundle is built and uploaded to Google Play. Signing keys never live in this repository.
+
 ## Review rules
 
 LockFeed gets a lot of PRs, many of them AI-generated. To keep review time for real work, a PR is **only reviewed** if all of these hold:
