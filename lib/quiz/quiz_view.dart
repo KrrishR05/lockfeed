@@ -13,7 +13,7 @@ import 'piano_view.dart';
 import 'session.dart';
 
 /// Question + answers + feedback. The parent supplies the bottom action.
-class QuizView extends StatelessWidget {
+class QuizView extends StatefulWidget {
   const QuizView({
     super.key,
     required this.session,
@@ -36,11 +36,37 @@ class QuizView extends StatelessWidget {
   final double? progress;
 
   @override
+  State<QuizView> createState() => _QuizViewState();
+}
+
+class _QuizViewState extends State<QuizView> {
+  final ScrollController _scroll = ScrollController();
+  QuizPhase _phase = QuizPhase.asking;
+
+  QuizSession get session => widget.session;
+
+  @override
+  void dispose() {
+    _scroll.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return ListenableBuilder(
       listenable: session,
       builder: (context, _) {
         final q = session.question;
+        // A tall question leaves the result panel below the fold, where the lazy
+        // list never builds it and TalkBack never announces it: scroll to it.
+        if (session.phase != QuizPhase.asking && _phase == QuizPhase.asking) {
+          WidgetsBinding.instance.addPostFrameCallback((_) {
+            if (!mounted || _scroll.positions.length != 1) return;
+            _scroll.animateTo(_scroll.position.maxScrollExtent,
+                duration: const Duration(milliseconds: 250), curve: Curves.easeOut);
+          });
+        }
+        _phase = session.phase;
         final lf = context.lf;
         final cat = categoryById(q.category);
         return Column(
@@ -49,16 +75,16 @@ class QuizView extends StatelessWidget {
               padding: const EdgeInsets.fromLTRB(4, 4, 16, 0),
               child: Row(
                 children: [
-                  IconButton(onPressed: onBack, icon: const Icon(Icons.arrow_back_rounded)),
+                  IconButton(onPressed: widget.onBack, icon: const Icon(Icons.arrow_back_rounded)),
                   Expanded(
                     child: GestureDetector(
-                      onTap: session.phase == QuizPhase.asking ? onTitleTap : null,
+                      onTap: session.phase == QuizPhase.asking ? widget.onTitleTap : null,
                       child: Row(
                         children: [
                           Flexible(
-                            child: Text(title, style: context.tt.titleMedium, maxLines: 1, overflow: TextOverflow.ellipsis),
+                            child: Text(widget.title, style: context.tt.titleMedium, maxLines: 1, overflow: TextOverflow.ellipsis),
                           ),
-                          if (onTitleTap != null && session.phase == QuizPhase.asking) ...[
+                          if (widget.onTitleTap != null && session.phase == QuizPhase.asking) ...[
                             const SizedBox(width: 6),
                             Icon(Icons.swap_horiz_rounded, size: 18, color: lf.muted),
                           ],
@@ -71,7 +97,7 @@ class QuizView extends StatelessWidget {
                 ],
               ),
             ),
-            if (progress != null)
+            if (widget.progress != null)
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
                 child: Row(
@@ -80,7 +106,7 @@ class QuizView extends StatelessWidget {
                       child: ClipRRect(
                         borderRadius: BorderRadius.circular(8),
                         child: TweenAnimationBuilder<double>(
-                          tween: Tween(end: progress!),
+                          tween: Tween(end: widget.progress!),
                           duration: const Duration(milliseconds: 400),
                           builder: (_, v, _) => LinearProgressIndicator(
                             value: v,
@@ -90,9 +116,9 @@ class QuizView extends StatelessWidget {
                         ),
                       ),
                     ),
-                    if (progressLabel != null) ...[
+                    if (widget.progressLabel != null) ...[
                       const SizedBox(width: 12),
-                      Text(progressLabel!, style: TextStyle(color: lf.muted, fontSize: 12, fontWeight: FontWeight.w600)),
+                      Text(widget.progressLabel!, style: TextStyle(color: lf.muted, fontSize: 12, fontWeight: FontWeight.w600)),
                     ],
                   ],
                 ),
@@ -111,6 +137,7 @@ class QuizView extends StatelessWidget {
                   ),
                 ),
                 child: ListView(
+                  controller: _scroll,
                   key: ValueKey('${q.id}#${session.asked}'),
                   padding: const EdgeInsets.fromLTRB(20, 16, 20, 24),
                   children: [
@@ -145,7 +172,7 @@ class QuizView extends StatelessWidget {
             ),
             SafeArea(
               top: false,
-              child: Padding(padding: const EdgeInsets.fromLTRB(20, 0, 20, 12), child: footer(context)),
+              child: Padding(padding: const EdgeInsets.fromLTRB(20, 0, 20, 12), child: widget.footer(context)),
             ),
           ],
         );
@@ -233,6 +260,7 @@ class QuizView extends StatelessWidget {
           children: [
             for (var i = 0; i < q.options.length; i++)
               _KidTile(
+                index: i,
                 text: q.options[i],
                 state: _optionState(i),
                 onTap: session.phase == QuizPhase.asking ? () => session.answer(i) : null,
@@ -298,6 +326,16 @@ class QuizView extends StatelessWidget {
 
 enum _OptState { idle, correct, wrong, dimmed }
 
+/// What a screen reader says for one answer, "Option A, the answer text", plus the result once it is known.
+String _optionLabel(int index, String text, _OptState state) {
+  final base = 'Option ${String.fromCharCode(65 + index)}, $text';
+  return switch (state) {
+    _OptState.correct => '$base, correct answer',
+    _OptState.wrong => '$base, your answer, wrong',
+    _ => base,
+  };
+}
+
 class _OptionTile extends StatelessWidget {
   const _OptionTile({required this.index, required this.text, required this.state, this.onTap, this.large = false});
   final int index;
@@ -317,31 +355,38 @@ class _OptionTile extends StatelessWidget {
       _OptState.dimmed => (lf.card, lf.border, lf.bg, lf.muted),
       _OptState.idle => (lf.card, lf.border, lf.bg, lf.text),
     };
-    return AnimatedOpacity(
-      duration: const Duration(milliseconds: 200),
-      opacity: state == _OptState.dimmed ? 0.6 : 1,
-      child: Panel(
-        flat: true,
-        onTap: onTap,
-        color: bg,
-        borderColor: border,
-        radius: 14,
-        padding: EdgeInsets.symmetric(horizontal: 12, vertical: large ? 18 : 12),
-        child: Row(
-          children: [
-            AnimatedContainer(
-              duration: const Duration(milliseconds: 200),
-              width: 30,
-              height: 30,
-              alignment: Alignment.center,
-              decoration: BoxDecoration(color: badgeBg, shape: BoxShape.circle, border: Border.all(color: lf.border)),
-              child: Text(String.fromCharCode(65 + index), style: TextStyle(fontWeight: FontWeight.w700, color: badgeFg)),
-            ),
-            const SizedBox(width: 12),
-            Expanded(child: Text(text, style: TextStyle(fontSize: large ? 21 : 15.5, height: 1.3, fontWeight: large ? FontWeight.w600 : null))),
-            if (state == _OptState.correct) Icon(Icons.check_circle_rounded, color: lf.success),
-            if (state == _OptState.wrong) Icon(Icons.cancel_rounded, color: lf.danger),
-          ],
+    return Semantics(
+      button: true,
+      enabled: onTap != null,
+      label: _optionLabel(index, text, state),
+      onTap: onTap,
+      excludeSemantics: true,
+      child: AnimatedOpacity(
+        duration: const Duration(milliseconds: 200),
+        opacity: state == _OptState.dimmed ? 0.6 : 1,
+        child: Panel(
+          flat: true,
+          onTap: onTap,
+          color: bg,
+          borderColor: border,
+          radius: 14,
+          padding: EdgeInsets.symmetric(horizontal: 12, vertical: large ? 18 : 12),
+          child: Row(
+            children: [
+              AnimatedContainer(
+                duration: const Duration(milliseconds: 200),
+                width: 30,
+                height: 30,
+                alignment: Alignment.center,
+                decoration: BoxDecoration(color: badgeBg, shape: BoxShape.circle, border: Border.all(color: lf.border)),
+                child: Text(String.fromCharCode(65 + index), style: TextStyle(fontWeight: FontWeight.w700, color: badgeFg)),
+              ),
+              const SizedBox(width: 12),
+              Expanded(child: Text(text, style: TextStyle(fontSize: large ? 21 : 15.5, height: 1.3, fontWeight: large ? FontWeight.w600 : null))),
+              if (state == _OptState.correct) Icon(Icons.check_circle_rounded, color: lf.success),
+              if (state == _OptState.wrong) Icon(Icons.cancel_rounded, color: lf.danger),
+            ],
+          ),
         ),
       ),
     );
@@ -350,7 +395,8 @@ class _OptionTile extends StatelessWidget {
 
 /// One big answer button for kids: a picture, a colour or a number.
 class _KidTile extends StatelessWidget {
-  const _KidTile({required this.text, required this.state, this.onTap});
+  const _KidTile({required this.index, required this.text, required this.state, this.onTap});
+  final int index;
   final String text;
   final _OptState state;
   final VoidCallback? onTap;
@@ -363,17 +409,24 @@ class _KidTile extends StatelessWidget {
       _OptState.wrong => (lf.dangerSoft, lf.danger),
       _ => (lf.card, lf.border),
     };
-    return AnimatedOpacity(
-      duration: const Duration(milliseconds: 200),
-      opacity: state == _OptState.dimmed ? 0.45 : 1,
-      child: Panel(
-        flat: true,
-        onTap: onTap,
-        color: bg,
-        borderColor: border,
-        radius: 20,
-        padding: EdgeInsets.zero,
-        child: Center(child: Text(text, style: const TextStyle(fontSize: 58, height: 1.1, fontWeight: FontWeight.w700))),
+    return Semantics(
+      button: true,
+      enabled: onTap != null,
+      label: _optionLabel(index, text, state),
+      onTap: onTap,
+      excludeSemantics: true,
+      child: AnimatedOpacity(
+        duration: const Duration(milliseconds: 200),
+        opacity: state == _OptState.dimmed ? 0.45 : 1,
+        child: Panel(
+          flat: true,
+          onTap: onTap,
+          color: bg,
+          borderColor: border,
+          radius: 20,
+          padding: EdgeInsets.zero,
+          child: Center(child: Text(text, style: const TextStyle(fontSize: 58, height: 1.1, fontWeight: FontWeight.w700))),
+        ),
       ),
     );
   }
@@ -463,60 +516,77 @@ class _FeedbackState extends State<_Feedback> {
       if (!ok) 'Answer: ${q.correctText}',
       if (showExp && q.explanation != null && q.explanation!.isNotEmpty) q.explanation!,
     ];
-    return TweenAnimationBuilder<double>(
-      tween: Tween(begin: 0, end: 1),
-      duration: Duration(milliseconds: ok ? 420 : 280),
-      curve: ok ? Curves.easeOutBack : Curves.easeOut,
-      builder: (context, v, child) => Opacity(
-        opacity: v.clamp(0, 1),
-        child: Transform.translate(
-          offset: Offset(0, 12 * (1 - v)),
-          child: Transform.scale(scale: ok ? 0.92 + 0.08 * v : 1, child: child),
-        ),
-      ),
-      child: Padding(
-        padding: const EdgeInsets.only(top: 6),
-        child: Panel(
-          color: ok ? lf.successSoft : lf.dangerSoft,
-          borderColor: (ok ? lf.success : lf.danger).withValues(alpha: 0.35),
-          child: Row(
-            crossAxisAlignment: ok ? CrossAxisAlignment.center : CrossAxisAlignment.start,
-            children: [
-              if (ok)
-                const HappyBuddy(size: 54)
-              else
-                Icon(Icons.info_rounded, color: lf.danger),
-              SizedBox(width: ok ? 14 : 10),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      style: ok
-                          ? TextStyle(fontFamily: kHand, fontSize: 30, height: 1.05, color: lf.success)
-                          : TextStyle(fontWeight: FontWeight.w700, color: lf.danger),
-                    ),
-                    if (streak != null) ...[
-                      const SizedBox(height: 4),
-                      Row(
-                        children: [
-                          Icon(Icons.local_fire_department_rounded, size: 18, color: lf.warm),
-                          const SizedBox(width: 4),
-                          Text(streak, style: TextStyle(fontWeight: FontWeight.w800, color: lf.warm)),
-                        ],
-                      ),
-                    ],
-                    for (final l in lines) ...[
-                      const SizedBox(height: 4),
-                      Text(l, style: const TextStyle(height: 1.35)),
-                    ],
-                  ],
-                ),
-              ),
-            ],
+    final head = ok
+        ? 'Correct'
+        : '${session.timedOut ? "Time's up" : 'Wrong'}, the answer is ${q.correctText}';
+    // Only the generated answer line is left out (head already says it); a typed
+    // explanation must always be read, even one that starts with "Answer: ".
+    final spoken = [
+      head,
+      if (ok) _line,
+      if (showExp && q.explanation != null && q.explanation!.isNotEmpty) q.explanation!,
+      ?streak,
+    ].join('. ');
+    return Semantics(
+      liveRegion: true,
+      container: true,
+      label: spoken,
+      excludeSemantics: true,
+      child: TweenAnimationBuilder<double>(
+        tween: Tween(begin: 0, end: 1),
+        duration: Duration(milliseconds: ok ? 420 : 280),
+        curve: ok ? Curves.easeOutBack : Curves.easeOut,
+        builder: (context, v, child) => Opacity(
+          opacity: v.clamp(0, 1),
+          child: Transform.translate(
+            offset: Offset(0, 12 * (1 - v)),
+            child: Transform.scale(scale: ok ? 0.92 + 0.08 * v : 1, child: child),
           ),
         ),
+        child: Padding(
+          padding: const EdgeInsets.only(top: 6),
+          child: Panel(
+              color: ok ? lf.successSoft : lf.dangerSoft,
+              borderColor: (ok ? lf.success : lf.danger).withValues(alpha: 0.35),
+              child: Row(
+                crossAxisAlignment: ok ? CrossAxisAlignment.center : CrossAxisAlignment.start,
+                children: [
+                  if (ok)
+                    const HappyBuddy(size: 54)
+                  else
+                    Icon(Icons.info_rounded, color: lf.danger),
+                  SizedBox(width: ok ? 14 : 10),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          title,
+                          style: ok
+                              ? TextStyle(fontFamily: kHand, fontSize: 30, height: 1.05, color: lf.success)
+                              : TextStyle(fontWeight: FontWeight.w700, color: lf.danger),
+                        ),
+                        if (streak != null) ...[
+                          const SizedBox(height: 4),
+                          Row(
+                            children: [
+                              Icon(Icons.local_fire_department_rounded, size: 18, color: lf.warm),
+                              const SizedBox(width: 4),
+                              Text(streak, style: TextStyle(fontWeight: FontWeight.w800, color: lf.warm)),
+                            ],
+                          ),
+                        ],
+                        for (final l in lines) ...[
+                          const SizedBox(height: 4),
+                          Text(l, style: const TextStyle(height: 1.35)),
+                        ],
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
       ),
     );
   }
