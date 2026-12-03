@@ -24,7 +24,7 @@ import 'sources_screen.dart';
 import 'parent_pin.dart';
 import 'support_screen.dart';
 
-const kAppVersion = '2.0.3';
+const kAppVersion = '2.0.4';
 const kSupportEmail = 'lockfeedsupport@gmail.com';
 const kPlayStoreUrl ='https://play.google.com/store/apps/details?id=com.lockfeed.myapp';
 const kSourceCodeUrl = 'https://github.com/MrSpideyNihal/lockfeed';

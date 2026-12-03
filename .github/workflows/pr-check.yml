@@ -20,7 +20,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import os, re, sys
-          body = os.environ.get("BODY") or ""
+          body = "\n".join((os.environ.get("BODY") or "").splitlines())   # web edits send CRLF
           text = re.sub(r"<!--.*?-->", "", body, flags=re.S)   # ignore the template's hints
           problems, notes = [], []
 
