@@ -45,7 +45,7 @@
 2|BFS on a graph uses a|*Queue|Stack|Heap|Hash map
 2|DFS on a graph naturally uses a|*Stack (or recursion)|Queue|Priority queue|Array only
 2|Dijkstra's algorithm finds|*Shortest paths with non-negative weights|Minimum spanning tree|Topological order|Maximum flow
-2|Dijkstra's Algortith uses a|*Priority Queue|Monotonic Stack|Priority Stack|Monotonic Queue
+2|Dijkstra's algorithm uses a|*Priority Queue|Monotonic Stack|Priority Stack|Monotonic Queue
 2|Which algorithm finds a minimum spanning tree?|*Kruskal's algorithm|Dijkstra's algorithm|Bellman–Ford|Floyd–Warshall
 3|Which algorithm handles negative edge weights and detects negative cycles?|*Bellman–Ford|Dijkstra|Prim|Kruskal
 2|A binary heap is commonly used to implement a|*Priority queue|Stack|Hash table|Trie
