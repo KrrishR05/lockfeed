@@ -63,6 +63,8 @@ void main() {
     await pumpFrames(tester);
 
     expect(find.text('LockFeed is built in the open by these people'), findsOneWidget);
+    expect(find.text('Nihal Rodge (@MrSpideyNihal)'), findsOneWidget);
+    expect(find.text('Developer'), findsOneWidget);
     expect(find.text('Test User (@test-user)'), findsOneWidget);
     expect(find.text('@no-name-friend'), findsOneWidget);
     expect(find.text('TU'), findsOneWidget);
@@ -93,6 +95,7 @@ void main() {
       await pumpFrames(tester);
       // Content builds and nothing overflows at large text.
       expect(find.byType(ContributorsScreen), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('@a-very-long-github-username-here'), 200, scrollable: find.byType(Scrollable).first);
       expect(find.text('@a-very-long-github-username-here'), findsWidgets);
       expect(tester.takeException(), isNull);
     }

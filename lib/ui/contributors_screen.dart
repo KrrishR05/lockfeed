@@ -10,6 +10,8 @@ import 'widgets.dart';
 /// Same repo link as Settings > Source code (kept local so this screen is self-contained).
 const _kSourceCodeUrl = 'https://github.com/MrSpideyNihal/lockfeed';
 
+const kDeveloper = Contributor(github: 'MrSpideyNihal', name: 'Nihal Rodge');
+
 /// One person in assets/contributors.json: their GitHub username, plus a name if they
 /// chose to add one. Anyone can ask to be removed or to change how their name shows.
 class Contributor {
@@ -79,25 +81,15 @@ class ContributorsScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
+          const _PersonRow(person: kDeveloper, role: 'Developer'),
+          const SizedBox(height: 12),
           Text(
             'Everyone here has at least one merged contribution. Names are listed alphabetically by GitHub username.',
             style: TextStyle(color: lf.muted, height: 1.4),
           ),
           const SizedBox(height: 12),
           for (final c in contributors) ...[
-            Panel(
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-              child: Row(
-                children: [
-                  CircleAvatar(
-                    backgroundColor: lf.accentSoft,
-                    child: Text(c.initials, style: TextStyle(color: lf.text, fontWeight: FontWeight.w700)),
-                  ),
-                  const SizedBox(width: 12),
-                  Expanded(child: Text(c.label, style: const TextStyle(fontWeight: FontWeight.w600))),
-                ],
-              ),
-            ),
+            _PersonRow(person: c),
             const SizedBox(height: 8),
           ],
           const SizedBox(height: 8),
@@ -121,6 +113,38 @@ class ContributorsScreen extends StatelessWidget {
                   ),
                 ),
                 Icon(Icons.open_in_new_rounded, size: 18, color: lf.muted),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _PersonRow extends StatelessWidget {
+  const _PersonRow({required this.person, this.role});
+  final Contributor person;
+  final String? role;
+
+  @override
+  Widget build(BuildContext context) {
+    final lf = context.lf;
+    return Panel(
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+      child: Row(
+        children: [
+          CircleAvatar(
+            backgroundColor: lf.accentSoft,
+            child: Text(person.initials, style: TextStyle(color: lf.text, fontWeight: FontWeight.w700)),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(person.label, style: const TextStyle(fontWeight: FontWeight.w600)),
+                if (role != null) Text(role!, style: TextStyle(color: lf.muted, fontSize: 12.5)),
               ],
             ),
           ),
